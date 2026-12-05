@@ -57,7 +57,11 @@ describe('buildLines', () => {
 
   it('finds the famous lines in the real data', () => {
     const lines = buildLines(data.models);
-    expect(at(lines, 'openai', 'GPT')!.stages.map((s) => s.version).slice(0, 5)).toEqual(['1', '2', '3.5', '4', '4o']);
+    // Retired models drop out of models.dev, so check order and anchors, not the exact stage list.
+    const gpt = at(lines, 'openai', 'GPT')!.stages.map((s) => s.version);
+    expect(gpt.slice(0, 2)).toEqual(['1', '2']);
+    expect(gpt).toEqual(expect.arrayContaining(['4o', '5']));
+    expect(gpt.indexOf('4o')).toBeLessThan(gpt.indexOf('5'));
     expect(at(lines, 'anthropic', 'Claude Opus')!.stages.length).toBeGreaterThanOrEqual(4);
     expect(at(lines, 'meta', 'Llama')!.stages.map((s) => s.version)).toContain('3.1');
     expect(at(lines, 'xai', 'Grok')!.stages[0].version).toBe('4.20');
