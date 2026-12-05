@@ -2,6 +2,1625 @@
   "version": 1,
   "events": [
     {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "sbert/allenai-specter",
+      "name": "allenai-specter",
+      "lab": "sbert"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "microsoft/trocr-large-handwritten",
+      "name": "trocr-large-handwritten",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "meta/mask2former-swin-large-mapillary-vistas-panoptic",
+      "name": "mask2former-swin-large-mapillary-vistas-panoptic",
+      "lab": "meta"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "stability/stable-fast-3d",
+      "name": "stable-fast-3d",
+      "lab": "stability"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "meta/llama-guard-3-8b",
+      "name": "Llama-Guard-3-8B",
+      "lab": "meta"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "meta/llama-guard-3-1b",
+      "name": "Llama-Guard-3-1B",
+      "lab": "meta"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "stepfun/step-1o-turbo-vision",
+      "name": "Step-1o Turbo Vision",
+      "lab": "stepfun"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "google/siglip2-large-patch16-256",
+      "name": "siglip2-large-patch16-256",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "zai/glm-4-32b-0414-128k",
+      "name": "GLM-4-32B-0414-128K",
+      "lab": "zai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "google/medsiglip-448",
+      "name": "medsiglip-448",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "baidu/ernie-4-5-21b-a3b-thinking",
+      "name": "ERNIE-4.5-21B-A3B-Thinking",
+      "lab": "baidu"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "bytedance/doubao-seed-translation-250915",
+      "name": "Seed Translation",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen3-vl-235b-a22b-instruct",
+      "name": "Qwen3-VL-235B-A22B-Instruct",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen-mt-flash",
+      "name": "Qwen-MT Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen-mt-lite",
+      "name": "Qwen-MT Lite",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen-flash-character",
+      "name": "Qwen Flash Character",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen-plus-character",
+      "name": "Qwen Plus Character",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "sarvam/sarvam-105b-conversations",
+      "name": "Sarvam-105B Conversations",
+      "lab": "sarvam"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen3-5-omni-flash",
+      "name": "Qwen3.5 Omni Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen3-5-omni-plus",
+      "name": "Qwen3.5 Omni Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "meta/sapiens2-pose-1b",
+      "name": "sapiens2-pose-1b",
+      "lab": "meta"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "stepfun/stepaudio-2-5-chat",
+      "name": "StepAudio 2.5 Chat",
+      "lab": "stepfun"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "baidu/unlimited-ocr",
+      "name": "Unlimited-OCR",
+      "lab": "baidu"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/macaron-v1-tall",
+      "name": "Macaron V1 Tall",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "liquid/lfm2-5-vl-3b",
+      "name": "LFM2.5-VL-3B",
+      "lab": "liquid"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "lightricks/ltx-2-5-22b-ic-lora-colorization",
+      "name": "LTX-2.5-22b-IC-LoRA-Colorization",
+      "lab": "lightricks"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "bytedance/doubao-seed-2-1-lite-260915",
+      "name": "Seed 2.1 Lite",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/macaron-v1-1-coding-venti",
+      "name": "Macaron V1.1 Coding Venti",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/macaron-v1-1-venti",
+      "name": "Macaron V1.1 Venti",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/macaron-v1-1-venti-pro",
+      "name": "Macaron V1.1 Venti Pro",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "nvidia/nemotron-labs-image-30b-a3b",
+      "name": "Nemotron-Labs-Image-30B-A3B",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "google/cellgemma-e4b",
+      "name": "cellgemma-e4b",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openbmb/minicpm-v-4-7-1b-dspark",
+      "name": "MiniCPM-V-4.7-1B-DSpark",
+      "lab": "openbmb"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openbmb/minicpm-ocr-jev",
+      "name": "MiniCPM-OCR-Jev",
+      "lab": "openbmb"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "nvidia/nemotron-3-5-bolt-e4b",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "baidu/unlimited-ocr-2",
+      "name": "Unlimited-OCR-2",
+      "lab": "baidu"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "zai/glm-5-3-flashx-legal",
+      "name": "GLM-5.3-FlashX-Legal",
+      "lab": "zai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "meituan/LongCat-2-5",
+      "name": "LongCat-2.5",
+      "lab": "meituan"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "thinkingmachines/Inkling-2-Small",
+      "name": "Inkling 2 Small",
+      "lab": "thinkingmachines"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "antgroup/invoker-render-1-0",
+      "name": "invoker-render-1.0",
+      "lab": "antgroup"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "tencent/hy-mt3-30b-a3b",
+      "name": "Hy-MT3-30B-A3B",
+      "lab": "tencent"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openbmb/minicpm5-15b-a2-5b",
+      "name": "MiniCPM5-15B-A2.5B",
+      "lab": "openbmb"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "mistral/mistral-multimodal-embed-1b",
+      "name": "Mistral-Multimodal-Embed-1B",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "antgroup/lingsante-3-1-flash",
+      "name": "LingSante-3.1-flash",
+      "lab": "antgroup"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "thinkingmachines/Inkling-2-Mini",
+      "name": "Inkling 2 Mini",
+      "lab": "thinkingmachines"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "fmr-at-amazon/ergo",
+      "name": "Ergo",
+      "lab": "fmr-at-amazon"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "zai/glm-5-4",
+      "name": "GLM-5.4",
+      "lab": "zai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "ibm/granite-docling-v2-2b",
+      "name": "granite-docling-v2-2b",
+      "lab": "ibm"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openai/gpt-6-astra-healthcare",
+      "name": "GPT-6 Astra Healthcare",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openai/gpt-6-1-sol-healthcare",
+      "name": "GPT-6.1 Sol Healthcare",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openai/gpt-6-2-astra-healthcare",
+      "name": "GPT-6.2 Astra Healthcare",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "openai/gpt-6-2-sol-healthcare",
+      "name": "GPT-6.2 Sol Healthcare",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "antgroup/ming-image-0-2-design",
+      "name": "Ming-Image-0.2-Design",
+      "lab": "antgroup"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "baidu/unlimited-svg",
+      "name": "Unlimited-SVG",
+      "lab": "baidu"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "xingchen-agi/xing4-1-preview",
+      "name": "Xing4.1-Preview",
+      "lab": "xingchen-agi"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "morph/morph-ergo",
+      "name": "Ergo 1.0",
+      "lab": "morph"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "google/medgemma-2-26b-a4b-it",
+      "name": "medgemma-2-26B-A4B-it",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "google/medgemma-2-e4b-it",
+      "name": "medgemma-2-E4B-it",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "stepfun/step-5",
+      "name": "Step 5",
+      "lab": "stepfun"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "recursive-superintelligence-inc/flint-v1-1",
+      "name": "flint-v1.1",
+      "lab": "recursive-superintelligence-inc"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "minimax/MiniMax-M4",
+      "name": "MiniMax-M4",
+      "lab": "minimax"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "morph/morph-qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "lab": "morph"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "added",
+      "key": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-3-5-turbo",
+      "name": "GPT-3.5-turbo",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-4",
+      "name": "GPT-4",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-4-turbo",
+      "name": "GPT-4 Turbo",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-vl-plus",
+      "name": "Qwen-VL Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-vl-max",
+      "name": "Qwen-VL Max",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-4o-2024-05-13",
+      "name": "GPT-4o (2024-05-13)",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "upstage/solar-mini",
+      "name": "solar-mini",
+      "lab": "upstage"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/open-mistral-nemo",
+      "name": "Open Mistral Nemo",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/pixtral-12b",
+      "name": "Pixtral 12B",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-turbo",
+      "name": "Qwen Turbo",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/o1",
+      "name": "o1",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "microsoft/phi-4-reasoning-plus",
+      "name": "Phi-4-reasoning-plus",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/o3-mini",
+      "name": "o3-mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-mt-turbo",
+      "name": "Qwen-MT Turbo",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-omni-turbo",
+      "name": "Qwen-Omni Turbo",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwq-plus",
+      "name": "QwQ Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/o1-pro",
+      "name": "o1-pro",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qvq-max",
+      "name": "QVQ Max",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-coder-480b-a35b-instruct",
+      "name": "Qwen3-Coder 480B-A35B Instruct",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-vl-235b-a22b",
+      "name": "Qwen3-VL 235B-A22B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/llama-3-1-nemotron-ultra-253b-v1",
+      "name": "Llama 3.1 Nemotron Ultra 253B",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-4-1-nano",
+      "name": "GPT-4.1 nano",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/llama-3-1-nemotron-70b-instruct",
+      "name": "Llama 3.1 Nemotron 70B Instruct",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/o4-mini",
+      "name": "o4-mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/mistral-medium-2505",
+      "name": "Mistral Medium 3",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen-omni-turbo-realtime",
+      "name": "Qwen-Omni Turbo Realtime",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "upstage/solar-pro2",
+      "name": "solar-pro2",
+      "lab": "upstage"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/mistral-small-2506",
+      "name": "Mistral Small 3.2",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "ai21/jamba-large",
+      "name": "Jamba Large",
+      "lab": "ai21"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-coder-plus",
+      "name": "Qwen3 Coder Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/mistral-medium-2508",
+      "name": "Mistral Medium 3.1",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "bytedance/doubao-seed-1-6-vision-250815",
+      "name": "Seed 1.6 Vision",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "bytedance/doubao-seed-1-6-flash-250828",
+      "name": "Seed 1.6 Flash",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-next-80b-a3b-thinking",
+      "name": "Qwen3-Next 80B-A3B (Thinking)",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-omni-flash-realtime",
+      "name": "Qwen3-Omni Flash Realtime",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-livetranslate-flash-realtime",
+      "name": "Qwen3-LiveTranslate Flash Realtime",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-max",
+      "name": "Qwen3 Max",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-image-1-mini",
+      "name": "gpt-image-1-mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "anthropic/claude-sonnet-4-5-20250929",
+      "name": "Claude Sonnet 4.5",
+      "lab": "anthropic"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "google/gemini-2-5-computer-use-preview-10-2025",
+      "name": "Gemini 2.5 Computer Use Preview 10-2025",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "bytedance/doubao-seed-1-6-251015",
+      "name": "Seed 1.6",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-image-1-5",
+      "name": "gpt-image-1.5",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/cosmos-reason2-8b",
+      "name": "Cosmos Reason2 8B",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/devstral-2512",
+      "name": "Devstral 2",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/labs-devstral-small-2512",
+      "name": "Devstral Small 2",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/llama-nemotron-embed-vl-1b-v2",
+      "name": "llama-nemotron-embed-vl-1b-v2",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/llama-nemotron-rerank-vl-1b-v2",
+      "name": "llama-nemotron-rerank-vl-1b-v2",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "bytedance/doubao-seed-1-8-251228",
+      "name": "Seed 1.8",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "ai21/jamba-mini",
+      "name": "Jamba Mini",
+      "lab": "ai21"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "upstage/solar-pro3",
+      "name": "solar-pro3",
+      "lab": "upstage"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-5-3-codex-spark",
+      "name": "GPT-5.3 Codex Spark",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "bytedance/doubao-seed-2-0-code-preview-260215",
+      "name": "Seed 2.0 Code",
+      "lab": "bytedance"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "sarvam/sarvam-30b",
+      "name": "Sarvam-30B",
+      "lab": "sarvam"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/cosmos-transfer2_5-2b",
+      "name": "cosmos-transfer2.5-2b",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "stepfun/step-tts-2",
+      "name": "Step TTS 2",
+      "lab": "stepfun"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "google/gemini-3-1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash Lite Preview",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "nvidia/nemotron-voicechat",
+      "name": "nemotron-voicechat",
+      "lab": "nvidia"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "qwen/qwen3-6-max-preview",
+      "name": "Qwen3.6 Max Preview",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "xiaomi/mimo-v2-5",
+      "name": "MiMo-V2.5",
+      "lab": "xiaomi"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "xiaomi/mimo-v2-5-pro",
+      "name": "MiMo-V2.5-Pro",
+      "lab": "xiaomi"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "xiaomi/mimo-v2-5-pro-ultraspeed",
+      "name": "MiMo-V2.5-Pro-UltraSpeed",
+      "lab": "xiaomi"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "google/gemini-omni-flash-preview",
+      "name": "Gemini Omni Flash Preview",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/labs-leanstral-1-5-1",
+      "name": "Leanstral 1.5",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "openai/gpt-realtime-2-1",
+      "name": "GPT-Realtime-2.1",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "meituan/LongCat-2-5-Preview",
+      "name": "LongCat-2.5-Preview",
+      "lab": "meituan"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "mistral/mistral-large-4-0-8",
+      "name": "Mistral Large 4.0.8",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "removed",
+      "key": "meituan/longcat-2-5",
+      "name": "LongCat-2.5",
+      "lab": "meituan"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen-plus",
+      "name": "Qwen Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen-max",
+      "name": "Qwen Max",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4o",
+      "name": "GPT-4o",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4o-mini",
+      "name": "GPT-4o mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4o-2024-08-06",
+      "name": "GPT-4o (2024-08-06)",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4o-2024-11-20",
+      "name": "GPT-4o (2024-11-20)",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen2-5-omni-7b",
+      "name": "Qwen2.5-Omni-7B",
+      "lab": "qwen",
+      "before": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-vl-30b-a3b",
+      "name": "Qwen3-VL 30B-A3B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4-1",
+      "name": "GPT-4.1",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-4-1-mini",
+      "name": "GPT-4.1 mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/o3",
+      "name": "o3",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-14b",
+      "name": "Qwen3-14B",
+      "lab": "qwen",
+      "before": {
+        "input": 0.35,
+        "output": 1.4
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-235b-a22b",
+      "name": "Qwen3-235B-A22B",
+      "lab": "qwen",
+      "before": {
+        "input": 0.7,
+        "output": 2.8
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-32b",
+      "name": "Qwen3-32B",
+      "lab": "qwen",
+      "before": {
+        "input": 0.7,
+        "output": 2.8
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-8b",
+      "name": "Qwen3-8B",
+      "lab": "qwen",
+      "before": {
+        "input": 0.18,
+        "output": 0.7
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-2-5-flash-preview-tts",
+      "name": "Gemini 2.5 Flash Preview TTS",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-2-5-pro-preview-tts",
+      "name": "Gemini 2.5 Pro Preview TTS",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/o3-pro",
+      "name": "o3-pro",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-2-5-flash",
+      "name": "Gemini 2.5 Flash",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "google/gemini-2-5-pro",
+      "name": "Gemini 2.5 Pro",
+      "lab": "google",
+      "before": {
+        "input": 1.25,
+        "output": 10
+      },
+      "after": {
+        "input": 0.75,
+        "output": 3.75
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-2-5-pro",
+      "name": "Gemini 2.5 Pro",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-embedding-001",
+      "name": "Gemini Embedding 001",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "mistral/voxtral-small-2507",
+      "name": "Voxtral Small",
+      "lab": "mistral",
+      "before": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "after": {
+        "input": 0.1,
+        "output": 0.3
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen-flash",
+      "name": "Qwen Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-coder-flash",
+      "name": "Qwen3 Coder Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "mistral/codestral-2508",
+      "name": "Codestral 25.08",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen3-Coder-30B-A3B-Instruct",
+      "lab": "qwen",
+      "before": {
+        "input": 0.45,
+        "output": 2.25
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5",
+      "name": "GPT-5",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-mini",
+      "name": "GPT-5 Mini",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-nano",
+      "name": "GPT-5 Nano",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-asr-flash",
+      "name": "Qwen3-ASR Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "qwen/qwen3-next-80b-a3b-instruct",
+      "name": "Qwen3-Next-80B-A3B-Instruct",
+      "lab": "qwen",
+      "before": {
+        "input": 0.5,
+        "output": 2
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-omni-flash",
+      "name": "Qwen3-Omni Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-vl-plus",
+      "name": "Qwen3-VL Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-pro",
+      "name": "GPT-5 Pro",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-1",
+      "name": "GPT-5.1",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "anthropic/claude-opus-4-5-20251101",
+      "name": "Claude Opus 4.5",
+      "lab": "anthropic"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "mistral/mistral-large-2512",
+      "name": "Mistral Large 3",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-3-codex",
+      "name": "GPT-5.3 Codex",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-397b-a17b",
+      "name": "Qwen3.5 397B-A17B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-plus",
+      "name": "Qwen3.5 Plus",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "sarvam/sarvam-105b",
+      "name": "Sarvam-105B",
+      "lab": "sarvam",
+      "before": {
+        "input": 0.157903,
+        "output": 0.631611
+      },
+      "after": {
+        "input": 0.106383,
+        "output": 0.265957
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-122b-a10b",
+      "name": "Qwen3.5 122B-A10B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-27b",
+      "name": "Qwen3.5 27B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-35b-a3b",
+      "name": "Qwen3.5 35B-A3B",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "qwen/qwen3-5-flash",
+      "name": "Qwen3.5 Flash",
+      "lab": "qwen"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-5-4-nano",
+      "name": "GPT-5.4 nano",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "google/lyria-3-clip-preview",
+      "name": "Lyria 3 Clip Preview",
+      "lab": "google",
+      "before": {
+        "input": 0,
+        "output": 0
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "google/lyria-3-pro-preview",
+      "name": "Lyria 3 Pro Preview",
+      "lab": "google",
+      "before": {
+        "input": 0,
+        "output": 0
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "tencent/hy3-preview",
+      "name": "Hy3-preview",
+      "lab": "tencent",
+      "before": {
+        "input": 0,
+        "output": 0
+      },
+      "after": {
+        "input": null,
+        "output": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-3-1-flash-tts-preview",
+      "name": "Gemini 3.1 Flash TTS Preview",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "moonshot/kimi-k2-6",
+      "name": "Kimi K2.6",
+      "lab": "moonshot"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "openai/gpt-image-2",
+      "name": "gpt-image-2",
+      "lab": "openai"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "mistral/mistral-medium-2604",
+      "name": "Mistral Medium 3.5",
+      "lab": "mistral"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-3-1-flash-lite",
+      "name": "Gemini 3.1 Flash Lite",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-3-5-flash",
+      "name": "Gemini 3.5 Flash",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "cohere/command-a-plus-05-2026",
+      "name": "Command A Plus",
+      "lab": "cohere",
+      "before": {
+        "input": 2.5,
+        "output": 10
+      },
+      "after": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-3-1-flash-image",
+      "name": "Nano Banana 2",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "moonshot/kimi-k2-7-code",
+      "name": "Kimi K2.7 Code",
+      "lab": "moonshot"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "moonshot/kimi-k2-7-code-highspeed",
+      "name": "Kimi K2.7 Code HighSpeed",
+      "lab": "moonshot"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "morph/morph-glm52-744b",
+      "name": "GLM-5.2",
+      "lab": "morph",
+      "before": {
+        "input": 1.19,
+        "output": 6
+      },
+      "after": {
+        "input": 1.68,
+        "output": 5.28
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "tencent/hy3",
+      "name": "Hy3",
+      "lab": "tencent",
+      "before": {
+        "input": 0,
+        "output": 0
+      },
+      "after": {
+        "input": 0.132,
+        "output": 0.528
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "tencent/hy3",
+      "name": "Hy3",
+      "lab": "tencent"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "openai/gpt-5-6",
+      "name": "GPT-5.6",
+      "lab": "openai",
+      "before": {
+        "input": 4,
+        "output": 20
+      },
+      "after": {
+        "input": 5,
+        "output": 30
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "openai/gpt-5-6-sol",
+      "name": "GPT-5.6 Sol",
+      "lab": "openai",
+      "before": {
+        "input": 4,
+        "output": 20
+      },
+      "after": {
+        "input": 5,
+        "output": 30
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "thinkingmachines/Inkling",
+      "name": "Inkling",
+      "lab": "thinkingmachines"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-3-7-flash",
+      "name": "Gemini 3.7 Flash",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "morph/morph-glm53-744b",
+      "name": "GLM-5.3",
+      "lab": "morph",
+      "before": {
+        "input": 1.19,
+        "output": 6
+      },
+      "after": {
+        "input": 1.68,
+        "output": 5.28
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "morph/morph-glm53flash",
+      "name": "GLM-5.3-Flash",
+      "lab": "morph",
+      "before": {
+        "input": 0.2,
+        "output": 0.7
+      },
+      "after": {
+        "input": 0.18,
+        "output": 0.6
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "tencent/hy4-preview",
+      "name": "Hy4 preview",
+      "lab": "tencent"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "google/gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "lab": "google",
+      "before": {
+        "input": 2,
+        "output": 10
+      },
+      "after": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "retired",
+      "key": "google/gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "google/gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "lab": "google",
+      "before": {
+        "input": 2,
+        "output": 10
+      },
+      "after": {
+        "input": 4,
+        "output": 20
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "price",
+      "key": "tencent/hy4-flash",
+      "name": "Hy4 flash",
+      "lab": "tencent",
+      "before": {
+        "input": null,
+        "output": null
+      },
+      "after": {
+        "input": 0.07,
+        "output": 0.281
+      }
+    },
+    {
       "date": "2026-11-22",
       "kind": "added",
       "key": "openmoss/mova-360p",
