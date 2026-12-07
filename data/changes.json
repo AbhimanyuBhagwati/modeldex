@@ -2,6 +2,70 @@
   "version": 1,
   "events": [
     {
+      "date": "2026-12-07",
+      "kind": "added",
+      "key": "google/muril-base-cased",
+      "name": "muril-base-cased",
+      "lab": "google"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "added",
+      "key": "kandinsky-lab/kandinsky-imagesr-2-0",
+      "name": "Kandinsky-ImageSR-2.0",
+      "lab": "kandinsky-lab"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "retired",
+      "key": "microsoft/phi-4",
+      "name": "Phi-4",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "retired",
+      "key": "microsoft/phi-4-mini",
+      "name": "Phi-4-mini",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "retired",
+      "key": "microsoft/phi-4-multimodal",
+      "name": "Phi-4-multimodal-instruct",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "retired",
+      "key": "microsoft/phi-4-mini-reasoning",
+      "name": "Phi-4-mini-reasoning",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "retired",
+      "key": "microsoft/phi-4-reasoning",
+      "name": "Phi-4-reasoning",
+      "lab": "microsoft"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "price",
+      "key": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "lab": "qwen",
+      "before": {
+        "input": 1.5,
+        "output": 4.5
+      },
+      "after": {
+        "input": 1.413,
+        "output": 4.24
+      }
+    },
+    {
       "date": "2026-12-06",
       "kind": "added",
       "key": "qwen/wan2-1-t2v-14b",
