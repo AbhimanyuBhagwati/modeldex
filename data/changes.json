@@ -2,6 +2,50 @@
   "version": 1,
   "events": [
     {
+      "date": "2026-12-08",
+      "kind": "added",
+      "key": "upstage/solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "lab": "upstage"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "added",
+      "key": "cohere/cohere-transcribe-2-0",
+      "name": "cohere-transcribe-2.0",
+      "lab": "cohere"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "price",
+      "key": "qwen/qwen3-7-plus",
+      "name": "Qwen3.7 Plus",
+      "lab": "qwen",
+      "before": {
+        "input": 0.4,
+        "output": 1.6
+      },
+      "after": {
+        "input": 0.276,
+        "output": 1.101
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "price",
+      "key": "qwen/qwen3-8-flash",
+      "name": "Qwen3.8 Flash",
+      "lab": "qwen",
+      "before": {
+        "input": 0.15,
+        "output": 0.47
+      },
+      "after": {
+        "input": 0.113,
+        "output": 0.382
+      }
+    },
+    {
       "date": "2026-12-07",
       "kind": "added",
       "key": "google/muril-base-cased",
