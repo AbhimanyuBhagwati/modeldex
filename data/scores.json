@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T21:14:01.248Z",
+  "updatedAt": "2026-12-11T23:39:53.809Z",
   "boards": {
     "eci": {
-      "count": 264,
-      "published": "2026-11-20"
+      "count": 269,
+      "published": "2026-12-08"
     },
     "text": {
       "count": 427,
@@ -23,8 +23,8 @@
       "published": "2026-11-22"
     },
     "webdev": {
-      "count": 166,
-      "published": "2026-12-08"
+      "count": 167,
+      "published": "2026-12-10"
     },
     "vision": {
       "count": 170,
@@ -49,19 +49,19 @@
   },
   "bench": {
     "gpqa": {
-      "count": 351
+      "count": 355
     },
     "swe": {
       "count": 35
     },
     "frontiermath": {
-      "count": 134
+      "count": 136
     },
     "aime": {
-      "count": 329
+      "count": 333
     },
     "simpleqa": {
-      "count": 115
+      "count": 118
     }
   },
   "models": {
@@ -70,7 +70,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 163.9,
+          "score": 163.8,
           "rank": 15,
           "as": "Claude Fable 5"
         },
@@ -95,8 +95,8 @@
           "as": "Claude Fable 5 (High)"
         },
         "webdev": {
-          "score": 1625,
-          "rank": 35,
+          "score": 1626,
+          "rank": 36,
           "as": "Claude Fable 5 (High)"
         },
         "vision": {
@@ -117,7 +117,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 166.7,
+          "score": 166.4,
           "rank": 10,
           "as": "Claude Fable 5.1"
         },
@@ -142,8 +142,8 @@
           "as": "Claude Fable 5.1 (Max)"
         },
         "webdev": {
-          "score": 1741,
-          "rank": 11,
+          "score": 1742,
+          "rank": 10,
           "as": "Claude Fable 5.1 (Max)"
         },
         "vision": {
@@ -163,7 +163,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 172.9,
+          "score": 172.4,
           "rank": 1,
           "as": "Claude Fable 5.2"
         },
@@ -188,8 +188,8 @@
           "as": "Claude Fable 5.2 (Max)"
         },
         "webdev": {
-          "score": 1817,
-          "rank": 1,
+          "score": 1815,
+          "rank": 2,
           "as": "Claude Fable 5.2 (xHigh)"
         },
         "vision": {
@@ -206,12 +206,12 @@
       }
     },
     "anthropic/claude-haiku-4-5-20251001": {
-      "quality": 56,
+      "quality": 54,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 142.7,
-          "rank": 117,
+          "score": 142,
+          "rank": 123,
           "as": "Claude Haiku 4.5"
         },
         "text": {
@@ -236,23 +236,22 @@
         },
         "webdev": {
           "score": 1330,
-          "rank": 142,
+          "rank": 143,
           "as": "Claude Haiku 4.5 (20251001)"
         }
       },
       "bench": {
         "gpqa": 0.605,
-        "aime": 0.358,
-        "simpleqa": 0.132
+        "aime": 0.358
       }
     },
     "anthropic/claude-haiku-5-5": {
-      "quality": 92,
+      "quality": 91,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 160.1,
-          "rank": 23,
+          "rank": 24,
           "as": "Claude Haiku 5.5"
         },
         "text": {
@@ -276,8 +275,8 @@
           "as": "Claude Haiku 5.5 (High)"
         },
         "webdev": {
-          "score": 1593,
-          "rank": 46,
+          "score": 1595,
+          "rank": 47,
           "as": "Claude Haiku 5.5 (High)"
         }
       },
@@ -289,12 +288,12 @@
       }
     },
     "anthropic/claude-opus-4-5-20251101": {
-      "quality": 75,
+      "quality": 74,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 151.7,
-          "rank": 68,
+          "rank": 71,
           "as": "Claude Opus 4.5"
         },
         "text": {
@@ -319,7 +318,7 @@
         },
         "webdev": {
           "score": 1469,
-          "rank": 89,
+          "rank": 90,
           "as": "Claude Opus 4.5 (20251101)"
         }
       },
@@ -330,12 +329,12 @@
       }
     },
     "anthropic/claude-opus-4-6": {
-      "quality": 84,
+      "quality": 82,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 156.2,
-          "rank": 43,
+          "rank": 48,
           "as": "Claude Opus 4.6"
         },
         "text": {
@@ -359,8 +358,8 @@
           "as": "Claude Opus 4.6 (High)"
         },
         "webdev": {
-          "score": 1547,
-          "rank": 63,
+          "score": 1546,
+          "rank": 64,
           "as": "Claude Opus 4.6 (High)"
         },
         "vision": {
@@ -378,12 +377,12 @@
       }
     },
     "anthropic/claude-opus-4-7": {
-      "quality": 87,
+      "quality": 85,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 157.3,
-          "rank": 36,
+          "rank": 40,
           "as": "Claude Opus 4.7"
         },
         "text": {
@@ -407,8 +406,8 @@
           "as": "Claude Opus 4.7 (High)"
         },
         "webdev": {
-          "score": 1557,
-          "rank": 59,
+          "score": 1558,
+          "rank": 60,
           "as": "Claude Opus 4.7 (High)"
         },
         "vision": {
@@ -431,7 +430,7 @@
       "boards": {
         "eci": {
           "score": 159.7,
-          "rank": 26,
+          "rank": 27,
           "as": "Claude Opus 4.8"
         },
         "text": {
@@ -455,8 +454,8 @@
           "as": "Claude Opus 4.8 (High)"
         },
         "webdev": {
-          "score": 1555,
-          "rank": 61,
+          "score": 1556,
+          "rank": 62,
           "as": "Claude Opus 4.8 (High)"
         },
         "vision": {
@@ -477,7 +476,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 164.4,
+          "score": 164.2,
           "rank": 14,
           "as": "Claude Opus 5"
         },
@@ -503,7 +502,7 @@
         },
         "webdev": {
           "score": 1692,
-          "rank": 15,
+          "rank": 16,
           "as": "Claude Opus 5 (Max)"
         },
         "vision": {
@@ -524,7 +523,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 168.3,
+          "score": 167.9,
           "rank": 7,
           "as": "Claude Opus 5.5"
         },
@@ -550,7 +549,7 @@
         },
         "webdev": {
           "score": 1817,
-          "rank": 2,
+          "rank": 1,
           "as": "Claude Opus 5.5 (Max)"
         },
         "vision": {
@@ -567,12 +566,12 @@
       }
     },
     "anthropic/claude-sonnet-4-6": {
-      "quality": 77,
+      "quality": 75,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 152.7,
-          "rank": 62,
+          "score": 152.8,
+          "rank": 67,
           "as": "Claude Sonnet 4.6"
         },
         "text": {
@@ -597,7 +596,7 @@
         },
         "webdev": {
           "score": 1522,
-          "rank": 71,
+          "rank": 72,
           "as": "Claude Sonnet 4.6"
         },
         "vision": {
@@ -614,12 +613,12 @@
       }
     },
     "anthropic/claude-sonnet-5": {
-      "quality": 85,
+      "quality": 84,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.8,
-          "rank": 40,
+          "score": 156.7,
+          "rank": 45,
           "as": "Claude Sonnet 5"
         },
         "text": {
@@ -644,7 +643,7 @@
         },
         "webdev": {
           "score": 1540,
-          "rank": 65,
+          "rank": 66,
           "as": "Claude Sonnet 5 (High)"
         },
         "vision": {
@@ -661,11 +660,11 @@
       }
     },
     "anthropic/claude-sonnet-5-5": {
-      "quality": 95,
+      "quality": 96,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 166.2,
+          "score": 165.9,
           "rank": 13,
           "as": "Claude Sonnet 5.5"
         },
@@ -691,7 +690,7 @@
         },
         "webdev": {
           "score": 1772,
-          "rank": 3,
+          "rank": 4,
           "as": "Claude Sonnet 5.5 (xHigh)"
         },
         "vision": {
@@ -733,19 +732,19 @@
         },
         "webdev": {
           "score": 1237,
-          "rank": 157,
+          "rank": 158,
           "as": "Trinity Large Thinking"
         }
       },
       "bench": {}
     },
     "baidu/ernie-5-5-flash-preview": {
-      "quality": 75,
+      "quality": 76,
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1613,
-          "rank": 42,
+          "score": 1616,
+          "rank": 41,
           "as": "Ernie 5.5 Flash Preview"
         }
       },
@@ -840,12 +839,12 @@
       }
     },
     "bytedance/doubao-seed-2-1-pro-260628": {
-      "quality": 56,
+      "quality": 55,
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1517,
-          "rank": 74,
+          "score": 1518,
+          "rank": 75,
           "as": "Seed2.1 Pro Preview"
         }
       },
@@ -990,8 +989,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 68.6,
-          "rank": 258,
+          "score": 68.7,
+          "rank": 263,
           "as": "DeepSeek Coder 6.7B"
         }
       },
@@ -1002,8 +1001,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 159.2,
-          "rank": 27,
+          "score": 158.9,
+          "rank": 28,
           "as": "DeepSeek V4.1 Flash 1017"
         }
       },
@@ -1015,12 +1014,12 @@
       }
     },
     "deepseek/deepseek-r1": {
-      "quality": 48,
+      "quality": 47,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 138.6,
-          "rank": 137,
+          "rank": 142,
           "as": "DeepSeek-R1"
         },
         "text": {
@@ -1050,12 +1049,12 @@
       }
     },
     "deepseek/deepseek-r1-0528": {
-      "quality": 51,
+      "quality": 50,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 140.7,
-          "rank": 131,
+          "rank": 135,
           "as": "DeepSeek-R1 (May 2025)"
         },
         "text": {
@@ -1121,12 +1120,12 @@
       }
     },
     "deepseek/deepseek-v3": {
-      "quality": 39,
+      "quality": 38,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 131.6,
-          "rank": 162,
+          "score": 131.7,
+          "rank": 167,
           "as": "DeepSeek-V3"
         },
         "text": {
@@ -1156,12 +1155,12 @@
       }
     },
     "deepseek/deepseek-v3-0324": {
-      "quality": 44,
+      "quality": 43,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 135.3,
-          "rank": 148,
+          "rank": 153,
           "as": "DeepSeek-V3 (Mar 2025)"
         },
         "text": {
@@ -1191,12 +1190,12 @@
       }
     },
     "deepseek/deepseek-v3-1": {
-      "quality": 52,
+      "quality": 51,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 140.8,
-          "rank": 127,
+          "score": 140.9,
+          "rank": 131,
           "as": "DeepSeek-V3.1"
         },
         "text": {
@@ -1223,12 +1222,12 @@
       "bench": {}
     },
     "deepseek/deepseek-v3-2": {
-      "quality": 63,
+      "quality": 62,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 146.2,
-          "rank": 97,
+          "rank": 102,
           "as": "DeepSeek-V3.2"
         },
         "text": {
@@ -1253,19 +1252,19 @@
         },
         "webdev": {
           "score": 1362,
-          "rank": 129,
+          "rank": 130,
           "as": "DeepSeek-V3.2 (Thinking)"
         }
       },
       "bench": {}
     },
     "deepseek/deepseek-v4-1-flash": {
-      "quality": 86,
+      "quality": 85,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.9,
-          "rank": 39,
+          "score": 156.8,
+          "rank": 42,
           "as": "DeepSeek V4.1 Flash"
         },
         "text": {
@@ -1289,8 +1288,8 @@
           "as": "DeepSeek-V4.1-Flash-20260910 (Max)"
         },
         "webdev": {
-          "score": 1659,
-          "rank": 24,
+          "score": 1657,
+          "rank": 25,
           "as": "DeepSeek-V4.1-Flash-20261017 (Max)"
         },
         "vision": {
@@ -1307,12 +1306,12 @@
       }
     },
     "deepseek/deepseek-v4-flash": {
-      "quality": 65,
+      "quality": 64,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 146.9,
-          "rank": 93,
+          "rank": 98,
           "as": "DeepSeek-V4-Flash"
         },
         "text": {
@@ -1344,12 +1343,12 @@
       "bench": {}
     },
     "deepseek/deepseek-v4-flash-0731": {
-      "quality": 79,
+      "quality": 78,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.3,
-          "rank": 57,
+          "rank": 61,
           "as": "DeepSeek V4 Flash 0731"
         }
       },
@@ -1361,12 +1360,12 @@
       }
     },
     "deepseek/deepseek-v4-pro": {
-      "quality": 71,
+      "quality": 70,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 150.2,
-          "rank": 76,
+          "rank": 81,
           "as": "DeepSeek-V4-Pro"
         },
         "text": {
@@ -1391,7 +1390,7 @@
         },
         "webdev": {
           "score": 1449,
-          "rank": 94,
+          "rank": 95,
           "as": "DeepSeek-V4-Pro"
         }
       },
@@ -1404,12 +1403,12 @@
       }
     },
     "deepseek/deepseek-v4-pro-0813": {
-      "quality": 83,
+      "quality": 81,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 155.9,
-          "rank": 46,
+          "rank": 51,
           "as": "DeepSeek V4 Pro 0813"
         }
       },
@@ -1421,12 +1420,12 @@
       }
     },
     "fmr-at-amazon/ergo": {
-      "quality": 76,
+      "quality": 75,
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1617,
-          "rank": 40,
+          "score": 1616,
+          "rank": 43,
           "as": "Ergo"
         }
       },
@@ -1438,12 +1437,12 @@
       }
     },
     "google/gemini-2-5-flash": {
-      "quality": 52,
+      "quality": 51,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 140.8,
-          "rank": 128,
+          "rank": 132,
           "as": "Gemini 2.5 Flash (Jun 2025)"
         },
         "text": {
@@ -1498,8 +1497,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 133,
-          "rank": 158,
+          "score": 133.1,
+          "rank": 163,
           "as": "Gemini 2.5 Flash-Lite (Jun 2025)"
         },
         "text": {
@@ -1531,12 +1530,12 @@
       "bench": {}
     },
     "google/gemini-2-5-pro": {
-      "quality": 61,
+      "quality": 60,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 144.9,
-          "rank": 104,
+          "rank": 109,
           "as": "Gemini 2.5 Pro (Jun 2025)"
         },
         "text": {
@@ -1561,7 +1560,7 @@
         },
         "webdev": {
           "score": 1227,
-          "rank": 159,
+          "rank": 160,
           "as": "Gemini 2.5 Pro"
         },
         "vision": {
@@ -1595,12 +1594,12 @@
       "bench": {}
     },
     "google/gemini-3-1-flash-lite": {
-      "quality": 61,
+      "quality": 59,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 145,
-          "rank": 103,
+          "score": 144.6,
+          "rank": 111,
           "as": "Gemini 3.1 Flash-Lite"
         },
         "text": {
@@ -1625,7 +1624,7 @@
         },
         "webdev": {
           "score": 1256,
-          "rank": 152,
+          "rank": 153,
           "as": "Gemini 3.1 Flash-Lite Preview"
         },
         "vision": {
@@ -1658,12 +1657,12 @@
       "bench": {}
     },
     "google/gemini-3-1-pro-preview": {
-      "quality": 83,
+      "quality": 82,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 156.1,
-          "rank": 45,
+          "rank": 49,
           "as": "Gemini 3.1 Pro"
         },
         "text": {
@@ -1688,7 +1687,7 @@
         },
         "webdev": {
           "score": 1447,
-          "rank": 95,
+          "rank": 96,
           "as": "Gemini 3.1 Pro Preview"
         },
         "vision": {
@@ -1705,12 +1704,12 @@
       }
     },
     "google/gemini-3-1-pro-preview-customtools": {
-      "quality": 83,
+      "quality": 82,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 156.1,
-          "rank": 45,
+          "rank": 49,
           "as": "Gemini 3.1 Pro"
         }
       },
@@ -1719,12 +1718,12 @@
       }
     },
     "google/gemini-3-5-flash": {
-      "quality": 82,
+      "quality": 81,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 155.3,
-          "rank": 49,
+          "rank": 53,
           "as": "Gemini 3.5 Flash"
         },
         "text": {
@@ -1749,7 +1748,7 @@
         },
         "webdev": {
           "score": 1500,
-          "rank": 80,
+          "rank": 81,
           "as": "Gemini 3.5 Flash (High)"
         },
         "vision": {
@@ -1767,12 +1766,12 @@
       }
     },
     "google/gemini-3-5-flash-lite": {
-      "quality": 63,
+      "quality": 61,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 145.6,
-          "rank": 99,
+          "score": 145.5,
+          "rank": 106,
           "as": "Gemini 3.5 Flash-Lite"
         },
         "text": {
@@ -1797,7 +1796,7 @@
         },
         "webdev": {
           "score": 1434,
-          "rank": 105,
+          "rank": 106,
           "as": "Gemini 3.5 Flash-Lite"
         },
         "vision": {
@@ -1813,12 +1812,12 @@
       }
     },
     "google/gemini-3-6-flash": {
-      "quality": 81,
+      "quality": 80,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 155.1,
-          "rank": 50,
+          "rank": 54,
           "as": "Gemini 3.6 Flash"
         },
         "text": {
@@ -1843,7 +1842,7 @@
         },
         "webdev": {
           "score": 1538,
-          "rank": 66,
+          "rank": 67,
           "as": "Gemini 3.6 Flash (High)"
         },
         "vision": {
@@ -1860,12 +1859,12 @@
       }
     },
     "google/gemini-3-7-flash": {
-      "quality": 89,
+      "quality": 88,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 158.2,
-          "rank": 30,
+          "rank": 34,
           "as": "Gemini 3.7 Flash"
         },
         "text": {
@@ -1890,7 +1889,7 @@
         },
         "webdev": {
           "score": 1589,
-          "rank": 48,
+          "rank": 49,
           "as": "Gemini 3.7 Flash (High)"
         },
         "vision": {
@@ -1907,12 +1906,12 @@
       }
     },
     "google/gemini-3-8-flash": {
-      "quality": 90,
+      "quality": 89,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 158.6,
-          "rank": 28,
+          "rank": 30,
           "as": "Gemini 3.8 Flash"
         },
         "text": {
@@ -1937,7 +1936,7 @@
         },
         "webdev": {
           "score": 1584,
-          "rank": 49,
+          "rank": 50,
           "as": "Gemini 3.8 Flash (High)"
         },
         "vision": {
@@ -1954,12 +1953,12 @@
       }
     },
     "google/gemini-3-flash-preview": {
-      "quality": 76,
+      "quality": 75,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 152.3,
-          "rank": 65,
+          "rank": 68,
           "as": "Gemini 3 Flash"
         },
         "text": {
@@ -1984,7 +1983,7 @@
         },
         "webdev": {
           "score": 1440,
-          "rank": 98,
+          "rank": 99,
           "as": "Gemini 3 Flash"
         },
         "vision": {
@@ -2023,7 +2022,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 166.3,
+          "score": 165.9,
           "rank": 12,
           "as": "Gemini 4 Argon"
         },
@@ -2048,8 +2047,8 @@
           "as": "Gemini 4 Argon (High)"
         },
         "webdev": {
-          "score": 1682,
-          "rank": 18,
+          "score": 1685,
+          "rank": 19,
           "as": "Gemini 4 Argon (High)"
         }
       },
@@ -2065,8 +2064,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 168.9,
-          "rank": 4,
+          "score": 168.5,
+          "rank": 5,
           "as": "Gemini 4 Carbon"
         },
         "text": {
@@ -2102,7 +2101,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 166.3,
+          "score": 166.1,
           "rank": 11,
           "as": "Gemini 4 Hydrogen"
         },
@@ -2128,7 +2127,7 @@
         },
         "webdev": {
           "score": 1700,
-          "rank": 14,
+          "rank": 15,
           "as": "Gemini 4 Hydrogen (xHigh)"
         }
       },
@@ -2140,12 +2139,12 @@
       }
     },
     "google/gemini-4-neon": {
-      "quality": 100,
+      "quality": 99,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 171.6,
-          "rank": 2,
+          "score": 170.8,
+          "rank": 3,
           "as": "Gemini 4 Neon"
         },
         "text": {
@@ -2169,7 +2168,7 @@
           "as": "Gemini 4 Neon (High)"
         },
         "webdev": {
-          "score": 1759,
+          "score": 1761,
           "rank": 6,
           "as": "Gemini 4 Neon (xHigh)"
         }
@@ -2213,8 +2212,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 112.5,
-          "rank": 209,
+          "score": 112.6,
+          "rank": 214,
           "as": "Gemma 2 9B"
         },
         "text": {
@@ -2283,12 +2282,12 @@
       }
     },
     "google/gemma-3-27b-it": {
-      "quality": 35,
+      "quality": 34,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 127.6,
-          "rank": 172,
+          "score": 127.7,
+          "rank": 177,
           "as": "Gemma 3 27B"
         },
         "text": {
@@ -2353,12 +2352,12 @@
       }
     },
     "google/gemma-4-26b-a4b-it": {
-      "quality": 54,
+      "quality": 53,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 141.6,
-          "rank": 122,
+          "score": 141.8,
+          "rank": 126,
           "as": "Gemma 4 26B A4B"
         },
         "text": {
@@ -2382,8 +2381,8 @@
           "as": "Gemma 4 26B A4B"
         },
         "webdev": {
-          "score": 1359,
-          "rank": 132,
+          "score": 1358,
+          "rank": 133,
           "as": "Gemma 4 26B A4B"
         },
         "vision": {
@@ -2398,12 +2397,12 @@
       }
     },
     "google/gemma-4-31b-it": {
-      "quality": 59,
+      "quality": 61,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 144.1,
-          "rank": 109,
+          "score": 145.5,
+          "rank": 106,
           "as": "Gemma 4 31B IT"
         },
         "text": {
@@ -2428,7 +2427,7 @@
         },
         "webdev": {
           "score": 1371,
-          "rank": 126,
+          "rank": 128,
           "as": "Gemma 4 31B"
         },
         "vision": {
@@ -2496,7 +2495,7 @@
         },
         "webdev": {
           "score": 1193,
-          "rank": 162,
+          "rank": 163,
           "as": "Granite 4.1 8B"
         }
       },
@@ -2572,19 +2571,19 @@
         },
         "webdev": {
           "score": 1170,
-          "rank": 163,
+          "rank": 164,
           "as": "Mercury 2"
         }
       },
       "bench": {}
     },
     "meta/llama-3-1-405b": {
-      "quality": 36,
+      "quality": 35,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 127.9,
-          "rank": 170,
+          "score": 128,
+          "rank": 175,
           "as": "Llama 3.1-405B"
         },
         "text": {
@@ -2618,8 +2617,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 124.7,
-          "rank": 184,
+          "score": 124.8,
+          "rank": 189,
           "as": "Llama 3.1-70B"
         },
         "text": {
@@ -2649,12 +2648,12 @@
       }
     },
     "meta/llama-3-1-8b-instruct": {
-      "quality": 21,
+      "quality": 20,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 111,
-          "rank": 210,
+          "rank": 215,
           "as": "Llama 3.1-8B"
         },
         "text": {
@@ -2756,12 +2755,12 @@
       }
     },
     "meta/llama-3-3-70b-instruct": {
-      "quality": 33,
+      "quality": 32,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 126.2,
-          "rank": 178,
+          "rank": 183,
           "as": "Llama 3.3 70B"
         },
         "text": {
@@ -2795,8 +2794,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 127.7,
-          "rank": 171,
+          "score": 127.8,
+          "rank": 176,
           "as": "Llama 4 Scout"
         },
         "text": {
@@ -2831,12 +2830,12 @@
       }
     },
     "meta/meta-llama-3-70b-instruct": {
-      "quality": 29,
+      "quality": 28,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 121.4,
-          "rank": 189,
+          "score": 121.5,
+          "rank": 194,
           "as": "Llama 3-70B"
         }
       },
@@ -2851,7 +2850,7 @@
       "boards": {
         "eci": {
           "score": 109.3,
-          "rank": 213,
+          "rank": 218,
           "as": "Llama 3-8B"
         }
       },
@@ -2861,17 +2860,17 @@
       }
     },
     "meta/muse-ember-1-0": {
-      "quality": 89,
+      "quality": 88,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 158.1,
-          "rank": 31,
+          "score": 158.3,
+          "rank": 33,
           "as": "Muse Ember"
         },
         "webdev": {
-          "score": 1583,
-          "rank": 51,
+          "score": 1582,
+          "rank": 53,
           "as": "Muse Ember (Max)"
         }
       },
@@ -2881,24 +2880,34 @@
       }
     },
     "meta/muse-ember-1-1": {
-      "quality": 83,
-      "basis": "webdev",
+      "quality": 92,
+      "basis": "eci",
       "boards": {
+        "eci": {
+          "score": 160.3,
+          "rank": 22,
+          "as": "Muse Ember 1.1"
+        },
         "webdev": {
-          "score": 1642,
+          "score": 1646,
           "rank": 29,
           "as": "Muse Ember 1.1 (Max)"
         }
       },
-      "bench": {}
+      "bench": {
+        "gpqa": 0.923,
+        "frontiermath": 0.8,
+        "aime": 0.997,
+        "simpleqa": 0.296
+      }
     },
     "meta/muse-spark-1-1": {
-      "quality": 80,
+      "quality": 79,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.8,
-          "rank": 53,
+          "rank": 58,
           "as": "Muse Spark 1.1"
         },
         "text": {
@@ -2922,8 +2931,8 @@
           "as": "Muse Spark 1.1"
         },
         "webdev": {
-          "score": 1542,
-          "rank": 64,
+          "score": 1541,
+          "rank": 65,
           "as": "Muse Spark 1.1"
         },
         "vision": {
@@ -2937,12 +2946,12 @@
       }
     },
     "meta/muse-spark-1-2": {
-      "quality": 81,
+      "quality": 79,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 154.8,
-          "rank": 52,
+          "score": 154.9,
+          "rank": 57,
           "as": "Muse Spark 1.2"
         },
         "text": {
@@ -2966,8 +2975,8 @@
           "as": "Muse Spark 1.2 (xHigh)"
         },
         "webdev": {
-          "score": 1533,
-          "rank": 69,
+          "score": 1534,
+          "rank": 70,
           "as": "Muse Spark 1.2 (xHigh)"
         },
         "vision": {
@@ -2985,7 +2994,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 158.1,
+          "score": 158.3,
           "rank": 32,
           "as": "Muse Spark 1.3"
         },
@@ -3010,8 +3019,8 @@
           "as": "Muse Spark 1.3 (Max)"
         },
         "webdev": {
-          "score": 1651,
-          "rank": 27,
+          "score": 1652,
+          "rank": 28,
           "as": "Muse Spark 1.3 (Max)"
         },
         "vision": {
@@ -3026,12 +3035,12 @@
       }
     },
     "meta/muse-spark-open-816b-a42b": {
-      "quality": 82,
+      "quality": 81,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 155.4,
-          "rank": 48,
+          "score": 155.5,
+          "rank": 52,
           "as": "Muse Spark Open"
         }
       },
@@ -3047,7 +3056,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 161.7,
+          "score": 161.6,
           "rank": 19,
           "as": "Muse Wonder"
         },
@@ -3072,8 +3081,8 @@
           "as": "Muse Wonder (Max)"
         },
         "webdev": {
-          "score": 1644,
-          "rank": 28,
+          "score": 1643,
+          "rank": 30,
           "as": "Muse Wonder (Max)"
         }
       },
@@ -3083,12 +3092,12 @@
       }
     },
     "microsoft/phi-2": {
-      "quality": 13,
+      "quality": 12,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 96.7,
-          "rank": 231,
+          "score": 96.8,
+          "rank": 236,
           "as": "Phi-2"
         }
       },
@@ -3112,7 +3121,7 @@
       "boards": {
         "eci": {
           "score": 110.8,
-          "rank": 211,
+          "rank": 216,
           "as": "phi-3-mini 3.8B"
         },
         "text": {
@@ -3144,7 +3153,7 @@
       "boards": {
         "eci": {
           "score": 110.8,
-          "rank": 211,
+          "rank": 216,
           "as": "phi-3-mini 3.8B"
         },
         "text": {
@@ -3171,12 +3180,12 @@
       "bench": {}
     },
     "microsoft/phi-4": {
-      "quality": 37,
+      "quality": 36,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 129.3,
-          "rank": 167,
+          "rank": 172,
           "as": "Phi-4"
         },
         "text": {
@@ -3231,7 +3240,7 @@
         },
         "webdev": {
           "score": 1299,
-          "rank": 146,
+          "rank": 147,
           "as": "MiniMax-M2"
         }
       },
@@ -3263,7 +3272,7 @@
         },
         "webdev": {
           "score": 1384,
-          "rank": 124,
+          "rank": 125,
           "as": "MiniMax-M2.1 Preview"
         }
       },
@@ -3295,7 +3304,7 @@
         },
         "webdev": {
           "score": 1386,
-          "rank": 121,
+          "rank": 122,
           "as": "MiniMax-M2.5"
         }
       },
@@ -3327,7 +3336,7 @@
         },
         "webdev": {
           "score": 1398,
-          "rank": 116,
+          "rank": 118,
           "as": "MiniMax-M2.7"
         }
       },
@@ -3338,8 +3347,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 147.8,
-          "rank": 86,
+          "score": 148.9,
+          "rank": 87,
           "as": "MiniMax-M3"
         },
         "text": {
@@ -3364,7 +3373,7 @@
         },
         "webdev": {
           "score": 1484,
-          "rank": 85,
+          "rank": 86,
           "as": "MiniMax-M3"
         },
         "vision": {
@@ -3383,9 +3392,21 @@
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1584,
-          "rank": 50,
+          "score": 1583,
+          "rank": 51,
           "as": "MiniMax-M3.1-Flash"
+        }
+      },
+      "bench": {}
+    },
+    "minimax/MiniMax-M4": {
+      "quality": 93,
+      "basis": "webdev",
+      "boards": {
+        "webdev": {
+          "score": 1732,
+          "rank": 12,
+          "as": "MiniMax-M4"
         }
       },
       "bench": {}
@@ -3429,8 +3450,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 103.1,
-          "rank": 219,
+          "score": 103.2,
+          "rank": 224,
           "as": "Mistral 7B v0.1"
         }
       },
@@ -3477,8 +3498,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 103.1,
-          "rank": 219,
+          "score": 103.2,
+          "rank": 224,
           "as": "Mistral 7B v0.1"
         }
       },
@@ -3510,7 +3531,7 @@
         },
         "webdev": {
           "score": 1233,
-          "rank": 158,
+          "rank": 159,
           "as": "Mistral Large 3"
         },
         "vision": {
@@ -3526,8 +3547,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 154.5,
-          "rank": 54,
+          "score": 154.9,
+          "rank": 55,
           "as": "Mistral Large 4"
         },
         "text": {
@@ -3551,8 +3572,8 @@
           "as": "Mistral Large 4"
         },
         "webdev": {
-          "score": 1569,
-          "rank": 56,
+          "score": 1571,
+          "rank": 57,
           "as": "Mistral Large 4"
         },
         "vision": {
@@ -3564,12 +3585,12 @@
       "bench": {}
     },
     "mistral/mistral-medium-2604": {
-      "quality": 54,
+      "quality": 49,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 141.6,
-          "rank": 121,
+          "score": 140.2,
+          "rank": 138,
           "as": "Mistral Medium 3.5"
         },
         "text": {
@@ -3594,7 +3615,7 @@
         },
         "webdev": {
           "score": 1263,
-          "rank": 150,
+          "rank": 151,
           "as": "Mistral Medium 3.5"
         },
         "vision": {
@@ -3606,12 +3627,12 @@
       "bench": {}
     },
     "mistral/mistral-nemo-instruct-2407": {
-      "quality": 23,
+      "quality": 22,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 114,
-          "rank": 203,
+          "rank": 209,
           "as": "Mistral NeMo"
         }
       },
@@ -3654,8 +3675,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 113.4,
-          "rank": 206,
+          "score": 113.3,
+          "rank": 211,
           "as": "Mixtral 8x7B"
         },
         "text": {
@@ -3684,12 +3705,12 @@
       }
     },
     "moonshot/kimi-k2-5": {
-      "quality": 69,
+      "quality": 68,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 148.8,
-          "rank": 82,
+          "rank": 88,
           "as": "Kimi K2.5"
         },
         "text": {
@@ -3713,8 +3734,8 @@
           "as": "Kimi K2.5 (Thinking)"
         },
         "webdev": {
-          "score": 1437,
-          "rank": 101,
+          "score": 1436,
+          "rank": 102,
           "as": "Kimi K2.5 (Thinking)"
         },
         "vision": {
@@ -3729,12 +3750,12 @@
       }
     },
     "moonshot/kimi-k2-6": {
-      "quality": 75,
+      "quality": 74,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 151.7,
-          "rank": 67,
+          "score": 151.8,
+          "rank": 70,
           "as": "Kimi K2.6"
         },
         "text": {
@@ -3759,7 +3780,7 @@
         },
         "webdev": {
           "score": 1509,
-          "rank": 77,
+          "rank": 78,
           "as": "Kimi K2.6"
         },
         "vision": {
@@ -3777,17 +3798,17 @@
       }
     },
     "moonshot/kimi-k2-7-code": {
-      "quality": 73,
+      "quality": 72,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 151.1,
-          "rank": 71,
+          "score": 151.2,
+          "rank": 76,
           "as": "Kimi K2.7 Code"
         },
         "webdev": {
           "score": 1475,
-          "rank": 88,
+          "rank": 89,
           "as": "Kimi K2.7 Code"
         }
       },
@@ -3799,12 +3820,12 @@
       }
     },
     "moonshot/kimi-k2-instruct": {
-      "quality": 62,
+      "quality": 61,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 145.4,
-          "rank": 101,
+          "score": 145.5,
+          "rank": 105,
           "as": "Kimi K2 Thinking"
         },
         "text": {
@@ -3836,7 +3857,7 @@
       "boards": {
         "eci": {
           "score": 158.4,
-          "rank": 29,
+          "rank": 31,
           "as": "Kimi K3"
         },
         "text": {
@@ -3861,7 +3882,7 @@
         },
         "webdev": {
           "score": 1660,
-          "rank": 23,
+          "rank": 24,
           "as": "Kimi K3 (Max)"
         }
       },
@@ -3902,20 +3923,20 @@
           "as": "Kimi K3.1 Pro (Max)"
         },
         "webdev": {
-          "score": 1680,
-          "rank": 19,
+          "score": 1681,
+          "rank": 20,
           "as": "Kimi K3.1 Pro (Max)"
         }
       },
       "bench": {}
     },
     "morph/morph-dsv41flash": {
-      "quality": 86,
+      "quality": 85,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.9,
-          "rank": 39,
+          "score": 156.8,
+          "rank": 42,
           "as": "DeepSeek V4.1 Flash"
         },
         "text": {
@@ -3939,8 +3960,8 @@
           "as": "DeepSeek-V4.1-Flash-20260910 (Max)"
         },
         "webdev": {
-          "score": 1659,
-          "rank": 24,
+          "score": 1657,
+          "rank": 25,
           "as": "DeepSeek-V4.1-Flash-20261017 (Max)"
         },
         "vision": {
@@ -3961,8 +3982,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 159.2,
-          "rank": 27,
+          "score": 158.9,
+          "rank": 28,
           "as": "DeepSeek V4.1 Flash 1017"
         }
       },
@@ -3974,12 +3995,12 @@
       }
     },
     "morph/morph-dsv4flash": {
-      "quality": 79,
+      "quality": 78,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.3,
-          "rank": 57,
+          "rank": 61,
           "as": "DeepSeek V4 Flash 0731"
         }
       },
@@ -3991,12 +4012,12 @@
       }
     },
     "morph/morph-glm52-744b": {
-      "quality": 78,
+      "quality": 77,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 153,
-          "rank": 60,
+          "score": 153.1,
+          "rank": 63,
           "as": "GLM-5.2"
         },
         "text": {
@@ -4021,7 +4042,7 @@
         },
         "webdev": {
           "score": 1608,
-          "rank": 44,
+          "rank": 45,
           "as": "GLM-5.2 (Max)"
         }
       },
@@ -4034,12 +4055,12 @@
       }
     },
     "morph/morph-glm53-744b": {
-      "quality": 86,
+      "quality": 85,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.9,
-          "rank": 38,
+          "score": 157,
+          "rank": 41,
           "as": "GLM-5.3"
         },
         "text": {
@@ -4064,7 +4085,7 @@
         },
         "webdev": {
           "score": 1622,
-          "rank": 37,
+          "rank": 38,
           "as": "GLM-5.3 (Max)"
         }
       },
@@ -4076,12 +4097,12 @@
       }
     },
     "morph/morph-glm53flash": {
-      "quality": 78,
+      "quality": 77,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 153.6,
-          "rank": 58,
+          "score": 153.7,
+          "rank": 62,
           "as": "GLM-5.3-Flash"
         },
         "text": {
@@ -4106,7 +4127,7 @@
         },
         "webdev": {
           "score": 1612,
-          "rank": 43,
+          "rank": 44,
           "as": "GLM-5.3-Flash"
         },
         "vision": {
@@ -4127,7 +4148,7 @@
       "boards": {
         "eci": {
           "score": 158.4,
-          "rank": 29,
+          "rank": 31,
           "as": "Kimi K3"
         },
         "text": {
@@ -4152,7 +4173,7 @@
         },
         "webdev": {
           "score": 1660,
-          "rank": 23,
+          "rank": 24,
           "as": "Kimi K3 (Max)"
         }
       },
@@ -4193,24 +4214,34 @@
           "as": "Kimi K3.1 Pro (Max)"
         },
         "webdev": {
-          "score": 1680,
-          "rank": 19,
+          "score": 1681,
+          "rank": 20,
           "as": "Kimi K3.1 Pro (Max)"
         }
       },
       "bench": {}
     },
     "morph/morph-qwen4-35b-a3b": {
-      "quality": 66,
-      "basis": "webdev",
+      "quality": 72,
+      "basis": "eci",
       "boards": {
+        "eci": {
+          "score": 151.3,
+          "rank": 75,
+          "as": "Qwen4-35B-A3B"
+        },
         "webdev": {
-          "score": 1563,
-          "rank": 57,
+          "score": 1565,
+          "rank": 58,
           "as": "Qwen4-35B-A3B"
         }
       },
-      "bench": {}
+      "bench": {
+        "gpqa": 0.88,
+        "frontiermath": 0.495,
+        "aime": 0.967,
+        "simpleqa": 0.129
+      }
     },
     "nvidia/llama-3_3-nemotron-super-49b-v1_5": {
       "quality": 46,
@@ -4267,12 +4298,12 @@
       "bench": {}
     },
     "openai/gpt-4-1": {
-      "quality": 45,
+      "quality": 44,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 136.1,
-          "rank": 146,
+          "score": 136.2,
+          "rank": 151,
           "as": "GPT-4.1"
         },
         "text": {
@@ -4310,12 +4341,12 @@
       }
     },
     "openai/gpt-4-1-mini": {
-      "quality": 43,
+      "quality": 42,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 134.3,
-          "rank": 152,
+          "score": 134.4,
+          "rank": 157,
           "as": "GPT-4.1 mini"
         },
         "text": {
@@ -4352,12 +4383,12 @@
       }
     },
     "openai/gpt-4o": {
-      "quality": 36,
+      "quality": 35,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 128.1,
-          "rank": 169,
+          "rank": 174,
           "as": "GPT-4o (May 2024)"
         },
         "text": {
@@ -4397,7 +4428,7 @@
       "boards": {
         "eci": {
           "score": 127.2,
-          "rank": 174,
+          "rank": 179,
           "as": "GPT-4o (Aug 2024)"
         },
         "text": {
@@ -4434,12 +4465,12 @@
       }
     },
     "openai/gpt-4o-2024-11-20": {
-      "quality": 37,
+      "quality": 36,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 128.8,
-          "rank": 168,
+          "rank": 173,
           "as": "GPT-4o (Nov 2024)"
         }
       },
@@ -4450,12 +4481,12 @@
       }
     },
     "openai/gpt-4o-mini": {
-      "quality": 30,
+      "quality": 29,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 123.9,
-          "rank": 185,
+          "score": 124,
+          "rank": 190,
           "as": "GPT-4o mini"
         },
         "text": {
@@ -4492,12 +4523,12 @@
       }
     },
     "openai/gpt-5": {
-      "quality": 71,
+      "quality": 69,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 150,
-          "rank": 77,
+          "rank": 83,
           "as": "GPT-5"
         },
         "text": {
@@ -4521,8 +4552,8 @@
           "as": "GPT-5 Chat"
         },
         "webdev": {
-          "score": 1418,
-          "rank": 108,
+          "score": 1417,
+          "rank": 109,
           "as": "GPT-5 (Medium)"
         },
         "vision": {
@@ -4540,12 +4571,12 @@
       }
     },
     "openai/gpt-5-1": {
-      "quality": 73,
+      "quality": 71,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 150.9,
-          "rank": 72,
+          "rank": 78,
           "as": "GPT-5.1"
         },
         "text": {
@@ -4570,7 +4601,7 @@
         },
         "webdev": {
           "score": 1397,
-          "rank": 118,
+          "rank": 119,
           "as": "GPT-5.1 (Medium)"
         },
         "vision": {
@@ -4587,12 +4618,12 @@
       }
     },
     "openai/gpt-5-2": {
-      "quality": 79,
+      "quality": 78,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.5,
-          "rank": 55,
+          "rank": 59,
           "as": "GPT-5.2"
         },
         "text": {
@@ -4617,7 +4648,7 @@
         },
         "webdev": {
           "score": 1419,
-          "rank": 107,
+          "rank": 108,
           "as": "GPT-5.2"
         },
         "vision": {
@@ -4640,7 +4671,7 @@
       "boards": {
         "eci": {
           "score": 157.3,
-          "rank": 37,
+          "rank": 39,
           "as": "GPT-5.2 Pro"
         }
       },
@@ -4653,7 +4684,7 @@
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1407,
+          "score": 1406,
           "rank": 127,
           "as": "GPT-5.3-Codex (Codex Harness)"
         }
@@ -4663,12 +4694,12 @@
       }
     },
     "openai/gpt-5-4": {
-      "quality": 88,
+      "quality": 87,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 157.8,
-          "rank": 33,
+          "rank": 36,
           "as": "GPT-5.4"
         },
         "text": {
@@ -4693,7 +4724,7 @@
         },
         "webdev": {
           "score": 1462,
-          "rank": 92,
+          "rank": 93,
           "as": "GPT-5.4 (High, Codex Harness)"
         },
         "vision": {
@@ -4711,12 +4742,12 @@
       }
     },
     "openai/gpt-5-4-mini": {
-      "quality": 70,
+      "quality": 69,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 149.4,
-          "rank": 80,
+          "score": 149.5,
+          "rank": 85,
           "as": "GPT-5.4 Mini"
         },
         "text": {
@@ -4758,12 +4789,12 @@
       }
     },
     "openai/gpt-5-4-nano": {
-      "quality": 64,
+      "quality": 63,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 146.4,
-          "rank": 96,
+          "score": 146.5,
+          "rank": 100,
           "as": "GPT-5.4 Nano"
         },
         "text": {
@@ -4805,7 +4836,7 @@
       "boards": {
         "eci": {
           "score": 160.2,
-          "rank": 22,
+          "rank": 23,
           "as": "GPT-5.4 Pro"
         }
       },
@@ -4820,8 +4851,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 160.1,
-          "rank": 24,
+          "score": 160,
+          "rank": 25,
           "as": "GPT-5.5"
         },
         "text": {
@@ -4845,8 +4876,8 @@
           "as": "GPT-5.5 (High)"
         },
         "webdev": {
-          "score": 1512,
-          "rank": 76,
+          "score": 1513,
+          "rank": 77,
           "as": "GPT-5.5 (xHigh, Codex Harness)"
         },
         "vision": {
@@ -4877,12 +4908,12 @@
       }
     },
     "openai/gpt-5-6-luna": {
-      "quality": 85,
+      "quality": 84,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.7,
-          "rank": 41,
+          "score": 156.8,
+          "rank": 43,
           "as": "GPT-5.6 Luna"
         },
         "text": {
@@ -4907,7 +4938,7 @@
         },
         "webdev": {
           "score": 1520,
-          "rank": 73,
+          "rank": 74,
           "as": "GPT-5.6 Luna (xHigh, Codex Harness)"
         },
         "vision": {
@@ -4928,7 +4959,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 162.8,
+          "score": 162.7,
           "rank": 17,
           "as": "GPT-5.6 Sol"
         },
@@ -4954,7 +4985,7 @@
         },
         "webdev": {
           "score": 1616,
-          "rank": 41,
+          "rank": 42,
           "as": "GPT-5.6 Sol (xHigh, Codex Harness)"
         },
         "vision": {
@@ -4971,11 +5002,11 @@
       }
     },
     "openai/gpt-5-6-terra": {
-      "quality": 92,
+      "quality": 93,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 160.6,
+          "score": 160.7,
           "rank": 21,
           "as": "GPT-5.6 Terra"
         },
@@ -5001,7 +5032,7 @@
         },
         "webdev": {
           "score": 1521,
-          "rank": 72,
+          "rank": 73,
           "as": "GPT-5.6 Terra (xHigh, Codex Harness)"
         },
         "vision": {
@@ -5018,12 +5049,12 @@
       }
     },
     "openai/gpt-5-mini": {
-      "quality": 63,
+      "quality": 62,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 146,
-          "rank": 98,
+          "score": 146.1,
+          "rank": 103,
           "as": "GPT-5 mini"
         },
         "text": {
@@ -5061,12 +5092,12 @@
       }
     },
     "openai/gpt-5-nano": {
-      "quality": 49,
+      "quality": 48,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 139.2,
-          "rank": 136,
+          "score": 139.3,
+          "rank": 141,
           "as": "GPT-5 nano"
         },
         "text": {
@@ -5103,12 +5134,12 @@
       }
     },
     "openai/gpt-5-pro": {
-      "quality": 74,
+      "quality": 73,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 151.3,
-          "rank": 70,
+          "score": 151.4,
+          "rank": 73,
           "as": "GPT-5 Pro"
         }
       },
@@ -5121,7 +5152,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 168.3,
+          "score": 168,
           "rank": 6,
           "as": "GPT-6.1 Sol"
         },
@@ -5146,7 +5177,7 @@
           "as": "GPT-6.1 Sol (Max)"
         },
         "webdev": {
-          "score": 1747,
+          "score": 1748,
           "rank": 9,
           "as": "GPT-6.1 Sol (Max)"
         },
@@ -5168,7 +5199,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 167.1,
+          "score": 166.8,
           "rank": 9,
           "as": "GPT-6.1 Terra"
         },
@@ -5193,8 +5224,8 @@
           "as": "GPT-6.1 Terra (Max)"
         },
         "webdev": {
-          "score": 1690,
-          "rank": 16,
+          "score": 1692,
+          "rank": 17,
           "as": "GPT-6.1 Terra (Max)"
         },
         "vision": {
@@ -5211,12 +5242,12 @@
       }
     },
     "openai/gpt-6-2-astra": {
-      "quality": 99,
+      "quality": 100,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 171.4,
-          "rank": 3,
+          "score": 170.8,
+          "rank": 2,
           "as": "GPT-6.2 Astra"
         },
         "text": {
@@ -5240,8 +5271,8 @@
           "as": "GPT-6.2 Astra (Max)"
         },
         "webdev": {
-          "score": 1769,
-          "rank": 4,
+          "score": 1772,
+          "rank": 3,
           "as": "GPT-6.2 Astra (Max)"
         }
       },
@@ -5257,7 +5288,7 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 168.1,
+          "score": 167.6,
           "rank": 8,
           "as": "GPT-6.2 Sol"
         },
@@ -5295,12 +5326,12 @@
       }
     },
     "openai/gpt-6-astra": {
-      "quality": 98,
+      "quality": 99,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 168.9,
-          "rank": 5,
+          "score": 168.5,
+          "rank": 4,
           "as": "GPT-6 Astra"
         },
         "text": {
@@ -5324,7 +5355,7 @@
           "as": "GPT-6 Astra (Max)"
         },
         "webdev": {
-          "score": 1764,
+          "score": 1765,
           "rank": 5,
           "as": "GPT-6 Astra (Max)"
         },
@@ -5346,8 +5377,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.4,
-          "rank": 42,
+          "score": 156.7,
+          "rank": 45,
           "as": "GPT-6 Luna"
         },
         "text": {
@@ -5372,7 +5403,7 @@
         },
         "webdev": {
           "score": 1578,
-          "rank": 54,
+          "rank": 55,
           "as": "GPT-6 Luna (Max)"
         },
         "vision": {
@@ -5419,7 +5450,7 @@
         },
         "webdev": {
           "score": 1674,
-          "rank": 20,
+          "rank": 21,
           "as": "GPT-6 Sol (Max)"
         },
         "vision": {
@@ -5453,12 +5484,12 @@
       "bench": {}
     },
     "openai/gpt-oss-120b": {
-      "quality": 50,
+      "quality": 49,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 140.3,
-          "rank": 133,
+          "score": 140.2,
+          "rank": 137,
           "as": "gpt-oss-120b"
         },
         "text": {
@@ -5492,8 +5523,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 135,
-          "rank": 150,
+          "score": 135.1,
+          "rank": 155,
           "as": "gpt-oss-20b"
         },
         "text": {
@@ -5523,12 +5554,12 @@
       }
     },
     "openai/o3": {
-      "quality": 66,
+      "quality": 65,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 147,
-          "rank": 90,
+          "rank": 96,
           "as": "o3"
         },
         "text": {
@@ -5566,12 +5597,12 @@
       }
     },
     "openai/o3-pro": {
-      "quality": 67,
+      "quality": 66,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 147.4,
-          "rank": 88,
+          "rank": 93,
           "as": "o3-pro"
         }
       },
@@ -5582,8 +5613,8 @@
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1351,
-          "rank": 136,
+          "score": 1350,
+          "rank": 137,
           "as": "Laguna M.1"
         }
       },
@@ -5594,8 +5625,8 @@
       "basis": "webdev",
       "boards": {
         "webdev": {
-          "score": 1303,
-          "rank": 145,
+          "score": 1304,
+          "rank": 146,
           "as": "Laguna XS.2"
         }
       },
@@ -5660,7 +5691,7 @@
       "boards": {
         "eci": {
           "score": 131.2,
-          "rank": 163,
+          "rank": 168,
           "as": "Qwen2.5-Max"
         },
         "text": {
@@ -5729,12 +5760,12 @@
       }
     },
     "qwen/qwen2-5-72b-instruct": {
-      "quality": 35,
+      "quality": 34,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 127.2,
-          "rank": 173,
+          "score": 127.3,
+          "rank": 178,
           "as": "Qwen2.5-72B"
         },
         "text": {
@@ -5777,20 +5808,20 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 69.1,
-          "rank": 257,
+          "score": 69.3,
+          "rank": 262,
           "as": "Qwen2.5-Coder-0.5B"
         }
       },
       "bench": {}
     },
     "qwen/qwen2-5-coder-1-5b-instruct": {
-      "quality": 10,
+      "quality": 9,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 89.7,
-          "rank": 238,
+          "score": 89.8,
+          "rank": 244,
           "as": "Qwen2.5-Coder (1.5B)"
         }
       },
@@ -5802,19 +5833,19 @@
       "boards": {
         "eci": {
           "score": 113.9,
-          "rank": 205,
+          "rank": 210,
           "as": "Qwen2.5-Coder-14B"
         }
       },
       "bench": {}
     },
     "qwen/qwen2-5-coder-32b-instruct": {
-      "quality": 26,
+      "quality": 25,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 118.7,
-          "rank": 196,
+          "score": 118.8,
+          "rank": 202,
           "as": "Qwen2.5-Coder-32B"
         },
         "text": {
@@ -5841,12 +5872,12 @@
       "bench": {}
     },
     "qwen/qwen2-5-coder-3b-instruct": {
-      "quality": 14,
+      "quality": 13,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 97.4,
-          "rank": 228,
+          "score": 97.3,
+          "rank": 233,
           "as": "Qwen2.5-Coder-3B"
         }
       },
@@ -5857,8 +5888,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 107.7,
-          "rank": 214,
+          "score": 107.8,
+          "rank": 219,
           "as": "Qwen2.5-Coder (7B)"
         }
       },
@@ -5910,12 +5941,12 @@
       }
     },
     "qwen/qwen3-14b": {
-      "quality": 45,
+      "quality": 44,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 136.1,
-          "rank": 145,
+          "score": 136.2,
+          "rank": 150,
           "as": "Qwen3-14B"
         }
       },
@@ -5925,12 +5956,12 @@
       }
     },
     "qwen/qwen3-235b-a22b": {
-      "quality": 48,
+      "quality": 47,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 138.4,
-          "rank": 138,
+          "rank": 144,
           "as": "Qwen3-235B-A22B"
         },
         "text": {
@@ -5959,12 +5990,12 @@
       }
     },
     "qwen/qwen3-235b-a22b-instruct-2507": {
-      "quality": 47,
+      "quality": 46,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 138,
-          "rank": 140,
+          "rank": 145,
           "as": "Qwen3-235B-A22B-Instruct (Jul 2025)"
         },
         "text": {
@@ -5991,12 +6022,12 @@
       "bench": {}
     },
     "qwen/qwen3-30b-a3b": {
-      "quality": 43,
+      "quality": 41,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 134.3,
-          "rank": 152,
+          "score": 134.4,
+          "rank": 158,
           "as": "Qwen3-30B-A3B"
         },
         "text": {
@@ -6026,12 +6057,12 @@
       }
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
-      "quality": 43,
+      "quality": 42,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 134.9,
-          "rank": 151,
+          "score": 135,
+          "rank": 156,
           "as": "Qwen3-30B-A3B-Instruct (Jul 2025)"
         },
         "text": {
@@ -6065,8 +6096,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 136.9,
-          "rank": 142,
+          "score": 137,
+          "rank": 147,
           "as": "Qwen3-32B"
         },
         "text": {
@@ -6138,7 +6169,7 @@
         },
         "webdev": {
           "score": 1361,
-          "rank": 130,
+          "rank": 131,
           "as": "Qwen3.5-122B-A10B"
         },
         "vision": {
@@ -6174,8 +6205,8 @@
           "as": "Qwen3.5-27B"
         },
         "webdev": {
-          "score": 1358,
-          "rank": 134,
+          "score": 1357,
+          "rank": 135,
           "as": "Qwen3.5-27B"
         },
         "vision": {
@@ -6187,12 +6218,12 @@
       "bench": {}
     },
     "qwen/qwen3-5-35b-a3b": {
-      "quality": 59,
+      "quality": 57,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 144,
-          "rank": 110,
+          "rank": 116,
           "as": "Qwen3.5-35B-A3B"
         },
         "text": {
@@ -6217,7 +6248,7 @@
         },
         "webdev": {
           "score": 1253,
-          "rank": 153,
+          "rank": 154,
           "as": "Qwen3.5-35B-A3B"
         }
       },
@@ -6227,12 +6258,12 @@
       }
     },
     "qwen/qwen3-5-397b-a17b": {
-      "quality": 68,
+      "quality": 66,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 147.9,
-          "rank": 85,
+          "rank": 91,
           "as": "Qwen3.5 397B-A17B"
         },
         "text": {
@@ -6257,7 +6288,7 @@
         },
         "webdev": {
           "score": 1400,
-          "rank": 114,
+          "rank": 115,
           "as": "Qwen3.5-397B-A17B"
         },
         "vision": {
@@ -6281,12 +6312,12 @@
       }
     },
     "qwen/qwen3-5-9b": {
-      "quality": 49,
+      "quality": 48,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 139.5,
-          "rank": 135,
+          "score": 139.6,
+          "rank": 140,
           "as": "Qwen3.5-9B"
         }
       },
@@ -6296,12 +6327,12 @@
       }
     },
     "qwen/qwen3-5-flash": {
-      "quality": 58,
+      "quality": 57,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 143.9,
-          "rank": 112,
+          "score": 144,
+          "rank": 117,
           "as": "Qwen 3.5 Flash (hosted 35B-A3B)"
         },
         "text": {
@@ -6326,7 +6357,7 @@
         },
         "webdev": {
           "score": 1243,
-          "rank": 155,
+          "rank": 156,
           "as": "Qwen3.5-Flash"
         }
       },
@@ -6338,12 +6369,12 @@
       }
     },
     "qwen/qwen3-5-plus": {
-      "quality": 67,
+      "quality": 65,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 147.2,
-          "rank": 89,
+          "score": 147.3,
+          "rank": 95,
           "as": "Qwen 3.5 Plus (hosted 397B-A17B)"
         }
       },
@@ -6354,12 +6385,12 @@
       }
     },
     "qwen/qwen3-6-27b": {
-      "quality": 65,
+      "quality": 63,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 146.8,
-          "rank": 94,
+          "rank": 99,
           "as": "Qwen3.6 27B"
         }
       },
@@ -6370,12 +6401,12 @@
       }
     },
     "qwen/qwen3-6-35b-a3b": {
-      "quality": 59,
+      "quality": 58,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 144.1,
-          "rank": 108,
+          "score": 144.2,
+          "rank": 114,
           "as": "Qwen 3.6 35B-A3B"
         }
       },
@@ -6386,12 +6417,12 @@
       }
     },
     "qwen/qwen3-6-flash": {
-      "quality": 57,
+      "quality": 56,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 143.8,
-          "rank": 113,
+          "score": 143.9,
+          "rank": 118,
           "as": "Qwen 3.6 Flash"
         }
       },
@@ -6403,12 +6434,12 @@
       }
     },
     "qwen/qwen3-6-plus": {
-      "quality": 70,
+      "quality": 68,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 148.9,
-          "rank": 81,
+          "rank": 86,
           "as": "Qwen 3.6 Plus"
         },
         "text": {
@@ -6433,7 +6464,7 @@
         },
         "webdev": {
           "score": 1462,
-          "rank": 91,
+          "rank": 92,
           "as": "Qwen3.6-Plus"
         }
       },
@@ -6456,12 +6487,12 @@
       }
     },
     "qwen/qwen3-7-max": {
-      "quality": 79,
+      "quality": 78,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.4,
-          "rank": 56,
+          "rank": 60,
           "as": "Qwen3.7-Max"
         },
         "text": {
@@ -6486,7 +6517,7 @@
         },
         "webdev": {
           "score": 1516,
-          "rank": 75,
+          "rank": 76,
           "as": "Qwen3.7-Max (20260517)"
         }
       },
@@ -6499,12 +6530,12 @@
       }
     },
     "qwen/qwen3-7-plus": {
-      "quality": 68,
+      "quality": 67,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 147.9,
-          "rank": 84,
+          "score": 148,
+          "rank": 90,
           "as": "Qwen3.7-Plus"
         },
         "text": {
@@ -6540,12 +6571,12 @@
       }
     },
     "qwen/qwen3-8-27b": {
-      "quality": 76,
+      "quality": 73,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 152.6,
-          "rank": 64,
+          "score": 151.3,
+          "rank": 74,
           "as": "Qwen 3.8 27B"
         },
         "text": {
@@ -6570,7 +6601,7 @@
         },
         "webdev": {
           "score": 1590,
-          "rank": 47,
+          "rank": 48,
           "as": "Qwen3.8-27B"
         },
         "vision": {
@@ -6586,24 +6617,24 @@
       }
     },
     "qwen/qwen3-8-flash-next": {
-      "quality": 79,
+      "quality": 78,
       "basis": "webdev",
       "boards": {
         "webdev": {
           "score": 1625,
-          "rank": 36,
+          "rank": 37,
           "as": "Qwen3.8-Flash-Next"
         }
       },
       "bench": {}
     },
     "qwen/qwen3-8-max": {
-      "quality": 87,
+      "quality": 86,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 157.5,
-          "rank": 35,
+          "score": 157.4,
+          "rank": 38,
           "as": "Qwen 3.8 Max"
         },
         "text": {
@@ -6628,7 +6659,7 @@
         },
         "webdev": {
           "score": 1671,
-          "rank": 21,
+          "rank": 22,
           "as": "Qwen3.8-Max"
         },
         "vision": {
@@ -6640,12 +6671,12 @@
       "bench": {}
     },
     "qwen/qwen3-8b": {
-      "quality": 40,
+      "quality": 39,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 132.2,
-          "rank": 160,
+          "score": 132.3,
+          "rank": 165,
           "as": "Qwen3-8B"
         }
       },
@@ -6714,16 +6745,26 @@
       "bench": {}
     },
     "qwen/qwen4-35b-a3b": {
-      "quality": 66,
-      "basis": "webdev",
+      "quality": 72,
+      "basis": "eci",
       "boards": {
+        "eci": {
+          "score": 151.3,
+          "rank": 75,
+          "as": "Qwen4-35B-A3B"
+        },
         "webdev": {
-          "score": 1563,
-          "rank": 57,
+          "score": 1565,
+          "rank": 58,
           "as": "Qwen4-35B-A3B"
         }
       },
-      "bench": {}
+      "bench": {
+        "gpqa": 0.88,
+        "frontiermath": 0.495,
+        "aime": 0.967,
+        "simpleqa": 0.129
+      }
     },
     "qwen/qwen4-max": {
       "quality": 91,
@@ -6731,12 +6772,12 @@
       "boards": {
         "eci": {
           "score": 159.8,
-          "rank": 25,
+          "rank": 26,
           "as": "Qwen4-Max"
         },
         "webdev": {
-          "score": 1744,
-          "rank": 10,
+          "score": 1741,
+          "rank": 11,
           "as": "Qwen4-Max (xHigh)"
         }
       },
@@ -6816,8 +6857,8 @@
           "as": "Step 5 Preview"
         },
         "webdev": {
-          "score": 1574,
-          "rank": 55,
+          "score": 1576,
+          "rank": 56,
           "as": "Step 5 Preview (High)"
         },
         "vision": {
@@ -6853,8 +6894,8 @@
           "as": "Hy3"
         },
         "webdev": {
-          "score": 1508,
-          "rank": 79,
+          "score": 1507,
+          "rank": 80,
           "as": "Hy3"
         }
       },
@@ -6886,43 +6927,43 @@
         },
         "webdev": {
           "score": 1359,
-          "rank": 131,
+          "rank": 132,
           "as": "Hy3 preview"
         }
       },
       "bench": {}
     },
     "tencent/hy4": {
-      "quality": 85,
+      "quality": 84,
       "basis": "webdev",
       "boards": {
         "webdev": {
           "score": 1655,
-          "rank": 26,
+          "rank": 27,
           "as": "Hy4"
         }
       },
       "bench": {}
     },
     "tencent/hy4-preview": {
-      "quality": 81,
+      "quality": 80,
       "basis": "webdev",
       "boards": {
         "webdev": {
           "score": 1632,
-          "rank": 33,
+          "rank": 34,
           "as": "Hy4 preview"
         }
       },
       "bench": {}
     },
     "thinkingmachines/Inkling": {
-      "quality": 69,
+      "quality": 67,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 148.4,
-          "rank": 83,
+          "score": 148.5,
+          "rank": 89,
           "as": "Inkling"
         },
         "text": {
@@ -6947,7 +6988,7 @@
         },
         "webdev": {
           "score": 1414,
-          "rank": 109,
+          "rank": 110,
           "as": "Inkling"
         }
       },
@@ -6958,8 +6999,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 151.7,
-          "rank": 69,
+          "score": 151.6,
+          "rank": 72,
           "as": "Inkling 2 Mini"
         },
         "text": {
@@ -6978,8 +7019,8 @@
           "as": "Inkling 2 Mini"
         },
         "webdev": {
-          "score": 1559,
-          "rank": 58,
+          "score": 1560,
+          "rank": 59,
           "as": "Inkling 2 Mini"
         },
         "vision": {
@@ -6996,9 +7037,14 @@
       }
     },
     "thinkingmachines/Inkling-2-Small": {
-      "quality": 63,
-      "basis": "text",
+      "quality": 90,
+      "basis": "eci",
       "boards": {
+        "eci": {
+          "score": 158.9,
+          "rank": 28,
+          "as": "Inkling 2 Small"
+        },
         "text": {
           "score": 1403,
           "rank": 158,
@@ -7015,8 +7061,8 @@
           "as": "Inkling 2 Small"
         },
         "webdev": {
-          "score": 1640,
-          "rank": 31,
+          "score": 1639,
+          "rank": 32,
           "as": "Inkling 2 Small"
         },
         "vision": {
@@ -7028,12 +7074,12 @@
       "bench": {}
     },
     "thinkingmachines/Inkling-Small": {
-      "quality": 72,
+      "quality": 71,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 150.7,
-          "rank": 74,
+          "score": 150.8,
+          "rank": 79,
           "as": "Inkling-Small"
         },
         "text": {
@@ -7058,7 +7104,7 @@
         },
         "webdev": {
           "score": 1408,
-          "rank": 110,
+          "rank": 111,
           "as": "Inkling-Small"
         },
         "vision": {
@@ -7074,8 +7120,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 74.1,
-          "rank": 253,
+          "score": 74.3,
+          "rank": 258,
           "as": "Falcon-7B"
         }
       },
@@ -7107,7 +7153,7 @@
         },
         "webdev": {
           "score": 1369,
-          "rank": 128,
+          "rank": 129,
           "as": "Solar Pro 4"
         }
       },
@@ -7119,7 +7165,7 @@
       "boards": {
         "eci": {
           "score": 152.2,
-          "rank": 66,
+          "rank": 69,
           "as": "Grok 4.20"
         }
       },
@@ -7131,12 +7177,12 @@
       }
     },
     "xai/grok-4-3": {
-      "quality": 71,
+      "quality": 70,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 149.9,
-          "rank": 78,
+          "score": 150,
+          "rank": 82,
           "as": "Grok 4.3 Beta"
         },
         "text": {
@@ -7161,7 +7207,7 @@
         },
         "webdev": {
           "score": 1358,
-          "rank": 133,
+          "rank": 134,
           "as": "Grok 4.3"
         },
         "vision": {
@@ -7178,12 +7224,12 @@
       }
     },
     "xai/grok-4-5": {
-      "quality": 81,
+      "quality": 79,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 154.9,
-          "rank": 51,
+          "rank": 56,
           "as": "Grok 4.5"
         },
         "text": {
@@ -7208,7 +7254,7 @@
         },
         "webdev": {
           "score": 1552,
-          "rank": 62,
+          "rank": 63,
           "as": "Grok 4.5"
         },
         "vision": {
@@ -7229,8 +7275,8 @@
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 157.6,
-          "rank": 34,
+          "score": 157.8,
+          "rank": 36,
           "as": "Grok 4.6"
         },
         "text": {
@@ -7272,12 +7318,12 @@
       }
     },
     "xai/grok-4-7": {
-      "quality": 84,
+      "quality": 83,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.2,
-          "rank": 43,
+          "score": 156.5,
+          "rank": 47,
           "as": "Grok 4.7"
         },
         "text": {
@@ -7302,7 +7348,7 @@
         },
         "webdev": {
           "score": 1640,
-          "rank": 30,
+          "rank": 31,
           "as": "Grok 4.7 (xHigh)"
         },
         "vision": {
@@ -7395,7 +7441,7 @@
         },
         "webdev": {
           "score": 1636,
-          "rank": 32,
+          "rank": 33,
           "as": "MiMo-V2.6-Flash"
         },
         "vision": {
@@ -7431,8 +7477,8 @@
           "as": "MiMo-V2.6-Pro"
         },
         "webdev": {
-          "score": 1625,
-          "rank": 34,
+          "score": 1626,
+          "rank": 35,
           "as": "MiMo-V2.6-Pro"
         },
         "vision": {
@@ -7555,7 +7601,7 @@
         },
         "webdev": {
           "score": 1342,
-          "rank": 138,
+          "rank": 139,
           "as": "GLM-4.6"
         }
       },
@@ -7589,12 +7635,12 @@
       "bench": {}
     },
     "zai/glm-4-7": {
-      "quality": 57,
+      "quality": 56,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 143.4,
-          "rank": 114,
+          "rank": 119,
           "as": "GLM-4.7"
         },
         "text": {
@@ -7619,7 +7665,7 @@
         },
         "webdev": {
           "score": 1436,
-          "rank": 102,
+          "rank": 103,
           "as": "GLM-4.7"
         }
       },
@@ -7660,12 +7706,12 @@
       }
     },
     "zai/glm-5": {
-      "quality": 64,
+      "quality": 63,
       "basis": "eci",
       "boards": {
         "eci": {
           "score": 146.5,
-          "rank": 95,
+          "rank": 101,
           "as": "GLM-5"
         },
         "text": {
@@ -7690,7 +7736,7 @@
         },
         "webdev": {
           "score": 1435,
-          "rank": 103,
+          "rank": 104,
           "as": "GLM-5"
         }
       },
@@ -7701,12 +7747,12 @@
       }
     },
     "zai/glm-5-1": {
-      "quality": 72,
+      "quality": 71,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 150.6,
-          "rank": 75,
+          "score": 150.7,
+          "rank": 80,
           "as": "GLM-5.1"
         },
         "text": {
@@ -7731,7 +7777,7 @@
         },
         "webdev": {
           "score": 1508,
-          "rank": 78,
+          "rank": 79,
           "as": "GLM-5.1"
         }
       },
@@ -7744,12 +7790,12 @@
       }
     },
     "zai/glm-5-2": {
-      "quality": 78,
+      "quality": 77,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 153,
-          "rank": 60,
+          "score": 153.1,
+          "rank": 63,
           "as": "GLM-5.2"
         },
         "text": {
@@ -7774,7 +7820,7 @@
         },
         "webdev": {
           "score": 1608,
-          "rank": 44,
+          "rank": 45,
           "as": "GLM-5.2 (Max)"
         }
       },
@@ -7787,12 +7833,12 @@
       }
     },
     "zai/glm-5-3": {
-      "quality": 86,
+      "quality": 85,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 156.9,
-          "rank": 38,
+          "score": 157,
+          "rank": 41,
           "as": "GLM-5.3"
         },
         "text": {
@@ -7817,7 +7863,7 @@
         },
         "webdev": {
           "score": 1622,
-          "rank": 37,
+          "rank": 38,
           "as": "GLM-5.3 (Max)"
         }
       },
@@ -7829,12 +7875,12 @@
       }
     },
     "zai/glm-5-3-flash": {
-      "quality": 78,
+      "quality": 77,
       "basis": "eci",
       "boards": {
         "eci": {
-          "score": 153.6,
-          "rank": 58,
+          "score": 153.7,
+          "rank": 62,
           "as": "GLM-5.3-Flash"
         },
         "text": {
@@ -7859,7 +7905,7 @@
         },
         "webdev": {
           "score": 1612,
-          "rank": 43,
+          "rank": 44,
           "as": "GLM-5.3-Flash"
         },
         "vision": {
@@ -7875,12 +7921,17 @@
       }
     },
     "zai/glm-5-4": {
-      "quality": 90,
-      "basis": "webdev",
+      "quality": 84,
+      "basis": "eci",
       "boards": {
+        "eci": {
+          "score": 156.8,
+          "rank": 44,
+          "as": "GLM-5.4"
+        },
         "webdev": {
-          "score": 1688,
-          "rank": 17,
+          "score": 1691,
+          "rank": 18,
           "as": "GLM-5.4 (Max)"
         }
       },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:57:19.749Z",
+  "updatedAt": "2026-12-11T23:39:53.809Z",
   "providers": {
     "302ai": {
       "name": "302.AI",
@@ -858,6 +858,10 @@
       "name": "Requesty",
       "url": "https://requesty.ai/solution/llm-routing/models"
     },
+    "respan": {
+      "name": "Respan",
+      "url": "https://respan.ai/docs/gateway/overview"
+    },
     "routing-run": {
       "name": "routing.run",
       "url": "https://app.routing.run/docs"
@@ -1628,8 +1632,8 @@
           "input": 0.06,
           "output": 0.18,
           "context": 131072,
-          "throughput": 78,
-          "latencyMs": 326,
+          "throughput": 80,
+          "latencyMs": 348,
           "tools": true
         }
       ]
@@ -1717,8 +1721,8 @@
           "input": 0.06,
           "output": 0.18,
           "context": 131072,
-          "throughput": 97,
-          "latencyMs": 370,
+          "throughput": 116,
+          "latencyMs": 394,
           "tools": true
         }
       ]
@@ -1856,8 +1860,24 @@
           "official": false
         },
         {
+          "provider": "llmgateway",
+          "model": "ling-3.2-flash",
+          "input": 0.3,
+          "output": 0.9,
+          "context": 262144,
+          "official": false
+        },
+        {
           "provider": "kilo",
           "model": "inclusionai/ling-3.2-flash",
+          "input": 0.3,
+          "output": 0.9,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model": "deepinfra/ling-3.2-flash",
           "input": 0.3,
           "output": 0.9,
           "context": 262144,
@@ -1876,7 +1896,7 @@
           "model": "inclusionai/ling-3.2-flash",
           "input": 0.3,
           "output": 0.9,
-          "context": 1048576,
+          "context": 262144,
           "official": false
         },
         {
@@ -1935,8 +1955,8 @@
         {
           "provider": "saygm",
           "model": "claude-fable-5",
-          "input": 8.755,
-          "output": 43.775,
+          "input": 7.725,
+          "output": 38.625,
           "context": 1000000,
           "official": false
         },
@@ -2404,8 +2424,16 @@
         {
           "provider": "saygm",
           "model": "claude-fable-5-1",
-          "input": 8.24,
-          "output": 41.2,
+          "input": 7.725,
+          "output": 38.625,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-fable-5.1",
+          "input": 9.5,
+          "output": 47.5,
           "context": 1000000,
           "official": false
         },
@@ -2825,8 +2853,16 @@
         {
           "provider": "saygm",
           "model": "claude-fable-5-2",
-          "input": 7.004,
-          "output": 35.02,
+          "input": 6.18,
+          "output": 30.9,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-fable-5.2",
+          "input": 7.6,
+          "output": 38,
           "context": 1000000,
           "official": false
         },
@@ -3150,8 +3186,8 @@
         {
           "provider": "saygm",
           "model": "claude-haiku-4-5",
-          "input": 0.824,
-          "output": 4.12,
+          "input": 0.7725,
+          "output": 3.8625,
           "context": 200000,
           "official": false
         },
@@ -3571,8 +3607,16 @@
         {
           "provider": "saygm",
           "model": "claude-haiku-5-5",
-          "input": 0.0824,
-          "output": 0.412,
+          "input": 0.07725,
+          "output": 0.38625,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-haiku-5.5",
+          "input": 0.095,
+          "output": 0.475,
           "context": 1000000,
           "official": false
         },
@@ -4664,19 +4708,19 @@
           "official": false
         },
         {
+          "provider": "saygm",
+          "model": "claude-opus-4-7",
+          "input": 3.8625,
+          "output": 19.3125,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "poe",
           "model": "anthropic/claude-opus-4.7",
           "input": 4.2929,
           "output": 21.4646,
           "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "saygm",
-          "model": "claude-opus-4-7",
-          "input": 4.3775,
-          "output": 21.8875,
-          "context": 1000000,
           "official": false
         },
         {
@@ -5101,19 +5145,19 @@
           "official": false
         },
         {
+          "provider": "saygm",
+          "model": "claude-opus-4-8",
+          "input": 3.8625,
+          "output": 19.3125,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "poe",
           "model": "anthropic/claude-opus-4.8",
           "input": 4.2929,
           "output": 21.4646,
           "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "saygm",
-          "model": "claude-opus-4-8",
-          "input": 4.3775,
-          "output": 21.8875,
-          "context": 1000000,
           "official": false
         },
         {
@@ -5580,8 +5624,16 @@
         {
           "provider": "saygm",
           "model": "claude-opus-5",
-          "input": 4.3775,
-          "output": 21.8875,
+          "input": 3.8625,
+          "output": 19.3125,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-opus-5",
+          "input": 4.75,
+          "output": 23.75,
           "context": 1000000,
           "official": false
         },
@@ -6049,8 +6101,16 @@
         {
           "provider": "saygm",
           "model": "claude-opus-5-5",
-          "input": 3.502,
-          "output": 17.51,
+          "input": 3.09,
+          "output": 15.45,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-opus-5.5",
+          "input": 3.8,
+          "output": 19,
           "context": 1000000,
           "official": false
         },
@@ -6502,8 +6562,8 @@
         {
           "provider": "saygm",
           "model": "claude-sonnet-4-6",
-          "input": 2.472,
-          "output": 12.36,
+          "input": 2.3175,
+          "output": 11.5875,
           "context": 1000000,
           "official": false
         },
@@ -7003,8 +7063,16 @@
         {
           "provider": "saygm",
           "model": "claude-sonnet-5",
-          "input": 1.648,
-          "output": 8.24,
+          "input": 1.545,
+          "output": 7.725,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-sonnet-5",
+          "input": 1.9,
+          "output": 9.5,
           "context": 1000000,
           "official": false
         },
@@ -7480,8 +7548,16 @@
         {
           "provider": "saygm",
           "model": "claude-sonnet-5-5",
-          "input": 1.751,
-          "output": 8.755,
+          "input": 1.545,
+          "output": 7.725,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "claude-sonnet-5.5",
+          "input": 1.9,
+          "output": 9.5,
           "context": 1000000,
           "official": false
         },
@@ -7996,11 +8072,27 @@
     "baidu/ernie-5-5-flash-preview": {
       "offers": [
         {
+          "provider": "llmgateway",
+          "model": "ernie-5.5-flash-preview",
+          "input": 0.28,
+          "output": 1.13,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "kilo",
           "model": "baidu/ernie-5.5-flash-preview",
           "input": 0.28,
           "output": 1.13,
           "context": 1024000,
+          "official": false
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model": "baidu/ernie-5.5-flash-preview",
+          "input": 0.28,
+          "output": 1.13,
+          "context": 1048576,
           "official": false
         },
         {
@@ -9037,7 +9129,7 @@
       "offers": [
         {
           "provider": "cohere",
-          "model": "north-mini-code-1-0",
+          "model": "north-mini-code-1.0",
           "input": 0,
           "output": 0,
           "context": 256000,
@@ -9916,25 +10008,25 @@
       ],
       "hf": [
         {
-          "provider": "sail-research",
-          "name": "Sail Research",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=sail-research",
-          "input": 0.02,
-          "output": 0.2,
-          "context": 1048576,
-          "throughput": 50,
-          "latencyMs": 1371,
-          "tools": true
-        },
-        {
           "provider": "tenstorrent",
           "name": "Tenstorrent",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=tenstorrent",
           "input": 0.051,
           "output": 0.25,
           "context": 1048576,
-          "throughput": 85,
-          "latencyMs": 1074,
+          "throughput": 79,
+          "latencyMs": 1314,
+          "tools": true
+        },
+        {
+          "provider": "sail-research",
+          "name": "Sail Research",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=sail-research",
+          "input": 0.026,
+          "output": 0.26,
+          "context": 1048576,
+          "throughput": 110,
+          "latencyMs": 978,
           "tools": true
         },
         {
@@ -9944,8 +10036,8 @@
           "input": 0.045,
           "output": 0.27,
           "context": 1048576,
-          "throughput": 89,
-          "latencyMs": 243,
+          "throughput": 79,
+          "latencyMs": 416,
           "tools": true
         },
         {
@@ -9955,8 +10047,8 @@
           "input": 0.055,
           "output": 0.29,
           "context": 1048576,
-          "throughput": 86,
-          "latencyMs": 1210,
+          "throughput": 98,
+          "latencyMs": 1125,
           "tools": true
         },
         {
@@ -9966,8 +10058,8 @@
           "input": 0.098,
           "output": 0.294,
           "context": 1048576,
-          "throughput": 115,
-          "latencyMs": 589,
+          "throughput": 126,
+          "latencyMs": 525,
           "tools": true
         },
         {
@@ -9977,8 +10069,8 @@
           "input": 0.05,
           "output": 0.3,
           "context": 1048576,
-          "throughput": 127,
-          "latencyMs": 1032,
+          "throughput": 155,
+          "latencyMs": 883,
           "tools": true
         },
         {
@@ -9988,8 +10080,8 @@
           "input": 0.075,
           "output": 0.3,
           "context": 1048576,
-          "throughput": 50,
-          "latencyMs": 3773,
+          "throughput": 93,
+          "latencyMs": 1441,
           "tools": true
         },
         {
@@ -9999,8 +10091,8 @@
           "input": 0.075,
           "output": 0.3,
           "context": 1048576,
-          "throughput": 67,
-          "latencyMs": 1592,
+          "throughput": 99,
+          "latencyMs": 1070,
           "tools": true
         },
         {
@@ -10010,8 +10102,8 @@
           "input": 0.08,
           "output": 0.33,
           "context": 1048576,
-          "throughput": 197,
-          "latencyMs": 574,
+          "throughput": 199,
+          "latencyMs": 401,
           "tools": true
         },
         {
@@ -10021,8 +10113,19 @@
           "input": 0.105,
           "output": 0.42,
           "context": 1048576,
-          "throughput": 235,
-          "latencyMs": 523,
+          "throughput": 178,
+          "latencyMs": 625,
+          "tools": true
+        },
+        {
+          "provider": "particle-ai",
+          "name": "Particle Ai",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=particle-ai",
+          "input": 0.09,
+          "output": 0.45,
+          "context": 1048576,
+          "throughput": 205,
+          "latencyMs": 711,
           "tools": true
         },
         {
@@ -10032,8 +10135,8 @@
           "input": 0.12,
           "output": 0.48,
           "context": 1048576,
-          "throughput": 143,
-          "latencyMs": 611,
+          "throughput": 155,
+          "latencyMs": 582,
           "tools": true
         },
         {
@@ -10043,8 +10146,19 @@
           "input": 0.036,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 77,
-          "latencyMs": 370,
+          "throughput": 164,
+          "latencyMs": 298,
+          "tools": true
+        },
+        {
+          "provider": "reka",
+          "name": "Reka",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=reka",
+          "input": 0.1,
+          "output": 0.5,
+          "context": 1048576,
+          "throughput": 110,
+          "latencyMs": 570,
           "tools": true
         },
         {
@@ -10054,8 +10168,8 @@
           "input": 0.059,
           "output": 0.52,
           "context": 1048576,
-          "throughput": 124,
-          "latencyMs": 486,
+          "throughput": 163,
+          "latencyMs": 400,
           "tools": true
         },
         {
@@ -10065,8 +10179,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 129,
-          "latencyMs": 755,
+          "throughput": 164,
+          "latencyMs": 575,
           "tools": true
         },
         {
@@ -10076,8 +10190,8 @@
           "input": 0.21,
           "output": 0.62,
           "context": 1048576,
-          "throughput": 190,
-          "latencyMs": 451,
+          "throughput": 194,
+          "latencyMs": 547,
           "tools": true
         },
         {
@@ -10087,8 +10201,8 @@
           "input": 0.08,
           "output": 0.635,
           "context": 1040000,
-          "throughput": 141,
-          "latencyMs": 327,
+          "throughput": 162,
+          "latencyMs": 220,
           "tools": true
         },
         {
@@ -10098,19 +10212,8 @@
           "input": 0.194,
           "output": 0.7,
           "context": 1048576,
-          "throughput": 175,
-          "latencyMs": 600,
-          "tools": true
-        },
-        {
-          "provider": "doubleword",
-          "name": "Doubleword",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=doubleword",
-          "input": 0.18,
-          "output": 0.72,
-          "context": 1048576,
-          "throughput": 130,
-          "latencyMs": 329,
+          "throughput": 194,
+          "latencyMs": 364,
           "tools": true
         },
         {
@@ -10120,8 +10223,8 @@
           "input": 0.18,
           "output": 0.72,
           "context": 1000000,
-          "throughput": 123,
-          "latencyMs": 1256,
+          "throughput": 153,
+          "latencyMs": 1168,
           "tools": true
         },
         {
@@ -10131,8 +10234,8 @@
           "input": 0.195,
           "output": 0.78,
           "context": 1048576,
-          "throughput": 135,
-          "latencyMs": 664,
+          "throughput": 168,
+          "latencyMs": 675,
           "tools": true
         },
         {
@@ -10142,8 +10245,8 @@
           "input": 0.15,
           "output": 0.8,
           "context": 1048576,
-          "throughput": 149,
-          "latencyMs": 488,
+          "throughput": 120,
+          "latencyMs": 848,
           "tools": true
         },
         {
@@ -10153,8 +10256,19 @@
           "input": 0.18,
           "output": 0.8,
           "context": 1048576,
-          "throughput": 120,
-          "latencyMs": 309,
+          "throughput": 119,
+          "latencyMs": 391,
+          "tools": true
+        },
+        {
+          "provider": "together",
+          "name": "Together AI",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=together",
+          "input": 0.2,
+          "output": 0.8,
+          "context": 1048576,
+          "throughput": 200,
+          "latencyMs": 428,
           "tools": true
         },
         {
@@ -10164,19 +10278,8 @@
           "input": 0.2117,
           "output": 0.876,
           "context": 1048576,
-          "throughput": 165,
-          "latencyMs": 630,
-          "tools": true
-        },
-        {
-          "provider": "particle-ai",
-          "name": "Particle Ai",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=particle-ai",
-          "input": 0.05,
-          "output": 0.9,
-          "context": 1048576,
-          "throughput": 120,
-          "latencyMs": 827,
+          "throughput": 172,
+          "latencyMs": 574,
           "tools": true
         },
         {
@@ -10186,8 +10289,8 @@
           "input": 0.225,
           "output": 0.9,
           "context": 262144,
-          "throughput": 133,
-          "latencyMs": 1538,
+          "throughput": 41,
+          "latencyMs": 2114,
           "tools": true
         },
         {
@@ -10197,19 +10300,19 @@
           "input": 0.25,
           "output": 1,
           "context": 1048576,
-          "throughput": 133,
-          "latencyMs": 588,
+          "throughput": 150,
+          "latencyMs": 570,
           "tools": true
         },
         {
-          "provider": "krea",
-          "name": "Krea",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=krea",
+          "provider": "doubleword",
+          "name": "Doubleword",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=doubleword",
           "input": 0.29,
           "output": 1.16,
           "context": 1048576,
-          "throughput": 210,
-          "latencyMs": 507,
+          "throughput": 150,
+          "latencyMs": 317,
           "tools": true
         },
         {
@@ -10219,8 +10322,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 118,
-          "latencyMs": 889,
+          "throughput": 119,
+          "latencyMs": 344,
           "tools": true
         },
         {
@@ -10230,8 +10333,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 235,
-          "latencyMs": 477,
+          "throughput": 259,
+          "latencyMs": 561,
           "tools": true
         },
         {
@@ -10241,8 +10344,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 168,
-          "latencyMs": 755,
+          "throughput": 107,
+          "latencyMs": 1144,
           "tools": true
         },
         {
@@ -10252,8 +10355,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 51,
-          "latencyMs": 2110,
+          "throughput": 35,
+          "latencyMs": 1666,
           "tools": true
         },
         {
@@ -10263,8 +10366,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 192,
-          "latencyMs": 370,
+          "throughput": 280,
+          "latencyMs": 326,
           "tools": true
         },
         {
@@ -10274,19 +10377,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 162,
-          "latencyMs": 641,
-          "tools": true
-        },
-        {
-          "provider": "together",
-          "name": "Together AI",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017?inference_provider=together",
-          "input": 0.3,
-          "output": 1.2,
-          "context": 1048576,
-          "throughput": 183,
-          "latencyMs": 461,
+          "throughput": 152,
+          "latencyMs": 798,
           "tools": true
         }
       ]
@@ -10557,8 +10649,8 @@
           "input": 0.5,
           "output": 2.15,
           "context": 163840,
-          "throughput": 67,
-          "latencyMs": 625,
+          "throughput": 53,
+          "latencyMs": 539,
           "tools": false
         },
         {
@@ -10568,8 +10660,8 @@
           "input": 1,
           "output": 2.625,
           "context": 131072,
-          "throughput": 42,
-          "latencyMs": 1081,
+          "throughput": 62,
+          "latencyMs": 964,
           "tools": false
         }
       ]
@@ -10718,8 +10810,8 @@
           "input": 0.32,
           "output": 0.89,
           "context": 163840,
-          "throughput": 39,
-          "latencyMs": 389,
+          "throughput": 38,
+          "latencyMs": 390,
           "tools": true
         }
       ]
@@ -10799,8 +10891,8 @@
           "input": 1,
           "output": 2.625,
           "context": 131072,
-          "throughput": 8,
-          "latencyMs": 3690,
+          "throughput": 24,
+          "latencyMs": 1521,
           "tools": false
         }
       ]
@@ -10928,8 +11020,8 @@
           "input": 0.25,
           "output": 0.95,
           "context": 163840,
-          "throughput": 26,
-          "latencyMs": 575,
+          "throughput": 19,
+          "latencyMs": 726,
           "tools": true
         }
       ]
@@ -11161,8 +11253,8 @@
           "input": 0.26,
           "output": 0.38,
           "context": 163840,
-          "throughput": 35,
-          "latencyMs": 506,
+          "throughput": 36,
+          "latencyMs": 487,
           "tools": true
         },
         {
@@ -11172,8 +11264,8 @@
           "input": 0.54,
           "output": 0.96,
           "context": 131072,
-          "throughput": 40,
-          "latencyMs": 1414,
+          "throughput": 35,
+          "latencyMs": 1384,
           "tools": true
         }
       ]
@@ -11274,6 +11366,14 @@
           "input": 0.06,
           "output": 0.24,
           "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "deepseek-v4.1-flash",
+          "input": 0.06,
+          "output": 0.24,
+          "context": 1000000,
           "official": false
         },
         {
@@ -11383,7 +11483,15 @@
         {
           "provider": "kilo",
           "model": "deepseek/deepseek-v4.1-flash",
-          "input": 0.12,
+          "input": 0.05,
+          "output": 0.48,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "openrouter",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "input": 0.05,
           "output": 0.48,
           "context": 1048576,
           "official": false
@@ -11394,14 +11502,6 @@
           "input": 0.12,
           "output": 0.48,
           "context": 1000000,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
-          "model": "deepseek/deepseek-v4.1-flash",
-          "input": 0.12,
-          "output": 0.48,
-          "context": 1048576,
           "official": false
         },
         {
@@ -12053,8 +12153,8 @@
           "input": 0.15,
           "output": 0.2,
           "context": 1048576,
-          "throughput": 209,
-          "latencyMs": 331,
+          "throughput": 192,
+          "latencyMs": 246,
           "tools": true
         },
         {
@@ -12064,8 +12164,8 @@
           "input": 0.14,
           "output": 0.42,
           "context": 1048576,
-          "throughput": 132,
-          "latencyMs": 425,
+          "throughput": 143,
+          "latencyMs": 398,
           "tools": true
         },
         {
@@ -12075,8 +12175,19 @@
           "input": 0.05,
           "output": 0.48,
           "context": 1048576,
-          "throughput": 164,
-          "latencyMs": 254,
+          "throughput": 150,
+          "latencyMs": 242,
+          "tools": true
+        },
+        {
+          "provider": "particle-ai",
+          "name": "Particle Ai",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash?inference_provider=particle-ai",
+          "input": 0.11,
+          "output": 0.48,
+          "context": 1048576,
+          "throughput": 104,
+          "latencyMs": 526,
           "tools": true
         },
         {
@@ -12086,8 +12197,8 @@
           "input": 0.12,
           "output": 0.48,
           "context": 1048576,
-          "throughput": 162,
-          "latencyMs": 545,
+          "throughput": 152,
+          "latencyMs": 419,
           "tools": true
         },
         {
@@ -12098,7 +12209,7 @@
           "output": 0.59,
           "context": 1048576,
           "throughput": 197,
-          "latencyMs": 524,
+          "latencyMs": 576,
           "tools": true
         },
         {
@@ -12108,8 +12219,8 @@
           "input": 0.103,
           "output": 0.6,
           "context": 1040000,
-          "throughput": 120,
-          "latencyMs": 427,
+          "throughput": 152,
+          "latencyMs": 212,
           "tools": true
         },
         {
@@ -12119,8 +12230,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 169,
-          "latencyMs": 403,
+          "throughput": 156,
+          "latencyMs": 327,
           "tools": true
         },
         {
@@ -12130,8 +12241,8 @@
           "input": 0.12,
           "output": 0.64,
           "context": 1048576,
-          "throughput": 231,
-          "latencyMs": 390,
+          "throughput": 118,
+          "latencyMs": 274,
           "tools": true
         },
         {
@@ -12141,8 +12252,8 @@
           "input": 0.195,
           "output": 0.66,
           "context": 1048576,
-          "throughput": 157,
-          "latencyMs": 1056,
+          "throughput": 161,
+          "latencyMs": 447,
           "tools": true
         },
         {
@@ -12152,8 +12263,8 @@
           "input": 0.2,
           "output": 0.7,
           "context": 1048576,
-          "throughput": 191,
-          "latencyMs": 476,
+          "throughput": 182,
+          "latencyMs": 370,
           "tools": true
         },
         {
@@ -12163,8 +12274,8 @@
           "input": 0.2117,
           "output": 0.876,
           "context": 1048576,
-          "throughput": 173,
-          "latencyMs": 471,
+          "throughput": 170,
+          "latencyMs": 491,
           "tools": true
         },
         {
@@ -12174,8 +12285,8 @@
           "input": 0.225,
           "output": 0.9,
           "context": 1048576,
-          "throughput": 171,
-          "latencyMs": 808,
+          "throughput": 201,
+          "latencyMs": 712,
           "tools": true
         },
         {
@@ -12185,8 +12296,8 @@
           "input": 0.26,
           "output": 1.17,
           "context": 1048576,
-          "throughput": 115,
-          "latencyMs": 864,
+          "throughput": 178,
+          "latencyMs": 732,
           "tools": true
         },
         {
@@ -12196,8 +12307,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 187,
-          "latencyMs": 414,
+          "throughput": 163,
+          "latencyMs": 822,
           "tools": true
         },
         {
@@ -12207,8 +12318,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 262144,
-          "throughput": 81,
-          "latencyMs": 1126,
+          "throughput": 224,
+          "latencyMs": 1100,
           "tools": true
         },
         {
@@ -12218,8 +12329,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 85,
-          "latencyMs": 467,
+          "throughput": 114,
+          "latencyMs": 342,
           "tools": true
         },
         {
@@ -12229,8 +12340,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 176,
-          "latencyMs": 466,
+          "throughput": 199,
+          "latencyMs": 386,
           "tools": true
         },
         {
@@ -12240,8 +12351,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 199,
-          "latencyMs": 218,
+          "throughput": 207,
+          "latencyMs": 243,
           "tools": true
         },
         {
@@ -12251,8 +12362,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1000000,
-          "throughput": 152,
-          "latencyMs": 901,
+          "throughput": 119,
+          "latencyMs": 1265,
           "tools": true
         }
       ]
@@ -12804,8 +12915,8 @@
           "input": 0.07,
           "output": 0.14,
           "context": 1048576,
-          "throughput": 209,
-          "latencyMs": 404,
+          "throughput": 102,
+          "latencyMs": 410,
           "tools": true
         },
         {
@@ -12815,8 +12926,8 @@
           "input": 0.09,
           "output": 0.18,
           "context": 1048576,
-          "throughput": 144,
-          "latencyMs": 479,
+          "throughput": 170,
+          "latencyMs": 363,
           "tools": true
         },
         {
@@ -12826,19 +12937,8 @@
           "input": 0.07,
           "output": 0.25,
           "context": 1048576,
-          "throughput": 145,
-          "latencyMs": 343,
-          "tools": true
-        },
-        {
-          "provider": "featherless-ai",
-          "name": "Featherless",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash?inference_provider=featherless-ai",
-          "input": 0.14,
-          "output": 0.28,
-          "context": 262144,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 165,
+          "latencyMs": 358,
           "tools": true
         },
         {
@@ -12848,8 +12948,8 @@
           "input": 0.14,
           "output": 0.28,
           "context": 1048576,
-          "throughput": 36,
-          "latencyMs": 793,
+          "throughput": 89,
+          "latencyMs": 656,
           "tools": true
         },
         {
@@ -12859,8 +12959,8 @@
           "input": 0.21,
           "output": 0.56,
           "context": 1048576,
-          "throughput": 115,
-          "latencyMs": 962,
+          "throughput": 114,
+          "latencyMs": 1025,
           "tools": true
         }
       ]
@@ -13124,6 +13224,14 @@
           "official": false
         },
         {
+          "provider": "cortecs",
+          "model": "deepseek-v4-flash-0731",
+          "input": 0.25,
+          "output": 0.3,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "lyceum",
           "model": "deepseek/deepseek-v4-flash-0731",
           "input": 0.25,
@@ -13161,14 +13269,6 @@
           "input": 0.2,
           "output": 0.4,
           "context": 1000000,
-          "official": false
-        },
-        {
-          "provider": "cortecs",
-          "model": "deepseek-v4-flash-0731",
-          "input": 0.082,
-          "output": 0.413,
-          "context": 1048576,
           "official": false
         },
         {
@@ -13238,8 +13338,8 @@
         {
           "provider": "saygm",
           "model": "deepseek-v4-flash-0731",
-          "input": 0.43054,
-          "output": 1.29162,
+          "input": 0.40788,
+          "output": 1.22364,
           "context": 1000000,
           "official": false
         },
@@ -13372,8 +13472,8 @@
           "input": 0.14,
           "output": 0.14,
           "context": 1048576,
-          "throughput": 193,
-          "latencyMs": 295,
+          "throughput": 186,
+          "latencyMs": 303,
           "tools": true
         },
         {
@@ -13383,8 +13483,8 @@
           "input": 0.06,
           "output": 0.18,
           "context": 1048576,
-          "throughput": 115,
-          "latencyMs": 540,
+          "throughput": 123,
+          "latencyMs": 474,
           "tools": true
         },
         {
@@ -13394,8 +13494,8 @@
           "input": 0.09,
           "output": 0.22,
           "context": 1048576,
-          "throughput": 77,
-          "latencyMs": 726,
+          "throughput": 72,
+          "latencyMs": 402,
           "tools": true
         },
         {
@@ -13405,8 +13505,8 @@
           "input": 0.119,
           "output": 0.238,
           "context": 1048576,
-          "throughput": 187,
-          "latencyMs": 395,
+          "throughput": 186,
+          "latencyMs": 337,
           "tools": true
         },
         {
@@ -13416,8 +13516,8 @@
           "input": 0.13,
           "output": 0.26,
           "context": 1048576,
-          "throughput": 126,
-          "latencyMs": 238,
+          "throughput": 156,
+          "latencyMs": 271,
           "tools": true
         },
         {
@@ -13427,8 +13527,8 @@
           "input": 0.13,
           "output": 0.26,
           "context": 1000000,
-          "throughput": 139,
-          "latencyMs": 379,
+          "throughput": 159,
+          "latencyMs": 390,
           "tools": true
         },
         {
@@ -13438,8 +13538,8 @@
           "input": 0.0458,
           "output": 0.27,
           "context": 1048576,
-          "throughput": 76,
-          "latencyMs": 713,
+          "throughput": 110,
+          "latencyMs": 453,
           "tools": true
         },
         {
@@ -13449,8 +13549,8 @@
           "input": 0.08,
           "output": 0.27,
           "context": 1048576,
-          "throughput": 177,
-          "latencyMs": 252,
+          "throughput": 147,
+          "latencyMs": 200,
           "tools": true
         },
         {
@@ -13460,8 +13560,8 @@
           "input": 0.13,
           "output": 0.27,
           "context": 262144,
-          "throughput": 155,
-          "latencyMs": 273,
+          "throughput": 135,
+          "latencyMs": 191,
           "tools": true
         },
         {
@@ -13471,8 +13571,8 @@
           "input": 0.14,
           "output": 0.28,
           "context": 1048576,
-          "throughput": 159,
-          "latencyMs": 710,
+          "throughput": 113,
+          "latencyMs": 1456,
           "tools": true
         },
         {
@@ -13482,8 +13582,8 @@
           "input": 0.14,
           "output": 0.28,
           "context": 1048576,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 153,
+          "latencyMs": 579,
           "tools": true
         },
         {
@@ -13493,8 +13593,8 @@
           "input": 0.15,
           "output": 0.3,
           "context": 1048576,
-          "throughput": 49,
-          "latencyMs": 624,
+          "throughput": 72,
+          "latencyMs": 581,
           "tools": true
         }
       ]
@@ -13647,7 +13747,7 @@
           "output": 0.6468,
           "context": 1048576,
           "throughput": 71,
-          "latencyMs": 1123,
+          "latencyMs": 870,
           "tools": true
         }
       ]
@@ -13735,19 +13835,27 @@
           "official": false
         },
         {
-          "provider": "kilo",
+          "provider": "openrouter",
           "model": "deepseek/deepseek-v4-pro",
-          "input": 0.72515,
-          "output": 1.5228,
+          "input": 0.60347,
+          "output": 1.5016,
           "context": 1048576,
           "official": false
         },
         {
-          "provider": "openrouter",
+          "provider": "kilo",
           "model": "deepseek/deepseek-v4-pro",
-          "input": 0.72515,
-          "output": 1.5228,
+          "input": 0.61361,
+          "output": 1.5016,
           "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "deepseek-v4-pro",
+          "input": 0.61361,
+          "output": 1.5016,
+          "context": 1000000,
           "official": false
         },
         {
@@ -14324,11 +14432,11 @@
           "provider": "relace",
           "name": "Relace",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro?inference_provider=relace",
-          "input": 0.62375,
-          "output": 1.5792,
+          "input": 0.48179,
+          "output": 1.5157,
           "context": 1048576,
-          "throughput": 129,
-          "latencyMs": 583,
+          "throughput": 131,
+          "latencyMs": 483,
           "tools": true
         },
         {
@@ -14338,8 +14446,8 @@
           "input": 1.3,
           "output": 2.6,
           "context": 1048576,
-          "throughput": 72,
-          "latencyMs": 762,
+          "throughput": 61,
+          "latencyMs": 845,
           "tools": true
         },
         {
@@ -14349,8 +14457,8 @@
           "input": 1.91,
           "output": 3.83,
           "context": 1048576,
-          "throughput": 111,
-          "latencyMs": 1194,
+          "throughput": 82,
+          "latencyMs": 1263,
           "tools": true
         }
       ]
@@ -14478,14 +14586,6 @@
           "official": false
         },
         {
-          "provider": "nano-gpt",
-          "model": "deepseek/deepseek-v4-pro-0813",
-          "input": 0.66,
-          "output": 2.5,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "aiand",
           "model": "deepseek-ai/deepseek-v4-pro-0813",
           "input": 1,
@@ -14502,6 +14602,14 @@
           "official": false
         },
         {
+          "provider": "nano-gpt",
+          "model": "deepseek/deepseek-v4-pro-0813",
+          "input": 1.3,
+          "output": 2.6,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "chutes",
           "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
           "input": 0.85,
@@ -14510,18 +14618,18 @@
           "official": false
         },
         {
-          "provider": "obscurify",
-          "model": "deepseek/deepseek-v4-pro-0813",
-          "input": 0.7722,
-          "output": 2.925,
-          "context": 1000000,
-          "official": false
-        },
-        {
           "provider": "vivgrid",
           "model": "deepseek-v4-pro-0813",
           "input": 1.35,
           "output": 3,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "obscurify",
+          "model": "deepseek/deepseek-v4-pro-0813",
+          "input": 1.521,
+          "output": 3.042,
           "context": 1000000,
           "official": false
         },
@@ -14806,8 +14914,8 @@
           "input": 0.55,
           "output": 2,
           "context": 1048576,
-          "throughput": 108,
-          "latencyMs": 274,
+          "throughput": 102,
+          "latencyMs": 265,
           "tools": true
         },
         {
@@ -14817,8 +14925,8 @@
           "input": 1.3,
           "output": 2.6,
           "context": 1048576,
-          "throughput": 45,
-          "latencyMs": 1381,
+          "throughput": 56,
+          "latencyMs": 985,
           "tools": true
         },
         {
@@ -14828,8 +14936,8 @@
           "input": 1.1,
           "output": 3.3,
           "context": 1048576,
-          "throughput": 55,
-          "latencyMs": 1567,
+          "throughput": 34,
+          "latencyMs": 1129,
           "tools": true
         },
         {
@@ -14839,8 +14947,8 @@
           "input": 1.31,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 98,
-          "latencyMs": 722,
+          "throughput": 84,
+          "latencyMs": 572,
           "tools": true
         },
         {
@@ -14850,8 +14958,8 @@
           "input": 1.32,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 83,
-          "latencyMs": 581,
+          "throughput": 68,
+          "latencyMs": 569,
           "tools": true
         },
         {
@@ -14861,8 +14969,8 @@
           "input": 1.32,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 100,
-          "latencyMs": 1062,
+          "throughput": 88,
+          "latencyMs": 1068,
           "tools": true
         },
         {
@@ -14872,8 +14980,8 @@
           "input": 1.32,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 65,
-          "latencyMs": 757,
+          "throughput": 51,
+          "latencyMs": 584,
           "tools": true
         },
         {
@@ -14883,8 +14991,8 @@
           "input": 1.32,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 69,
-          "latencyMs": 677,
+          "throughput": 73,
+          "latencyMs": 590,
           "tools": true
         },
         {
@@ -14894,8 +15002,8 @@
           "input": 0.77,
           "output": 4.3,
           "context": 1048576,
-          "throughput": 102,
-          "latencyMs": 490,
+          "throughput": 114,
+          "latencyMs": 375,
           "tools": true
         }
       ]
@@ -14934,14 +15042,36 @@
       ],
       "hf": [
         {
+          "provider": "doubleword",
+          "name": "Doubleword",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=doubleword",
+          "input": 0.8,
+          "output": 2.4,
+          "context": 1048576,
+          "throughput": 115,
+          "latencyMs": 686,
+          "tools": true
+        },
+        {
           "provider": "relace",
           "name": "Relace",
           "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=relace",
           "input": 0.8,
           "output": 2.5,
           "context": 1048576,
-          "throughput": 80,
-          "latencyMs": 2227,
+          "throughput": 145,
+          "latencyMs": 703,
+          "tools": true
+        },
+        {
+          "provider": "io-net",
+          "name": "Io Net",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=io-net",
+          "input": 0.85,
+          "output": 2.55,
+          "context": 1048576,
+          "throughput": 103,
+          "latencyMs": 832,
           "tools": true
         },
         {
@@ -14951,8 +15081,19 @@
           "input": 0.9,
           "output": 2.7,
           "context": 1048576,
-          "throughput": 64,
-          "latencyMs": 827,
+          "throughput": 60,
+          "latencyMs": 548,
+          "tools": true
+        },
+        {
+          "provider": "primalabs",
+          "name": "Primalabs",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=primalabs",
+          "input": 0.95,
+          "output": 2.85,
+          "context": 1048576,
+          "throughput": 156,
+          "latencyMs": 420,
           "tools": true
         },
         {
@@ -14962,20 +15103,20 @@
           "input": 1,
           "output": 3,
           "context": 1048568,
-          "throughput": 159,
-          "latencyMs": 2920,
+          "throughput": 209,
+          "latencyMs": 2550,
           "tools": true
         },
         {
-          "provider": "doubleword",
-          "name": "Doubleword",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=doubleword",
+          "provider": "featherless-ai",
+          "name": "Featherless",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=featherless-ai",
           "input": 1,
           "output": 3,
-          "context": 1048576,
-          "throughput": 46,
-          "latencyMs": 1106,
-          "tools": true
+          "context": 262144,
+          "throughput": 77,
+          "latencyMs": 1825,
+          "tools": false
         },
         {
           "provider": "morph",
@@ -14984,8 +15125,8 @@
           "input": 1,
           "output": 3,
           "context": 1048576,
-          "throughput": 33,
-          "latencyMs": 1839,
+          "throughput": 81,
+          "latencyMs": 596,
           "tools": true
         },
         {
@@ -14995,19 +15136,8 @@
           "input": 1,
           "output": 3,
           "context": 1048568,
-          "throughput": 90,
-          "latencyMs": 5453,
-          "tools": true
-        },
-        {
-          "provider": "primalabs",
-          "name": "Primalabs",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo?inference_provider=primalabs",
-          "input": 1,
-          "output": 3,
-          "context": 1048576,
-          "throughput": 147,
-          "latencyMs": 541,
+          "throughput": 127,
+          "latencyMs": 435,
           "tools": true
         },
         {
@@ -15017,8 +15147,8 @@
           "input": 1,
           "output": 3,
           "context": 1048576,
-          "throughput": 127,
-          "latencyMs": 401,
+          "throughput": 118,
+          "latencyMs": 451,
           "tools": true
         },
         {
@@ -15028,8 +15158,8 @@
           "input": 1,
           "output": 3,
           "context": 1048576,
-          "throughput": 68,
-          "latencyMs": 685,
+          "throughput": 157,
+          "latencyMs": 699,
           "tools": true
         }
       ]
@@ -16363,6 +16493,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "gemini-3.1-pro-preview",
+          "input": 2,
+          "output": 12,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "standardcompute",
           "model": "google/gemini-3.1-pro-preview",
           "input": 2,
@@ -16978,6 +17116,14 @@
           "official": false
         },
         {
+          "provider": "nearai",
+          "model": "google/gemini-3.5-flash-lite",
+          "input": 0.3,
+          "output": 2.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "neon",
           "model": "gemini-3-5-flash-lite",
           "input": 0.3,
@@ -17035,6 +17181,14 @@
         },
         {
           "provider": "requesty",
+          "model": "gemini-3.5-flash-lite",
+          "input": 0.3,
+          "output": 2.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
           "model": "gemini-3.5-flash-lite",
           "input": 0.3,
           "output": 2.5,
@@ -17711,7 +17865,7 @@
         },
         {
           "provider": "aimlapi",
-          "model": "google/gemini-3.8-flash",
+          "model": "google/gemini-3-8-flash",
           "input": 0.75,
           "output": 3.75,
           "context": 1048576,
@@ -17887,6 +18041,14 @@
         },
         {
           "provider": "requesty",
+          "model": "gemini-3.8-flash",
+          "input": 0.75,
+          "output": 3.75,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
           "model": "gemini-3.8-flash",
           "input": 0.75,
           "output": 3.75,
@@ -18421,14 +18583,6 @@
           "official": false
         },
         {
-          "provider": "saygm",
-          "model": "gemini-4-argon",
-          "input": 1.648,
-          "output": 8.24,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "aihubmix",
           "model": "gemini-4-argon",
           "input": 2,
@@ -18481,6 +18635,14 @@
           "model": "gemini-4-argon",
           "input": 2.8,
           "output": 14,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "saygm",
+          "model": "gemini-4-argon",
+          "input": 3.296,
+          "output": 16.48,
           "context": 1048576,
           "official": false
         },
@@ -18714,14 +18876,6 @@
     "google/gemini-4-carbon": {
       "offers": [
         {
-          "provider": "saygm",
-          "model": "gemini-4-carbon",
-          "input": 1.648,
-          "output": 8.24,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "prime",
           "model": "google/gemini-4-carbon",
           "input": 2,
@@ -18734,6 +18888,14 @@
           "model": "gemini-4-carbon",
           "input": 2.2,
           "output": 11,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "saygm",
+          "model": "gemini-4-carbon",
+          "input": 3.296,
+          "output": 16.48,
           "context": 1048576,
           "official": false
         },
@@ -19632,8 +19794,8 @@
           "input": 0.05,
           "output": 0.15,
           "context": 131072,
-          "throughput": 53,
-          "latencyMs": 459,
+          "throughput": 70,
+          "latencyMs": 350,
           "tools": true
         },
         {
@@ -19643,8 +19805,8 @@
           "input": 0.35,
           "output": 0.45,
           "context": 131072,
-          "throughput": 65,
-          "latencyMs": 739,
+          "throughput": 64,
+          "latencyMs": 1082,
           "tools": false
         }
       ]
@@ -19765,7 +19927,7 @@
           "output": 0.16,
           "context": 131072,
           "throughput": 25,
-          "latencyMs": 1570,
+          "latencyMs": 1350,
           "tools": true
         },
         {
@@ -19775,8 +19937,8 @@
           "input": 0.1,
           "output": 0.3,
           "context": 110000,
-          "throughput": 22,
-          "latencyMs": 1879,
+          "throughput": 18,
+          "latencyMs": 1624,
           "tools": false
         },
         {
@@ -19786,8 +19948,8 @@
           "input": 0.08,
           "output": 0.45,
           "context": 131072,
-          "throughput": 38,
-          "latencyMs": 1550,
+          "throughput": 49,
+          "latencyMs": 871,
           "tools": false
         }
       ]
@@ -19878,8 +20040,8 @@
           "input": 0.05,
           "output": 0.1,
           "context": 131072,
-          "throughput": 133,
-          "latencyMs": 352,
+          "throughput": 96,
+          "latencyMs": 384,
           "tools": false
         }
       ]
@@ -19987,8 +20149,8 @@
         {
           "provider": "kilo",
           "model": "google/gemma-4-26b-a4b-it",
-          "input": 0.0433,
-          "output": 0.159,
+          "input": 0.032,
+          "output": 0.117,
           "context": 262144,
           "official": false
         },
@@ -20206,11 +20368,11 @@
           "provider": "nextbit",
           "name": "Nextbit",
           "url": "https://huggingface.co/google/gemma-4-26B-A4B-it?inference_provider=nextbit",
-          "input": 0.0765,
-          "output": 0.2295,
+          "input": 0.0675,
+          "output": 0.2025,
           "context": 262144,
-          "throughput": 117,
-          "latencyMs": 285,
+          "throughput": 144,
+          "latencyMs": 264,
           "tools": true
         },
         {
@@ -20220,8 +20382,8 @@
           "input": 0.06164,
           "output": 0.2668,
           "context": 262142,
-          "throughput": 75,
-          "latencyMs": 656,
+          "throughput": 80,
+          "latencyMs": 705,
           "tools": true
         },
         {
@@ -20231,8 +20393,8 @@
           "input": 0.09,
           "output": 0.27,
           "context": 262144,
-          "throughput": 160,
-          "latencyMs": 319,
+          "throughput": 170,
+          "latencyMs": 295,
           "tools": true
         },
         {
@@ -20242,8 +20404,8 @@
           "input": 0.1,
           "output": 0.3,
           "context": 256000,
-          "throughput": 45,
-          "latencyMs": 677,
+          "throughput": 50,
+          "latencyMs": 757,
           "tools": true
         },
         {
@@ -20253,8 +20415,8 @@
           "input": 0.1,
           "output": 0.3,
           "context": 262144,
-          "throughput": 120,
-          "latencyMs": 218,
+          "throughput": 133,
+          "latencyMs": 219,
           "tools": false
         },
         {
@@ -20264,19 +20426,30 @@
           "input": 0.07,
           "output": 0.34,
           "context": 262144,
-          "throughput": 65,
-          "latencyMs": 281,
+          "throughput": 83,
+          "latencyMs": 346,
           "tools": true
         },
         {
           "provider": "primeintellect",
           "name": "Primeintellect",
           "url": "https://huggingface.co/google/gemma-4-26B-A4B-it?inference_provider=primeintellect",
-          "input": 0.097,
-          "output": 0.351,
+          "input": 0.1,
+          "output": 0.36,
           "context": 262144,
-          "throughput": 74,
-          "latencyMs": 376,
+          "throughput": 49,
+          "latencyMs": 311,
+          "tools": true
+        },
+        {
+          "provider": "amazon-bedrock",
+          "name": "Amazon Bedrock",
+          "url": "https://huggingface.co/google/gemma-4-26B-A4B-it?inference_provider=amazon-bedrock",
+          "input": 0.13,
+          "output": 0.4,
+          "context": 262144,
+          "throughput": 120,
+          "latencyMs": 560,
           "tools": true
         },
         {
@@ -20286,8 +20459,8 @@
           "input": 0.13,
           "output": 0.4,
           "context": 262144,
-          "throughput": 81,
-          "latencyMs": 590,
+          "throughput": 129,
+          "latencyMs": 335,
           "tools": false
         },
         {
@@ -20297,8 +20470,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 262144,
-          "throughput": 33,
-          "latencyMs": 885,
+          "throughput": 45,
+          "latencyMs": 221,
           "tools": true
         }
       ]
@@ -20344,14 +20517,6 @@
           "output": 0,
           "context": 262144,
           "official": true
-        },
-        {
-          "provider": "kilo",
-          "model": "google/gemma-4-31b-it:free",
-          "input": 0,
-          "output": 0,
-          "context": 262144,
-          "official": false
         },
         {
           "provider": "openrouter",
@@ -20470,6 +20635,14 @@
           "model": "google/gemma-4-31B-it",
           "input": 0.12,
           "output": 0.35,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "google/gemma-4-31b-it",
+          "input": 0.12,
+          "output": 0.37,
           "context": 262144,
           "official": false
         },
@@ -20743,14 +20916,6 @@
           "official": true
         },
         {
-          "provider": "kilo",
-          "model": "google/gemma-4-31b-it:free",
-          "input": 0,
-          "output": 0,
-          "context": 262144,
-          "official": false
-        },
-        {
           "provider": "openrouter",
           "model": "google/gemma-4-31b-it:free",
           "input": 0,
@@ -20859,6 +21024,14 @@
           "model": "google/gemma-4-31B-it",
           "input": 0.12,
           "output": 0.35,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "google/gemma-4-31b-it",
+          "input": 0.12,
+          "output": 0.37,
           "context": 262144,
           "official": false
         },
@@ -21095,19 +21268,19 @@
           "input": 0.34,
           "output": 0.1,
           "context": 131072,
-          "throughput": 280,
-          "latencyMs": 321,
+          "throughput": 141,
+          "latencyMs": 243,
           "tools": true
         },
         {
           "provider": "primeintellect",
           "name": "Primeintellect",
           "url": "https://huggingface.co/google/gemma-4-31B-it?inference_provider=primeintellect",
-          "input": 0.2,
-          "output": 0.335,
+          "input": 0.192,
+          "output": 0.322,
           "context": 262144,
-          "throughput": 26,
-          "latencyMs": 3732,
+          "throughput": 82,
+          "latencyMs": 478,
           "tools": true
         },
         {
@@ -21117,8 +21290,8 @@
           "input": 0.1,
           "output": 0.34,
           "context": 262144,
-          "throughput": 70,
-          "latencyMs": 450,
+          "throughput": 69,
+          "latencyMs": 355,
           "tools": true
         },
         {
@@ -21128,8 +21301,8 @@
           "input": 0.1,
           "output": 0.34,
           "context": 65536,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 49,
+          "latencyMs": 974,
           "tools": false
         },
         {
@@ -21139,8 +21312,8 @@
           "input": 0.12,
           "output": 0.34,
           "context": 262144,
-          "throughput": 54,
-          "latencyMs": 1682,
+          "throughput": 81,
+          "latencyMs": 905,
           "tools": true
         },
         {
@@ -21150,8 +21323,8 @@
           "input": 0.125,
           "output": 0.34,
           "context": 262144,
-          "throughput": 105,
-          "latencyMs": 331,
+          "throughput": 145,
+          "latencyMs": 316,
           "tools": true
         },
         {
@@ -21161,8 +21334,19 @@
           "input": 0.125,
           "output": 0.34,
           "context": 262144,
-          "throughput": 80,
-          "latencyMs": 622,
+          "throughput": 100,
+          "latencyMs": 574,
+          "tools": true
+        },
+        {
+          "provider": "amazon-bedrock",
+          "name": "Amazon Bedrock",
+          "url": "https://huggingface.co/google/gemma-4-31B-it?inference_provider=amazon-bedrock",
+          "input": 0.14,
+          "output": 0.4,
+          "context": 262144,
+          "throughput": 99,
+          "latencyMs": 439,
           "tools": true
         },
         {
@@ -21172,8 +21356,8 @@
           "input": 0.14,
           "output": 0.4,
           "context": 260079,
-          "throughput": 91,
-          "latencyMs": 302,
+          "throughput": 109,
+          "latencyMs": 348,
           "tools": true
         },
         {
@@ -21183,8 +21367,8 @@
           "input": 0.14,
           "output": 0.4,
           "context": 262144,
-          "throughput": 98,
-          "latencyMs": 340,
+          "throughput": 122,
+          "latencyMs": 373,
           "tools": true
         },
         {
@@ -21194,8 +21378,8 @@
           "input": 0.15,
           "output": 0.4,
           "context": 262144,
-          "throughput": 26,
-          "latencyMs": 587,
+          "throughput": 28,
+          "latencyMs": 600,
           "tools": true
         },
         {
@@ -21205,8 +21389,8 @@
           "input": 0.2,
           "output": 0.4,
           "context": 262144,
-          "throughput": 41,
-          "latencyMs": 643,
+          "throughput": 36,
+          "latencyMs": 698,
           "tools": true
         },
         {
@@ -21216,8 +21400,8 @@
           "input": 0.38,
           "output": 1.15,
           "context": 131072,
-          "throughput": 47,
-          "latencyMs": 1881,
+          "throughput": 33,
+          "latencyMs": 1506,
           "tools": true
         }
       ]
@@ -21399,8 +21583,8 @@
           "input": 0.06,
           "output": 0.15,
           "context": 131072,
-          "throughput": 75,
-          "latencyMs": 213,
+          "throughput": 120,
+          "latencyMs": 114,
           "tools": true
         }
       ]
@@ -21558,8 +21742,8 @@
           "input": 0.05,
           "output": 0.7,
           "context": 128000,
-          "throughput": 377,
-          "latencyMs": 247,
+          "throughput": null,
+          "latencyMs": null,
           "tools": true
         }
       ]
@@ -21567,7 +21751,7 @@
     "liquid/lfm3-1-7b": {
       "offers": [
         {
-          "provider": "kilo",
+          "provider": "openrouter",
           "model": "liquid/lfm-3-1.7b:free",
           "input": 0,
           "output": 0,
@@ -21575,10 +21759,10 @@
           "official": false
         },
         {
-          "provider": "openrouter",
-          "model": "liquid/lfm-3-1.7b:free",
-          "input": 0,
-          "output": 0,
+          "provider": "kilo",
+          "model": "liquid/lfm-3-1.7b",
+          "input": 0.08,
+          "output": 0.2,
           "context": 262144,
           "official": false
         }
@@ -21591,8 +21775,8 @@
           "input": 0.08,
           "output": 0.2,
           "context": 262144,
-          "throughput": 385,
-          "latencyMs": 203,
+          "throughput": null,
+          "latencyMs": null,
           "tools": true
         }
       ]
@@ -21762,8 +21946,8 @@
           "input": 0.72,
           "output": 0.72,
           "context": 131072,
-          "throughput": 64,
-          "latencyMs": 402,
+          "throughput": 76,
+          "latencyMs": 356,
           "tools": true
         }
       ]
@@ -22048,8 +22232,8 @@
           "input": 0.02,
           "output": 0.04,
           "context": 131072,
-          "throughput": 90,
-          "latencyMs": 587,
+          "throughput": 67,
+          "latencyMs": 736,
           "tools": false
         },
         {
@@ -22059,8 +22243,8 @@
           "input": 0.05,
           "output": 0.08,
           "context": 131072,
-          "throughput": 342,
-          "latencyMs": 173,
+          "throughput": 332,
+          "latencyMs": 180,
           "tools": true
         },
         {
@@ -22070,8 +22254,8 @@
           "input": 0.22,
           "output": 0.22,
           "context": 131072,
-          "throughput": 144,
-          "latencyMs": 273,
+          "throughput": 120,
+          "latencyMs": 440,
           "tools": false
         },
         {
@@ -22081,8 +22265,8 @@
           "input": 0.22,
           "output": 0.22,
           "context": 131072,
-          "throughput": 131,
-          "latencyMs": 236,
+          "throughput": 134,
+          "latencyMs": 299,
           "tools": true
         }
       ]
@@ -22514,8 +22698,8 @@
           "input": 0.1,
           "output": 0.32,
           "context": 131072,
-          "throughput": 19,
-          "latencyMs": 434,
+          "throughput": 21,
+          "latencyMs": 514,
           "tools": true
         },
         {
@@ -22525,8 +22709,8 @@
           "input": 0.22,
           "output": 0.5,
           "context": 131072,
-          "throughput": 45,
-          "latencyMs": 920,
+          "throughput": 38,
+          "latencyMs": 1207,
           "tools": false
         },
         {
@@ -22537,7 +22721,7 @@
           "output": 0.71,
           "context": 128000,
           "throughput": 83,
-          "latencyMs": 164,
+          "latencyMs": 170,
           "tools": true
         },
         {
@@ -22547,8 +22731,8 @@
           "input": 0.72,
           "output": 0.72,
           "context": 131072,
-          "throughput": 91,
-          "latencyMs": 472,
+          "throughput": 128,
+          "latencyMs": 415,
           "tools": false
         },
         {
@@ -22558,8 +22742,8 @@
           "input": 0.59,
           "output": 0.79,
           "context": 131072,
-          "throughput": 206,
-          "latencyMs": 225,
+          "throughput": 209,
+          "latencyMs": 234,
           "tools": true
         },
         {
@@ -22569,8 +22753,8 @@
           "input": 0.293,
           "output": 2.253,
           "context": 24000,
-          "throughput": 42,
-          "latencyMs": 551,
+          "throughput": 48,
+          "latencyMs": 518,
           "tools": false
         }
       ]
@@ -22642,8 +22826,8 @@
           "input": 0.1,
           "output": 0.3,
           "context": 327680,
-          "throughput": 68,
-          "latencyMs": 379,
+          "throughput": 59,
+          "latencyMs": 392,
           "tools": false
         }
       ]
@@ -22702,6 +22886,14 @@
           "output": 0.18,
           "context": 163840,
           "official": false
+        },
+        {
+          "provider": "vercel",
+          "model": "meta/llama-guard-4-12b",
+          "input": 0.18,
+          "output": 0.18,
+          "context": 163840,
+          "official": false
         }
       ],
       "hf": [
@@ -22712,8 +22904,8 @@
           "input": 0.18,
           "output": 0.18,
           "context": 163840,
-          "throughput": 24,
-          "latencyMs": 242,
+          "throughput": null,
+          "latencyMs": null,
           "tools": false
         }
       ]
@@ -22899,6 +23091,14 @@
           "official": false
         },
         {
+          "provider": "commandcode",
+          "model": "meta/muse-ember-1.1",
+          "input": 0.07,
+          "output": 0.35,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "meta",
           "model": "muse-ember-1.1",
           "input": 0.07,
@@ -22911,6 +23111,14 @@
           "model": "meta/muse-ember-1.1",
           "input": 0.07,
           "output": 0.35,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "vivgrid",
+          "model": "muse-ember-1.1",
+          "input": 0.077,
+          "output": 0.385,
           "context": 1048576,
           "official": false
         },
@@ -23048,8 +23256,8 @@
           "input": 0.25,
           "output": 1.1,
           "context": 131072,
-          "throughput": 71,
-          "latencyMs": 710,
+          "throughput": 73,
+          "latencyMs": 1483,
           "tools": true
         },
         {
@@ -23059,8 +23267,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 131072,
-          "throughput": 12,
-          "latencyMs": 1461,
+          "throughput": 149,
+          "latencyMs": 188,
           "tools": true
         },
         {
@@ -23070,8 +23278,8 @@
           "input": 0.35,
           "output": 1.5,
           "context": 131072,
-          "throughput": 91,
-          "latencyMs": 305,
+          "throughput": 98,
+          "latencyMs": 637,
           "tools": true
         }
       ]
@@ -23752,8 +23960,8 @@
           "input": 1.25,
           "output": 4.25,
           "context": 1048576,
-          "throughput": 318,
-          "latencyMs": 172,
+          "throughput": 181,
+          "latencyMs": 490,
           "tools": true
         },
         {
@@ -23763,8 +23971,8 @@
           "input": 1.25,
           "output": 4.25,
           "context": 1048576,
-          "throughput": 187,
-          "latencyMs": 321,
+          "throughput": 141,
+          "latencyMs": 425,
           "tools": true
         },
         {
@@ -23774,8 +23982,8 @@
           "input": 1.25,
           "output": 4.25,
           "context": 1000000,
-          "throughput": 294,
-          "latencyMs": 211,
+          "throughput": 146,
+          "latencyMs": 361,
           "tools": true
         },
         {
@@ -23785,8 +23993,8 @@
           "input": 1.25,
           "output": 4.25,
           "context": 1048576,
-          "throughput": 160,
-          "latencyMs": 430,
+          "throughput": 144,
+          "latencyMs": 740,
           "tools": true
         },
         {
@@ -23796,8 +24004,8 @@
           "input": 1.25,
           "output": 4.25,
           "context": 1048576,
-          "throughput": 172,
-          "latencyMs": 260,
+          "throughput": 81,
+          "latencyMs": 1091,
           "tools": true
         }
       ]
@@ -23994,8 +24202,8 @@
           "input": 0.07,
           "output": 0.14,
           "context": 16384,
-          "throughput": 91,
-          "latencyMs": 303,
+          "throughput": 84,
+          "latencyMs": 443,
           "tools": false
         }
       ]
@@ -24713,8 +24921,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 65536,
-          "throughput": 47,
-          "latencyMs": 735,
+          "throughput": 37,
+          "latencyMs": 780,
           "tools": true
         }
       ]
@@ -24912,10 +25120,10 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model": "tencent/minimax-m2.7",
+          "model": "minimax/minimax-m2.7",
           "input": 0.3,
           "output": 1.2,
-          "context": 200000,
+          "context": 204800,
           "official": false
         },
         {
@@ -25095,8 +25303,8 @@
           "input": 0.6,
           "output": 1.8,
           "context": 196608,
-          "throughput": 232,
-          "latencyMs": 660,
+          "throughput": 235,
+          "latencyMs": 2167,
           "tools": true
         }
       ]
@@ -25709,8 +25917,8 @@
           "input": 0.23,
           "output": 0.96,
           "context": 262144,
-          "throughput": 157,
-          "latencyMs": 583,
+          "throughput": 196,
+          "latencyMs": 520,
           "tools": true
         },
         {
@@ -25720,8 +25928,8 @@
           "input": 0.28,
           "output": 1.1,
           "context": 524288,
-          "throughput": 34,
-          "latencyMs": 996,
+          "throughput": 79,
+          "latencyMs": 392,
           "tools": true
         },
         {
@@ -25731,8 +25939,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 1048576,
-          "throughput": 106,
-          "latencyMs": 1094,
+          "throughput": 116,
+          "latencyMs": 951,
           "tools": true
         }
       ]
@@ -25768,6 +25976,14 @@
           "model": "minimax-m3.1-flash",
           "input": 0.02,
           "output": 0.08,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "minimax/minimax-m3.1-flash",
+          "input": 0.05,
+          "output": 0.12,
           "context": 1048576,
           "official": false
         },
@@ -25902,14 +26118,6 @@
         {
           "provider": "keln",
           "model": "minimaxai/minimax-m3.1-flash",
-          "input": 0.15,
-          "output": 0.6,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "kilo",
-          "model": "minimax/minimax-m3.1-flash",
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
@@ -26129,11 +26337,11 @@
           "provider": "doubleword",
           "name": "Doubleword",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash?inference_provider=doubleword",
-          "input": 0.1,
-          "output": 0.4,
+          "input": 0.05,
+          "output": 0.12,
           "context": 1048576,
-          "throughput": 132,
-          "latencyMs": 380,
+          "throughput": 153,
+          "latencyMs": 214,
           "tools": true
         },
         {
@@ -26143,8 +26351,8 @@
           "input": 0.13125,
           "output": 0.525,
           "context": 1000000,
-          "throughput": 240,
-          "latencyMs": 731,
+          "throughput": 225,
+          "latencyMs": 1300,
           "tools": true
         },
         {
@@ -26154,8 +26362,8 @@
           "input": 0.135,
           "output": 0.54,
           "context": 1048576,
-          "throughput": 116,
-          "latencyMs": 467,
+          "throughput": 169,
+          "latencyMs": 585,
           "tools": true
         },
         {
@@ -26165,8 +26373,8 @@
           "input": 0.135,
           "output": 0.54,
           "context": 1048576,
-          "throughput": 122,
-          "latencyMs": 760,
+          "throughput": 127,
+          "latencyMs": 924,
           "tools": true
         },
         {
@@ -26176,8 +26384,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 96,
-          "latencyMs": 840,
+          "throughput": 146,
+          "latencyMs": 1272,
           "tools": true
         },
         {
@@ -26187,8 +26395,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 126,
-          "latencyMs": 442,
+          "throughput": 103,
+          "latencyMs": 364,
           "tools": true
         },
         {
@@ -26198,8 +26406,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1000000,
-          "throughput": 48,
-          "latencyMs": 1402,
+          "throughput": 66,
+          "latencyMs": 691,
           "tools": true
         },
         {
@@ -26209,8 +26417,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 117,
-          "latencyMs": 377,
+          "throughput": 114,
+          "latencyMs": 1045,
           "tools": true
         },
         {
@@ -26220,8 +26428,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 110,
-          "latencyMs": 1678,
+          "throughput": 125,
+          "latencyMs": 2933,
           "tools": true
         },
         {
@@ -26231,8 +26439,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 128,
-          "latencyMs": 535,
+          "throughput": 52,
+          "latencyMs": 5010,
           "tools": true
         }
       ]
@@ -26646,8 +26854,8 @@
         {
           "provider": "edenai",
           "model": "ministral-3-14b-instruct-2512",
-          "input": 0.32565,
-          "output": 0.4342,
+          "input": 0.3246,
+          "output": 0.4328,
           "context": 100000,
           "official": false
         },
@@ -27223,8 +27431,8 @@
           "input": 0.7,
           "output": 2.1,
           "context": 1048576,
-          "throughput": 69,
-          "latencyMs": 2884,
+          "throughput": 79,
+          "latencyMs": 1563,
           "tools": true
         }
       ]
@@ -27960,8 +28168,8 @@
           "input": 0.6,
           "output": 3,
           "context": 262144,
-          "throughput": 66,
-          "latencyMs": 686,
+          "throughput": 56,
+          "latencyMs": 896,
           "tools": true
         }
       ]
@@ -28002,10 +28210,10 @@
         },
         {
           "provider": "nano-gpt",
-          "model": "TEE/kimi-k2.6",
-          "input": 0.39,
-          "output": 1.8,
-          "context": 262144,
+          "model": "moonshotai/kimi-k2.6",
+          "input": 0.662,
+          "output": 2.786,
+          "context": 256000,
           "official": false
         },
         {
@@ -28027,8 +28235,8 @@
         {
           "provider": "edenai",
           "model": "kimi-k2.6",
-          "input": 0.6513,
-          "output": 3.256502,
+          "input": 0.6492,
+          "output": 3.246001,
           "context": 262144,
           "official": false
         },
@@ -28067,6 +28275,22 @@
         {
           "provider": "wandb",
           "model": "moonshotai/Kimi-K2.6",
+          "input": 0.65,
+          "output": 3.41,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "moonshotai/kimi-k2.6",
+          "input": 0.65,
+          "output": 3.41,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "openrouter",
+          "model": "moonshotai/kimi-k2.6",
           "input": 0.65,
           "output": 3.41,
           "context": 262144,
@@ -28273,14 +28497,6 @@
           "official": false
         },
         {
-          "provider": "kilo",
-          "model": "moonshotai/kimi-k2.6",
-          "input": 0.95,
-          "output": 4,
-          "context": 262144,
-          "official": false
-        },
-        {
           "provider": "merge-gateway",
           "model": "moonshot/kimi-k2.6",
           "input": 0.95,
@@ -28315,14 +28531,6 @@
         {
           "provider": "opencode",
           "model": "kimi-k2.6",
-          "input": 0.95,
-          "output": 4,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
-          "model": "moonshotai/kimi-k2.6",
           "input": 0.95,
           "output": 4,
           "context": 262144,
@@ -28425,6 +28633,14 @@
           "official": false
         },
         {
+          "provider": "inceptron",
+          "model": "moonshotai/Kimi-K2.6",
+          "input": 0.9975,
+          "output": 4.2,
+          "context": 262144,
+          "official": false
+        },
+        {
           "provider": "greenpt",
           "model": "kimi-k2.6",
           "input": 0.7524,
@@ -28437,14 +28653,6 @@
           "model": "moonshotai/kimi-k2.6",
           "input": 1.09,
           "output": 4.6,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "inceptron",
-          "model": "moonshotai/Kimi-K2.6",
-          "input": 1.083,
-          "output": 4.8,
           "context": 262144,
           "official": false
         },
@@ -28505,8 +28713,8 @@
           "input": 0.57,
           "output": 2.4,
           "context": 262144,
-          "throughput": 11,
-          "latencyMs": 954,
+          "throughput": 26,
+          "latencyMs": 414,
           "tools": true
         },
         {
@@ -28516,8 +28724,8 @@
           "input": 0.65,
           "output": 3.41,
           "context": 262144,
-          "throughput": 116,
-          "latencyMs": 468,
+          "throughput": 71,
+          "latencyMs": 612,
           "tools": true
         },
         {
@@ -28527,8 +28735,8 @@
           "input": 0.7,
           "output": 3.5,
           "context": 262144,
-          "throughput": 62,
-          "latencyMs": 305,
+          "throughput": 35,
+          "latencyMs": 258,
           "tools": true
         },
         {
@@ -28538,8 +28746,8 @@
           "input": 0.75,
           "output": 3.5,
           "context": 262144,
-          "throughput": 20,
-          "latencyMs": 893,
+          "throughput": 15,
+          "latencyMs": 1760,
           "tools": true
         },
         {
@@ -28549,19 +28757,19 @@
           "input": 0.75,
           "output": 3.5,
           "context": 262144,
-          "throughput": 71,
-          "latencyMs": 475,
+          "throughput": 117,
+          "latencyMs": 403,
           "tools": true
         },
         {
           "provider": "inceptron",
           "name": "Inceptron",
           "url": "https://huggingface.co/moonshotai/Kimi-K2.6?inference_provider=inceptron",
-          "input": 1.083,
-          "output": 4.8,
+          "input": 0.9975,
+          "output": 4.2,
           "context": 262144,
-          "throughput": 114,
-          "latencyMs": 291,
+          "throughput": 78,
+          "latencyMs": 357,
           "tools": true
         }
       ]
@@ -29001,8 +29209,8 @@
           "input": 0.6,
           "output": 3,
           "context": 262144,
-          "throughput": 26,
-          "latencyMs": 935,
+          "throughput": 79,
+          "latencyMs": 572,
           "tools": true
         },
         {
@@ -29012,8 +29220,8 @@
           "input": 0.63,
           "output": 3.5,
           "context": 262144,
-          "throughput": 57,
-          "latencyMs": 683,
+          "throughput": 64,
+          "latencyMs": 672,
           "tools": true
         }
       ]
@@ -29321,6 +29529,14 @@
         {
           "provider": "nano-gpt",
           "model": "TEE/kimi-k3",
+          "input": 1.85,
+          "output": 9.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "kimi-k3",
           "input": 1.85,
           "output": 9.5,
           "context": 1048576,
@@ -30055,8 +30271,8 @@
           "input": 0.45,
           "output": 3.5,
           "context": 1048576,
-          "throughput": 77,
-          "latencyMs": 1088,
+          "throughput": 84,
+          "latencyMs": 1174,
           "tools": true
         },
         {
@@ -30066,8 +30282,8 @@
           "input": 1.5,
           "output": 7.5,
           "context": 1048576,
-          "throughput": 72,
-          "latencyMs": 828,
+          "throughput": 56,
+          "latencyMs": 831,
           "tools": true
         },
         {
@@ -30077,8 +30293,8 @@
           "input": 0.276,
           "output": 9.6,
           "context": 1048576,
-          "throughput": 61,
-          "latencyMs": 605,
+          "throughput": 85,
+          "latencyMs": 713,
           "tools": true
         },
         {
@@ -30088,8 +30304,8 @@
           "input": 2.55,
           "output": 12.95,
           "context": 1048576,
-          "throughput": 32,
-          "latencyMs": 1100,
+          "throughput": 38,
+          "latencyMs": 1751,
           "tools": true
         },
         {
@@ -30099,19 +30315,8 @@
           "input": 2.85,
           "output": 14.25,
           "context": 1048576,
-          "throughput": 35,
-          "latencyMs": 1901,
-          "tools": true
-        },
-        {
-          "provider": "makora",
-          "name": "Makora",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3?inference_provider=makora",
-          "input": 1,
-          "output": 15,
-          "context": 1048576,
-          "throughput": 69,
-          "latencyMs": 968,
+          "throughput": 87,
+          "latencyMs": 830,
           "tools": true
         },
         {
@@ -30121,8 +30326,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 64,
-          "latencyMs": 2157,
+          "throughput": 85,
+          "latencyMs": 2119,
           "tools": true
         },
         {
@@ -30132,8 +30337,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 150,
-          "latencyMs": 543,
+          "throughput": 94,
+          "latencyMs": 1407,
           "tools": true
         },
         {
@@ -30143,8 +30348,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 51,
-          "latencyMs": 2081,
+          "throughput": 49,
+          "latencyMs": 1808,
           "tools": true
         },
         {
@@ -30154,8 +30359,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 97,
-          "latencyMs": 892,
+          "throughput": 63,
+          "latencyMs": 952,
           "tools": true
         },
         {
@@ -30165,8 +30370,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 101,
-          "latencyMs": 989,
+          "throughput": 82,
+          "latencyMs": 1405,
           "tools": true
         },
         {
@@ -30176,8 +30381,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 60,
-          "latencyMs": 1021,
+          "throughput": 227,
+          "latencyMs": 372,
           "tools": false
         },
         {
@@ -30187,8 +30392,8 @@
           "input": 3,
           "output": 15,
           "context": 1048576,
-          "throughput": 73,
-          "latencyMs": 1364,
+          "throughput": 46,
+          "latencyMs": 2177,
           "tools": true
         },
         {
@@ -30198,8 +30403,19 @@
           "input": 1.07,
           "output": 15.75,
           "context": 1048576,
-          "throughput": 91,
-          "latencyMs": 580,
+          "throughput": 99,
+          "latencyMs": 618,
+          "tools": true
+        },
+        {
+          "provider": "makora",
+          "name": "Makora",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3?inference_provider=makora",
+          "input": 0.8,
+          "output": 16,
+          "context": 1048576,
+          "throughput": 39,
+          "latencyMs": 1305,
           "tools": true
         },
         {
@@ -30209,8 +30425,8 @@
           "input": 0.345,
           "output": 16.58,
           "context": 1048576,
-          "throughput": 70,
-          "latencyMs": 1141,
+          "throughput": 66,
+          "latencyMs": 1282,
           "tools": true
         }
       ]
@@ -30314,6 +30530,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "kimi-k3.1-pro",
+          "input": 1.26,
+          "output": 6.3,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "neuralwatt",
           "model": "kimi-k3.1-pro-flex",
           "input": 1.3,
@@ -30326,6 +30550,14 @@
           "model": "moonshotai/kimi-k3.1-pro",
           "input": 1.4,
           "output": 7,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "hyper",
+          "model": "kimi-k3.1-pro-economy",
+          "input": 1.5,
+          "output": 7.5,
           "context": 1048576,
           "official": false
         },
@@ -30794,14 +31026,6 @@
           "official": false
         },
         {
-          "provider": "hyper",
-          "model": "kimi-k3.1-pro",
-          "input": 2.2,
-          "output": 11,
-          "context": 1000000,
-          "official": false
-        },
-        {
           "provider": "concentrate",
           "model": "kimi-k3-1-pro",
           "input": 2,
@@ -30914,8 +31138,8 @@
           "input": 1,
           "output": 5,
           "context": 1048576,
-          "throughput": 46,
-          "latencyMs": 1512,
+          "throughput": 43,
+          "latencyMs": 1559,
           "tools": true
         },
         {
@@ -30925,8 +31149,19 @@
           "input": 1.4,
           "output": 7,
           "context": 1048576,
-          "throughput": 48,
-          "latencyMs": 1695,
+          "throughput": 43,
+          "latencyMs": 1619,
+          "tools": true
+        },
+        {
+          "provider": "particle-ai",
+          "name": "Particle Ai",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=particle-ai",
+          "input": 1.6,
+          "output": 8,
+          "context": 1048576,
+          "throughput": 98,
+          "latencyMs": 516,
           "tools": true
         },
         {
@@ -30936,30 +31171,8 @@
           "input": 0.253,
           "output": 8.1,
           "context": 770000,
-          "throughput": 85,
-          "latencyMs": 696,
-          "tools": true
-        },
-        {
-          "provider": "relace",
-          "name": "Relace",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=relace",
-          "input": 0.2403,
-          "output": 8.1523,
-          "context": 1048576,
-          "throughput": 59,
-          "latencyMs": 826,
-          "tools": true
-        },
-        {
-          "provider": "morph",
-          "name": "Morph",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=morph",
-          "input": 1.375,
-          "output": 9,
-          "context": 1048576,
-          "throughput": 53,
-          "latencyMs": 1325,
+          "throughput": 63,
+          "latencyMs": 731,
           "tools": true
         },
         {
@@ -30969,8 +31182,8 @@
           "input": 1.8,
           "output": 9,
           "context": 1048576,
-          "throughput": 95,
-          "latencyMs": 684,
+          "throughput": 58,
+          "latencyMs": 584,
           "tools": true
         },
         {
@@ -30980,19 +31193,8 @@
           "input": 1.8,
           "output": 9,
           "context": 1048576,
-          "throughput": 79,
-          "latencyMs": 448,
-          "tools": true
-        },
-        {
-          "provider": "primalabs",
-          "name": "Primalabs",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=primalabs",
-          "input": 1.8,
-          "output": 9,
-          "context": 1048576,
-          "throughput": 59,
-          "latencyMs": 1676,
+          "throughput": 113,
+          "latencyMs": 621,
           "tools": true
         },
         {
@@ -31002,8 +31204,8 @@
           "input": 1.2,
           "output": 9.35,
           "context": 1048576,
-          "throughput": 52,
-          "latencyMs": 1087,
+          "throughput": 74,
+          "latencyMs": 588,
           "tools": true
         },
         {
@@ -31013,8 +31215,8 @@
           "input": 2,
           "output": 9.49,
           "context": 1048576,
-          "throughput": 36,
-          "latencyMs": 924,
+          "throughput": 37,
+          "latencyMs": 734,
           "tools": true
         },
         {
@@ -31024,8 +31226,8 @@
           "input": 1.9,
           "output": 9.5,
           "context": 1048576,
-          "throughput": 33,
-          "latencyMs": 968,
+          "throughput": 44,
+          "latencyMs": 1003,
           "tools": true
         },
         {
@@ -31035,8 +31237,19 @@
           "input": 1.9,
           "output": 9.5,
           "context": 1048576,
-          "throughput": 107,
-          "latencyMs": 1373,
+          "throughput": 87,
+          "latencyMs": 2035,
+          "tools": true
+        },
+        {
+          "provider": "primalabs",
+          "name": "Primalabs",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=primalabs",
+          "input": 1.9,
+          "output": 9.5,
+          "context": 1048576,
+          "throughput": 84,
+          "latencyMs": 1390,
           "tools": true
         },
         {
@@ -31046,8 +31259,30 @@
           "input": 2,
           "output": 10,
           "context": 1048576,
-          "throughput": 71,
-          "latencyMs": 844,
+          "throughput": 56,
+          "latencyMs": 1923,
+          "tools": true
+        },
+        {
+          "provider": "inferact-vllm",
+          "name": "Inferact Vllm",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=inferact-vllm",
+          "input": 2,
+          "output": 10,
+          "context": 1048576,
+          "throughput": 52,
+          "latencyMs": 751,
+          "tools": true
+        },
+        {
+          "provider": "modal",
+          "name": "Modal",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=modal",
+          "input": 2,
+          "output": 10,
+          "context": 1048576,
+          "throughput": 94,
+          "latencyMs": 594,
           "tools": true
         },
         {
@@ -31057,8 +31292,8 @@
           "input": 2,
           "output": 10,
           "context": 1048576,
-          "throughput": 122,
-          "latencyMs": 574,
+          "throughput": 112,
+          "latencyMs": 577,
           "tools": true
         },
         {
@@ -31068,8 +31303,8 @@
           "input": 2,
           "output": 10,
           "context": 1048576,
-          "throughput": 49,
-          "latencyMs": 997,
+          "throughput": 63,
+          "latencyMs": 992,
           "tools": true
         },
         {
@@ -31079,8 +31314,8 @@
           "input": 2,
           "output": 10,
           "context": 1048576,
-          "throughput": 61,
-          "latencyMs": 836,
+          "throughput": 26,
+          "latencyMs": 6535,
           "tools": true
         },
         {
@@ -31090,19 +31325,19 @@
           "input": 2,
           "output": 10,
           "context": 1048576,
-          "throughput": 44,
-          "latencyMs": 1295,
+          "throughput": 29,
+          "latencyMs": 5719,
           "tools": true
         },
         {
-          "provider": "particle-ai",
-          "name": "Particle Ai",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=particle-ai",
-          "input": 2.28,
-          "output": 11.39,
+          "provider": "morph",
+          "name": "Morph",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro?inference_provider=morph",
+          "input": 1.713,
+          "output": 11.212,
           "context": 1048576,
-          "throughput": 98,
-          "latencyMs": 419,
+          "throughput": 58,
+          "latencyMs": 1182,
           "tools": true
         },
         {
@@ -31112,8 +31347,8 @@
           "input": 4,
           "output": 20,
           "context": 1048576,
-          "throughput": 183,
-          "latencyMs": 2016,
+          "throughput": 43,
+          "latencyMs": 1807,
           "tools": true
         }
       ]
@@ -31382,6 +31617,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "deepseek-v4.1-flash",
+          "input": 0.06,
+          "output": 0.24,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "korouter",
           "model": "deepseek-v4.1-flash",
           "input": 0.066,
@@ -31488,7 +31731,15 @@
         {
           "provider": "kilo",
           "model": "deepseek/deepseek-v4.1-flash",
-          "input": 0.12,
+          "input": 0.05,
+          "output": 0.48,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "openrouter",
+          "model": "deepseek/deepseek-v4.1-flash",
+          "input": 0.05,
           "output": 0.48,
           "context": 1048576,
           "official": false
@@ -31499,14 +31750,6 @@
           "input": 0.12,
           "output": 0.48,
           "context": 1000000,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
-          "model": "deepseek/deepseek-v4.1-flash",
-          "input": 0.12,
-          "output": 0.48,
-          "context": 1048576,
           "official": false
         },
         {
@@ -32195,14 +32438,6 @@
           "official": false
         },
         {
-          "provider": "huggingface",
-          "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "input": 0.02,
-          "output": 0.2,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "liquid",
           "model": "deepseek-v4.1-flash-1017",
           "input": 0.059,
@@ -32239,6 +32474,14 @@
           "model": "deepseek/deepseek-v4.1-flash-1017",
           "input": 0.045,
           "output": 0.25,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "huggingface",
+          "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "input": 0.026,
+          "output": 0.26,
           "context": 1048576,
           "official": false
         },
@@ -33208,6 +33451,14 @@
           "official": false
         },
         {
+          "provider": "cortecs",
+          "model": "deepseek-v4-flash-0731",
+          "input": 0.25,
+          "output": 0.3,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "lyceum",
           "model": "deepseek/deepseek-v4-flash-0731",
           "input": 0.25,
@@ -33245,14 +33496,6 @@
           "input": 0.2,
           "output": 0.4,
           "context": 1000000,
-          "official": false
-        },
-        {
-          "provider": "cortecs",
-          "model": "deepseek-v4-flash-0731",
-          "input": 0.082,
-          "output": 0.413,
-          "context": 1048576,
           "official": false
         },
         {
@@ -33322,8 +33565,8 @@
         {
           "provider": "saygm",
           "model": "deepseek-v4-flash-0731",
-          "input": 0.43054,
-          "output": 1.29162,
+          "input": 0.40788,
+          "output": 1.22364,
           "context": 1000000,
           "official": false
         },
@@ -33485,6 +33728,22 @@
           "official": false
         },
         {
+          "provider": "llmgateway",
+          "model": "ergo-1.0",
+          "input": 0.8245,
+          "output": 2.5705,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model": "flexai/ergo-1.0",
+          "input": 0.8245,
+          "output": 2.5705,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "kilo",
           "model": "amazon/ergo-1.0",
           "input": 0.85,
@@ -33497,22 +33756,6 @@
           "model": "TEE/ergo-1.0",
           "input": 0.85,
           "output": 2.65,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "llmgateway",
-          "model": "ergo-1.0",
-          "input": 0.9,
-          "output": 2.7,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model": "inference.net/ergo-1.0",
-          "input": 0.9,
-          "output": 2.7,
           "context": 1048576,
           "official": false
         },
@@ -33585,6 +33828,14 @@
           "model": "amazon/ergo-1.0",
           "input": 1,
           "output": 3,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "hyper",
+          "model": "ergo-1.0",
+          "input": 1.1,
+          "output": 3.25,
           "context": 1048576,
           "official": false
         },
@@ -33702,6 +33953,14 @@
           "model": "z-ai/glm-5.2",
           "input": 0.5625,
           "output": 1.8,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "glm-5.2",
+          "input": 0.59,
+          "output": 1.92,
           "context": 1000000,
           "official": false
         },
@@ -34367,14 +34626,6 @@
           "official": false
         },
         {
-          "provider": "huggingface",
-          "model": "zai-org/GLM-5.3",
-          "input": 0.25,
-          "output": 0.3,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "edenai",
           "model": "glm-5.3",
           "input": 0.2,
@@ -34415,11 +34666,27 @@
           "official": false
         },
         {
+          "provider": "huggingface",
+          "model": "zai-org/GLM-5.3",
+          "input": 0.0698,
+          "output": 1.32,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "openrouter",
           "model": "z-ai/glm-5.3",
           "input": 0.0697,
           "output": 1.4,
           "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "glm-5.3",
+          "input": 0.0697,
+          "output": 1.4,
+          "context": 1000000,
           "official": false
         },
         {
@@ -34455,14 +34722,6 @@
           "official": false
         },
         {
-          "provider": "inceptron",
-          "model": "zai-org/GLM-5.3",
-          "input": 1,
-          "output": 1.8,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "entrim",
           "model": "zai-org/GLM-5.3",
           "input": 0.5,
@@ -34492,6 +34751,14 @@
           "input": 0.714,
           "output": 2.24,
           "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "inceptron",
+          "model": "zai-org/GLM-5.3",
+          "input": 0.8,
+          "output": 2.47,
+          "context": 1048576,
           "official": false
         },
         {
@@ -35548,6 +35815,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "glm-5.3-flash",
+          "input": 0.07,
+          "output": 0.15,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "wafer.ai",
           "model": "GLM-5.3-Flash",
           "input": 0.05,
@@ -35576,6 +35851,14 @@
           "model": "consensusprotocol/glm-5.3-flash",
           "input": 0.08,
           "output": 0.2,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "hyper",
+          "model": "glm-5.3-flash-economy",
+          "input": 0.065,
+          "output": 0.21,
           "context": 1048576,
           "official": false
         },
@@ -35660,19 +35943,19 @@
           "official": false
         },
         {
-          "provider": "obscurify",
-          "model": "z-ai/glm-5.3-flash",
-          "input": 0.07605,
-          "output": 0.3055,
-          "context": 1000000,
-          "official": false
-        },
-        {
           "provider": "liquid",
           "model": "glm-5.3-flash",
           "input": 0.112,
           "output": 0.315,
           "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "obscurify",
+          "model": "z-ai/glm-5.3-flash",
+          "input": 0.0975,
+          "output": 0.325,
+          "context": 1000000,
           "official": false
         },
         {
@@ -35932,6 +36215,14 @@
           "official": false
         },
         {
+          "provider": "inceptron",
+          "model": "zai-org/GLM-5.3-Flash",
+          "input": 0.12,
+          "output": 0.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "adaption",
           "model": "glm-5.3-flash",
           "input": 0.15,
@@ -36073,14 +36364,6 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1040000,
-          "official": false
-        },
-        {
-          "provider": "inceptron",
-          "model": "zai-org/GLM-5.3-Flash",
-          "input": 0.15,
-          "output": 0.5,
-          "context": 1048576,
           "official": false
         },
         {
@@ -36428,14 +36711,6 @@
           "official": false
         },
         {
-          "provider": "hyper",
-          "model": "glm-5.3-flash",
-          "input": 0.16332,
-          "output": 0.5444,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "above",
           "model": "glm-5.3-flash",
           "input": 0.165,
@@ -36635,6 +36910,14 @@
         {
           "provider": "nano-gpt",
           "model": "TEE/kimi-k3",
+          "input": 1.85,
+          "output": 9.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "kimi-k3",
           "input": 1.85,
           "output": 9.5,
           "context": 1048576,
@@ -37555,6 +37838,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "kimi-k3.1-pro",
+          "input": 1.26,
+          "output": 6.3,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "neuralwatt",
           "model": "kimi-k3.1-pro-flex",
           "input": 1.3,
@@ -37567,6 +37858,14 @@
           "model": "moonshotai/kimi-k3.1-pro",
           "input": 1.4,
           "output": 7,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "hyper",
+          "model": "kimi-k3.1-pro-economy",
+          "input": 1.5,
+          "output": 7.5,
           "context": 1048576,
           "official": false
         },
@@ -38035,14 +38334,6 @@
           "official": false
         },
         {
-          "provider": "hyper",
-          "model": "kimi-k3.1-pro",
-          "input": 2.2,
-          "output": 11,
-          "context": 1000000,
-          "official": false
-        },
-        {
           "provider": "concentrate",
           "model": "kimi-k3-1-pro",
           "input": 2,
@@ -38224,6 +38515,14 @@
           "official": false
         },
         {
+          "provider": "cortecs",
+          "model": "qwen4-35b-a3b",
+          "input": 0.055,
+          "output": 0.333,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "empiriolabs",
           "model": "qwen4-35b-a3b",
           "input": 0.057,
@@ -38264,6 +38563,14 @@
           "official": false
         },
         {
+          "provider": "deepinfra",
+          "model": "Qwen/Qwen4-35B-A3B",
+          "input": 0.06,
+          "output": 0.36,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "morph",
           "model": "morph-qwen4-35b-a3b",
           "input": 0.06,
@@ -38293,14 +38600,6 @@
           "input": 0.06,
           "output": 0.36,
           "context": 1000000,
-          "official": false
-        },
-        {
-          "provider": "cortecs",
-          "model": "qwen4-35b-a3b",
-          "input": 0.061,
-          "output": 0.368,
-          "context": 1048576,
           "official": false
         },
         {
@@ -39081,8 +39380,19 @@
           "input": 0.025,
           "output": 0.1,
           "context": 262144,
-          "throughput": 215,
-          "latencyMs": 372,
+          "throughput": 155,
+          "latencyMs": 407,
+          "tools": true
+        },
+        {
+          "provider": "coreweave",
+          "name": "Coreweave",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16?inference_provider=coreweave",
+          "input": 0.05,
+          "output": 0.16,
+          "context": 262144,
+          "throughput": 299,
+          "latencyMs": 209,
           "tools": true
         },
         {
@@ -39092,8 +39402,8 @@
           "input": 0.05,
           "output": 0.16,
           "context": 1048576,
-          "throughput": 612,
-          "latencyMs": 274,
+          "throughput": 603,
+          "latencyMs": 246,
           "tools": true
         },
         {
@@ -39103,19 +39413,8 @@
           "input": 0.06,
           "output": 0.16,
           "context": 262144,
-          "throughput": 240,
-          "latencyMs": 296,
-          "tools": true
-        },
-        {
-          "provider": "coreweave",
-          "name": "Coreweave",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16?inference_provider=coreweave",
-          "input": 0.07,
-          "output": 0.2,
-          "context": 262144,
-          "throughput": 353,
-          "latencyMs": 232,
+          "throughput": 219,
+          "latencyMs": 237,
           "tools": true
         }
       ]
@@ -39130,8 +39429,8 @@
           "input": 0.06,
           "output": 0.24,
           "context": 262144,
-          "throughput": 116,
-          "latencyMs": 392,
+          "throughput": 122,
+          "latencyMs": 274,
           "tools": true
         }
       ]
@@ -39168,8 +39467,8 @@
           "input": 0.3,
           "output": 1.2,
           "context": 262144,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 119,
+          "latencyMs": 438,
           "tools": true
         },
         {
@@ -39179,8 +39478,8 @@
           "input": 0.5,
           "output": 2.2,
           "context": 262144,
-          "throughput": 140,
-          "latencyMs": 544,
+          "throughput": 131,
+          "latencyMs": 425,
           "tools": true
         },
         {
@@ -39190,7 +39489,7 @@
           "input": 0.6,
           "output": 2.4,
           "context": 202800,
-          "throughput": 161,
+          "throughput": 168,
           "latencyMs": 196,
           "tools": true
         }
@@ -40650,14 +40949,6 @@
           "official": false
         },
         {
-          "provider": "concentrate",
-          "model": "gpt-5",
-          "input": 1.25,
-          "output": 10,
-          "context": 400000,
-          "official": false
-        },
-        {
           "provider": "databricks",
           "model": "databricks-gpt-5",
           "input": 1.25,
@@ -40678,7 +40969,7 @@
           "model": "gpt-5",
           "input": 1.25,
           "output": 10,
-          "context": 400000,
+          "context": 272000,
           "official": false
         },
         {
@@ -40739,14 +41030,6 @@
         },
         {
           "provider": "nano-gpt",
-          "model": "openai/gpt-5",
-          "input": 1.25,
-          "output": 10,
-          "context": 400000,
-          "official": false
-        },
-        {
-          "provider": "nearai",
           "model": "openai/gpt-5",
           "input": 1.25,
           "output": 10,
@@ -45113,7 +45396,7 @@
           "model": "gpt-5-mini",
           "input": 0.25,
           "output": 2,
-          "context": 400000,
+          "context": 272000,
           "official": false
         },
         {
@@ -45174,14 +45457,6 @@
         },
         {
           "provider": "nano-gpt",
-          "model": "openai/gpt-5-mini",
-          "input": 0.25,
-          "output": 2,
-          "context": 400000,
-          "official": false
-        },
-        {
-          "provider": "nearai",
           "model": "openai/gpt-5-mini",
           "input": 0.25,
           "output": 2,
@@ -45390,7 +45665,7 @@
           "model": "gpt-5-nano",
           "input": 0.05,
           "output": 0.4,
-          "context": 400000,
+          "context": 272000,
           "official": false
         },
         {
@@ -45631,14 +45906,6 @@
           "official": false
         },
         {
-          "provider": "kilo",
-          "model": "openai/gpt-5-pro",
-          "input": 15,
-          "output": 120,
-          "context": 400000,
-          "official": false
-        },
-        {
           "provider": "llmgateway-providers",
           "model": "azure/gpt-5-pro",
           "input": 15,
@@ -45663,23 +45930,7 @@
           "official": true
         },
         {
-          "provider": "openrouter",
-          "model": "openai/gpt-5-pro",
-          "input": 15,
-          "output": 120,
-          "context": 400000,
-          "official": false
-        },
-        {
           "provider": "orcarouter",
-          "model": "openai/gpt-5-pro",
-          "input": 15,
-          "output": 120,
-          "context": 400000,
-          "official": false
-        },
-        {
-          "provider": "vercel",
           "model": "openai/gpt-5-pro",
           "input": 15,
           "output": 120,
@@ -45792,6 +46043,14 @@
           "model": "openai/gpt-6.1-sol",
           "input": 1.7,
           "output": 8.5,
+          "context": 1050000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "gpt-6.1-sol",
+          "input": 1.8,
+          "output": 9,
           "context": 1050000,
           "official": false
         },
@@ -46230,6 +46489,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "gpt-6.1-terra",
+          "input": 0.9,
+          "output": 4.5,
+          "context": 1050000,
+          "official": false
+        },
+        {
           "provider": "saygm",
           "model": "gpt-6.1-terra",
           "input": 0.9991,
@@ -46519,6 +46786,14 @@
           "model": "openai/gpt-6.2-astra",
           "input": 6.8,
           "output": 34,
+          "context": 1050000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "gpt-6.2-astra",
+          "input": 7.2,
+          "output": 36,
           "context": 1050000,
           "official": false
         },
@@ -46821,6 +47096,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "gpt-6.2-sol",
+          "input": 1.8,
+          "output": 9,
+          "context": 1050000,
+          "official": false
+        },
+        {
           "provider": "saygm",
           "model": "gpt-6.2-sol",
           "input": 1.9982,
@@ -47092,6 +47375,27 @@
       ],
       "hf": []
     },
+    "openai/gpt-6-3-astra": {
+      "offers": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.3-astra",
+          "input": 8,
+          "output": 40,
+          "context": 1050000,
+          "official": true
+        },
+        {
+          "provider": "opencode",
+          "model": "gpt-6.3-astra",
+          "input": 8,
+          "output": 40,
+          "context": 1050000,
+          "official": false
+        }
+      ],
+      "hf": []
+    },
     "openai/gpt-6-astra": {
       "offers": [
         {
@@ -47187,6 +47491,14 @@
           "model": "openai/gpt-6-astra",
           "input": 8.5,
           "output": 42.5,
+          "context": 1050000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "gpt-6-astra",
+          "input": 9,
+          "output": 45,
           "context": 1050000,
           "official": false
         },
@@ -47649,6 +47961,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "gpt-6-luna",
+          "input": 0.09,
+          "output": 0.45,
+          "context": 1050000,
+          "official": false
+        },
+        {
           "provider": "kenari",
           "model": "gpt-6-luna",
           "input": 0.0972,
@@ -48106,6 +48426,14 @@
           "model": "openai/gpt-6-sol",
           "input": 1.7,
           "output": 8.5,
+          "context": 1050000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "gpt-6-sol",
+          "input": 1.8,
+          "output": 9,
           "context": 1050000,
           "official": false
         },
@@ -49112,8 +49440,8 @@
           "input": 0.03,
           "output": 0.15,
           "context": 131072,
-          "throughput": 47,
-          "latencyMs": 559,
+          "throughput": 51,
+          "latencyMs": 496,
           "tools": true
         },
         {
@@ -49123,8 +49451,8 @@
           "input": 0.03,
           "output": 0.17,
           "context": 131072,
-          "throughput": 66,
-          "latencyMs": 268,
+          "throughput": 115,
+          "latencyMs": 296,
           "tools": true
         },
         {
@@ -49134,8 +49462,8 @@
           "input": 0.037,
           "output": 0.17,
           "context": 131072,
-          "throughput": 37,
-          "latencyMs": 434,
+          "throughput": 36,
+          "latencyMs": 394,
           "tools": true
         },
         {
@@ -49145,8 +49473,8 @@
           "input": 0.105,
           "output": 0.225,
           "context": 131072,
-          "throughput": 119,
-          "latencyMs": 532,
+          "throughput": 158,
+          "latencyMs": 518,
           "tools": true
         },
         {
@@ -49156,8 +49484,8 @@
           "input": 0.05,
           "output": 0.25,
           "context": 131072,
-          "throughput": 257,
-          "latencyMs": 291,
+          "throughput": 223,
+          "latencyMs": 294,
           "tools": true
         },
         {
@@ -49167,8 +49495,8 @@
           "input": 0.09,
           "output": 0.36,
           "context": 131072,
-          "throughput": 162,
-          "latencyMs": 187,
+          "throughput": 144,
+          "latencyMs": 194,
           "tools": false
         },
         {
@@ -49179,7 +49507,7 @@
           "output": 0.42,
           "context": 128000,
           "throughput": 36,
-          "latencyMs": 522,
+          "latencyMs": 567,
           "tools": false
         },
         {
@@ -49189,8 +49517,8 @@
           "input": 0.1,
           "output": 0.5,
           "context": 128072,
-          "throughput": 185,
-          "latencyMs": 172,
+          "throughput": 213,
+          "latencyMs": 158,
           "tools": true
         },
         {
@@ -49200,8 +49528,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 131072,
-          "throughput": 333,
-          "latencyMs": 404,
+          "throughput": 239,
+          "latencyMs": 873,
           "tools": true
         },
         {
@@ -49211,8 +49539,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 131072,
-          "throughput": 256,
-          "latencyMs": 235,
+          "throughput": 249,
+          "latencyMs": 315,
           "tools": true
         },
         {
@@ -49233,8 +49561,8 @@
           "input": 0.33,
           "output": 0.71,
           "context": 131072,
-          "throughput": 336,
-          "latencyMs": 279,
+          "throughput": 314,
+          "latencyMs": 390,
           "tools": true
         },
         {
@@ -49244,8 +49572,8 @@
           "input": 0.1,
           "output": 0.75,
           "context": 131072,
-          "throughput": 115,
-          "latencyMs": 483,
+          "throughput": 134,
+          "latencyMs": 571,
           "tools": true
         },
         {
@@ -49255,8 +49583,19 @@
           "input": 0.35,
           "output": 0.75,
           "context": 131072,
-          "throughput": 951,
-          "latencyMs": 234,
+          "throughput": 838,
+          "latencyMs": 232,
+          "tools": true
+        },
+        {
+          "provider": "sambanova",
+          "name": "SambaNova",
+          "url": "https://huggingface.co/openai/gpt-oss-120b?inference_provider=sambanova",
+          "input": 0.14,
+          "output": 0.95,
+          "context": 131072,
+          "throughput": 160,
+          "latencyMs": 622,
           "tools": true
         }
       ]
@@ -49576,8 +49915,8 @@
           "input": 0.03,
           "output": 0.13,
           "context": 131072,
-          "throughput": 253,
-          "latencyMs": 171,
+          "throughput": 246,
+          "latencyMs": 126,
           "tools": true
         },
         {
@@ -49587,8 +49926,8 @@
           "input": 0.03,
           "output": 0.14,
           "context": 131072,
-          "throughput": 70,
-          "latencyMs": 301,
+          "throughput": 87,
+          "latencyMs": 218,
           "tools": true
         },
         {
@@ -49598,8 +49937,19 @@
           "input": 0.03,
           "output": 0.15,
           "context": 131072,
-          "throughput": 111,
-          "latencyMs": 705,
+          "throughput": 136,
+          "latencyMs": 544,
+          "tools": true
+        },
+        {
+          "provider": "primeintellect",
+          "name": "Primeintellect",
+          "url": "https://huggingface.co/openai/gpt-oss-20b?inference_provider=primeintellect",
+          "input": 0.195,
+          "output": 0.293,
+          "context": 131072,
+          "throughput": 204,
+          "latencyMs": 240,
           "tools": true
         },
         {
@@ -49609,19 +49959,8 @@
           "input": 0.07,
           "output": 0.3,
           "context": 131072,
-          "throughput": 398,
-          "latencyMs": 341,
-          "tools": true
-        },
-        {
-          "provider": "primeintellect",
-          "name": "Primeintellect",
-          "url": "https://huggingface.co/openai/gpt-oss-20b?inference_provider=primeintellect",
-          "input": 0.2,
-          "output": 0.3,
-          "context": 131072,
-          "throughput": 240,
-          "latencyMs": 272,
+          "throughput": 459,
+          "latencyMs": 324,
           "tools": true
         },
         {
@@ -49631,8 +49970,8 @@
           "input": 0.17,
           "output": 0.36,
           "context": 131072,
-          "throughput": 540,
-          "latencyMs": 149,
+          "throughput": 500,
+          "latencyMs": 170,
           "tools": true
         }
       ]
@@ -49664,36 +50003,12 @@
           "official": false
         },
         {
-          "provider": "kilo",
-          "model": "openai/o3-pro",
-          "input": 20,
-          "output": 80,
-          "context": 200000,
-          "official": false
-        },
-        {
           "provider": "openai",
           "model": "o3-pro",
           "input": 20,
           "output": 80,
           "context": 200000,
           "official": true
-        },
-        {
-          "provider": "openrouter",
-          "model": "openai/o3-pro",
-          "input": 20,
-          "output": 80,
-          "context": 200000,
-          "official": false
-        },
-        {
-          "provider": "vercel",
-          "model": "openai/o3-pro",
-          "input": 20,
-          "output": 80,
-          "context": 200000,
-          "official": false
         },
         {
           "provider": "aimlapi",
@@ -50898,8 +51213,8 @@
           "input": 0.36,
           "output": 0.4,
           "context": 32768,
-          "throughput": 34,
-          "latencyMs": 241,
+          "throughput": 47,
+          "latencyMs": 243,
           "tools": true
         }
       ]
@@ -51029,8 +51344,8 @@
           "input": 0.66,
           "output": 1,
           "context": 32768,
-          "throughput": 40,
-          "latencyMs": 393,
+          "throughput": 42,
+          "latencyMs": 403,
           "tools": false
         }
       ]
@@ -51204,8 +51519,8 @@
           "input": 0.12,
           "output": 0.24,
           "context": 40960,
-          "throughput": 75,
-          "latencyMs": 686,
+          "throughput": 88,
+          "latencyMs": 493,
           "tools": true
         },
         {
@@ -51215,8 +51530,8 @@
           "input": 0.17,
           "output": 0.34,
           "context": 40960,
-          "throughput": 42,
-          "latencyMs": 718,
+          "throughput": 64,
+          "latencyMs": 589,
           "tools": false
         }
       ]
@@ -51437,8 +51752,8 @@
           "input": 0.09,
           "output": 0.55,
           "context": 262144,
-          "throughput": 31,
-          "latencyMs": 321,
+          "throughput": 43,
+          "latencyMs": 305,
           "tools": true
         },
         {
@@ -51448,8 +51763,8 @@
           "input": 0.14,
           "output": 0.8,
           "context": 131072,
-          "throughput": 30,
-          "latencyMs": 728,
+          "throughput": 31,
+          "latencyMs": 481,
           "tools": true
         }
       ]
@@ -51577,8 +51892,8 @@
           "input": 0.12,
           "output": 0.5,
           "context": 40960,
-          "throughput": 102,
-          "latencyMs": 620,
+          "throughput": 207,
+          "latencyMs": 320,
           "tools": true
         }
       ]
@@ -51699,7 +52014,7 @@
           "output": 0.3,
           "context": 262144,
           "throughput": 54,
-          "latencyMs": 261,
+          "latencyMs": 263,
           "tools": true
         }
       ]
@@ -51835,8 +52150,8 @@
           "input": 0.08,
           "output": 0.28,
           "context": 40960,
-          "throughput": 43,
-          "latencyMs": 315,
+          "throughput": 26,
+          "latencyMs": 631,
           "tools": true
         },
         {
@@ -51846,8 +52161,8 @@
           "input": 0.14,
           "output": 0.4,
           "context": 20000,
-          "throughput": 25,
-          "latencyMs": 651,
+          "throughput": 42,
+          "latencyMs": 456,
           "tools": true
         }
       ]
@@ -52209,8 +52524,8 @@
           "input": 0.26,
           "output": 2.6,
           "context": 262144,
-          "throughput": 55,
-          "latencyMs": 368,
+          "throughput": 52,
+          "latencyMs": 352,
           "tools": true
         }
       ]
@@ -52423,8 +52738,8 @@
           "input": 0.14,
           "output": 1,
           "context": 262144,
-          "throughput": 34,
-          "latencyMs": 474,
+          "throughput": 80,
+          "latencyMs": 451,
           "tools": false
         },
         {
@@ -52434,8 +52749,8 @@
           "input": 0.15,
           "output": 1,
           "context": 262144,
-          "throughput": 136,
-          "latencyMs": 745,
+          "throughput": 93,
+          "latencyMs": 490,
           "tools": true
         }
       ]
@@ -52720,8 +53035,8 @@
           "input": 0.45,
           "output": 3,
           "context": 262144,
-          "throughput": 21,
-          "latencyMs": 665,
+          "throughput": 49,
+          "latencyMs": 390,
           "tools": true
         },
         {
@@ -52731,8 +53046,8 @@
           "input": 0.5,
           "output": 3.6,
           "context": 262144,
-          "throughput": 45,
-          "latencyMs": 715,
+          "throughput": 76,
+          "latencyMs": 436,
           "tools": true
         }
       ]
@@ -52804,7 +53119,7 @@
           "provider": "kilo",
           "model": "qwen/qwen3.5-9b",
           "input": 0.041,
-          "output": 0.061,
+          "output": 0.06,
           "context": 262144,
           "official": false
         },
@@ -52833,6 +53148,22 @@
           "official": false
         },
         {
+          "provider": "llmgateway",
+          "model": "qwen3.5-9b",
+          "input": 0.097,
+          "output": 0.1455,
+          "context": 262144,
+          "official": false
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model": "flexai/qwen3.5-9b",
+          "input": 0.097,
+          "output": 0.1455,
+          "context": 262144,
+          "official": false
+        },
+        {
           "provider": "concentrate",
           "model": "qwen3.5-9b",
           "input": 0.1,
@@ -52843,22 +53174,6 @@
         {
           "provider": "deepinfra",
           "model": "Qwen/Qwen3.5-9B",
-          "input": 0.1,
-          "output": 0.15,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "llmgateway",
-          "model": "qwen3.5-9b",
-          "input": 0.1,
-          "output": 0.15,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model": "deepinfra/qwen3.5-9b",
           "input": 0.1,
           "output": 0.15,
           "context": 262144,
@@ -52953,8 +53268,8 @@
           "input": 0.085,
           "output": 0.125,
           "context": 262144,
-          "throughput": 89,
-          "latencyMs": 473,
+          "throughput": 106,
+          "latencyMs": 538,
           "tools": true
         },
         {
@@ -52964,8 +53279,8 @@
           "input": 0.1,
           "output": 0.15,
           "context": 262144,
-          "throughput": 36,
-          "latencyMs": 411,
+          "throughput": 62,
+          "latencyMs": 313,
           "tools": true
         },
         {
@@ -52975,8 +53290,8 @@
           "input": 0.1,
           "output": 0.25,
           "context": 262144,
-          "throughput": 63,
-          "latencyMs": 795,
+          "throughput": 85,
+          "latencyMs": 657,
           "tools": false
         },
         {
@@ -52986,8 +53301,8 @@
           "input": 0.17,
           "output": 0.25,
           "context": 262144,
-          "throughput": 137,
-          "latencyMs": 155,
+          "throughput": 135,
+          "latencyMs": 195,
           "tools": true
         }
       ]
@@ -53397,9 +53712,9 @@
         },
         {
           "provider": "nano-gpt",
-          "model": "TEE/qwen3.6-27b",
-          "input": 0.25,
-          "output": 2,
+          "model": "qwen/qwen3.6-27b",
+          "input": 0.203,
+          "output": 2.24,
           "context": 262144,
           "official": false
         },
@@ -53548,8 +53863,8 @@
           "input": 0.32,
           "output": 3.2,
           "context": 262144,
-          "throughput": 63,
-          "latencyMs": 354,
+          "throughput": 55,
+          "latencyMs": 376,
           "tools": true
         },
         {
@@ -53559,8 +53874,8 @@
           "input": 0.45,
           "output": 3.2,
           "context": 262144,
-          "throughput": 220,
-          "latencyMs": 240,
+          "throughput": 308,
+          "latencyMs": 287,
           "tools": true
         }
       ]
@@ -53914,26 +54229,26 @@
       ],
       "hf": [
         {
+          "provider": "primeintellect",
+          "name": "Primeintellect",
+          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B?inference_provider=primeintellect",
+          "input": 0.116,
+          "output": 0.872,
+          "context": 262144,
+          "throughput": 114,
+          "latencyMs": 735,
+          "tools": true
+        },
+        {
           "provider": "coreweave",
           "name": "Coreweave",
           "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B?inference_provider=coreweave",
           "input": 0.1,
           "output": 0.89,
           "context": 262144,
-          "throughput": 141,
-          "latencyMs": 386,
+          "throughput": 118,
+          "latencyMs": 333,
           "tools": false
-        },
-        {
-          "provider": "primeintellect",
-          "name": "Primeintellect",
-          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B?inference_provider=primeintellect",
-          "input": 0.12,
-          "output": 0.9,
-          "context": 262144,
-          "throughput": 145,
-          "latencyMs": 759,
-          "tools": true
         },
         {
           "provider": "deepinfra",
@@ -53942,8 +54257,8 @@
           "input": 0.1,
           "output": 0.95,
           "context": 262144,
-          "throughput": 70,
-          "latencyMs": 605,
+          "throughput": 34,
+          "latencyMs": 531,
           "tools": true
         }
       ]
@@ -55296,8 +55611,8 @@
           "input": 2,
           "output": 6,
           "context": 1000000,
-          "throughput": 127,
-          "latencyMs": 822,
+          "throughput": 123,
+          "latencyMs": 971,
           "tools": true
         }
       ]
@@ -55441,9 +55756,17 @@
           "official": false
         },
         {
+          "provider": "adaption",
+          "model": "qwen3.8-27b",
+          "input": 0.039,
+          "output": 1.25,
+          "context": 262144,
+          "official": false
+        },
+        {
           "provider": "kilo",
-          "model": "qwen/qwen3.8-27b",
-          "input": 0.034,
+          "model": "qwen/qwen3.8-27b:tee",
+          "input": 0.06,
           "output": 1.25,
           "context": 262144,
           "official": false
@@ -55451,15 +55774,7 @@
         {
           "provider": "openrouter",
           "model": "qwen/qwen3.8-27b:tee",
-          "input": 0.034,
-          "output": 1.25,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "adaption",
-          "model": "qwen3.8-27b",
-          "input": 0.039,
+          "input": 0.06,
           "output": 1.25,
           "context": 262144,
           "official": false
@@ -55897,8 +56212,8 @@
           "input": 0.04,
           "output": 1.35,
           "context": 262144,
-          "throughput": 44,
-          "latencyMs": 972,
+          "throughput": 57,
+          "latencyMs": 1150,
           "tools": true
         },
         {
@@ -55908,8 +56223,8 @@
           "input": 0.13,
           "output": 1.4,
           "context": 262144,
-          "throughput": 70,
-          "latencyMs": 566,
+          "throughput": 83,
+          "latencyMs": 746,
           "tools": true
         },
         {
@@ -55919,8 +56234,8 @@
           "input": 0.99,
           "output": 1.49,
           "context": 65536,
-          "throughput": 391,
-          "latencyMs": 465,
+          "throughput": 525,
+          "latencyMs": 222,
           "tools": true
         },
         {
@@ -55930,8 +56245,8 @@
           "input": 0.2,
           "output": 1.5,
           "context": 262144,
-          "throughput": 126,
-          "latencyMs": 661,
+          "throughput": 94,
+          "latencyMs": 756,
           "tools": true
         },
         {
@@ -55941,8 +56256,8 @@
           "input": 0.2,
           "output": 1.85,
           "context": 262144,
-          "throughput": 112,
-          "latencyMs": 466,
+          "throughput": 148,
+          "latencyMs": 228,
           "tools": true
         },
         {
@@ -55952,8 +56267,8 @@
           "input": 0.15,
           "output": 1.875,
           "context": 262144,
-          "throughput": 30,
-          "latencyMs": 628,
+          "throughput": 50,
+          "latencyMs": 390,
           "tools": true
         },
         {
@@ -55963,8 +56278,8 @@
           "input": 0.06,
           "output": 1.96,
           "context": 262144,
-          "throughput": 152,
-          "latencyMs": 1245,
+          "throughput": 224,
+          "latencyMs": 703,
           "tools": true
         },
         {
@@ -55974,8 +56289,8 @@
           "input": 0.1,
           "output": 2,
           "context": 262144,
-          "throughput": 36,
-          "latencyMs": 1793,
+          "throughput": 54,
+          "latencyMs": 1889,
           "tools": true
         },
         {
@@ -55985,8 +56300,19 @@
           "input": 0.1,
           "output": 2,
           "context": 262144,
-          "throughput": 78,
-          "latencyMs": 988,
+          "throughput": 93,
+          "latencyMs": 646,
+          "tools": true
+        },
+        {
+          "provider": "primeintellect",
+          "name": "Primeintellect",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B?inference_provider=primeintellect",
+          "input": 0.231,
+          "output": 2.119,
+          "context": 262144,
+          "throughput": 58,
+          "latencyMs": 15146,
           "tools": true
         },
         {
@@ -55996,19 +56322,8 @@
           "input": 0.24,
           "output": 2.2,
           "context": 262144,
-          "throughput": 34,
-          "latencyMs": 628,
-          "tools": true
-        },
-        {
-          "provider": "primeintellect",
-          "name": "Primeintellect",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B?inference_provider=primeintellect",
-          "input": 0.24,
-          "output": 2.2,
-          "context": 262144,
-          "throughput": 104,
-          "latencyMs": 928,
+          "throughput": 69,
+          "latencyMs": 1043,
           "tools": true
         },
         {
@@ -56018,8 +56333,8 @@
           "input": 0.04,
           "output": 2.3,
           "context": 262144,
-          "throughput": 131,
-          "latencyMs": 369,
+          "throughput": 110,
+          "latencyMs": 719,
           "tools": true
         },
         {
@@ -56029,8 +56344,8 @@
           "input": 0.4,
           "output": 3,
           "context": 262144,
-          "throughput": 119,
-          "latencyMs": 454,
+          "throughput": 93,
+          "latencyMs": 300,
           "tools": true
         },
         {
@@ -56040,8 +56355,8 @@
           "input": 0.45,
           "output": 3,
           "context": 1000000,
-          "throughput": 81,
-          "latencyMs": 1637,
+          "throughput": 95,
+          "latencyMs": 2318,
           "tools": true
         },
         {
@@ -56051,8 +56366,8 @@
           "input": 0.45,
           "output": 3.2,
           "context": 262144,
-          "throughput": 44,
-          "latencyMs": 362,
+          "throughput": 34,
+          "latencyMs": 367,
           "tools": true
         }
       ]
@@ -56449,8 +56764,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 262144,
-          "throughput": 37,
-          "latencyMs": 1949,
+          "throughput": 52,
+          "latencyMs": 1245,
           "tools": false
         }
       ]
@@ -57166,8 +57481,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 262144,
-          "throughput": 106,
-          "latencyMs": 736,
+          "throughput": 109,
+          "latencyMs": 698,
           "tools": true
         }
       ]
@@ -57310,8 +57625,8 @@
         {
           "provider": "edenai",
           "model": "qwen3-coder-next",
-          "input": 0.162825,
-          "output": 0.8684,
+          "input": 0.1623,
+          "output": 0.8656,
           "context": 262144,
           "official": false
         },
@@ -57372,8 +57687,8 @@
           "input": 0.12,
           "output": 0.8,
           "context": 262144,
-          "throughput": 52,
-          "latencyMs": 614,
+          "throughput": 63,
+          "latencyMs": 612,
           "tools": true
         }
       ]
@@ -57556,6 +57871,14 @@
           "official": false
         },
         {
+          "provider": "openrouter",
+          "model": "qwen/qwen3-next-80b-a3b-instruct",
+          "input": 0.09,
+          "output": 1.1,
+          "context": 262144,
+          "official": false
+        },
+        {
           "provider": "vercel",
           "model": "alibaba/qwen3-next-80b-a3b-instruct",
           "input": 0.09,
@@ -57569,14 +57892,6 @@
           "input": 0.1,
           "output": 1.1,
           "context": 131072,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
-          "model": "qwen/qwen3-next-80b-a3b-instruct",
-          "input": 0.1,
-          "output": 1.1,
-          "context": 262144,
           "official": false
         },
         {
@@ -57629,10 +57944,10 @@
         },
         {
           "provider": "jalapeno",
-          "model": "Qwen3-Next-80B-A3B-Instruct",
+          "model": "Qwen3-Next-80B-A3B-Thinking",
           "input": 0.15,
           "output": 1.5,
-          "context": 129024,
+          "context": 262144,
           "official": false
         },
         {
@@ -57652,8 +57967,8 @@
           "input": 0.09,
           "output": 1.1,
           "context": 262144,
-          "throughput": 122,
-          "latencyMs": 236,
+          "throughput": 119,
+          "latencyMs": 258,
           "tools": true
         },
         {
@@ -57663,8 +57978,8 @@
           "input": 0.1,
           "output": 1.1,
           "context": 262144,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 121,
+          "latencyMs": 471,
           "tools": true
         }
       ]
@@ -57863,8 +58178,8 @@
           "input": 0.2,
           "output": 0.88,
           "context": 262144,
-          "throughput": 13,
-          "latencyMs": 811,
+          "throughput": 15,
+          "latencyMs": 824,
           "tools": true
         },
         {
@@ -57874,8 +58189,8 @@
           "input": 0.21,
           "output": 1.9,
           "context": 131072,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 43,
+          "latencyMs": 695,
           "tools": true
         }
       ]
@@ -58011,8 +58326,8 @@
           "input": 0.15,
           "output": 0.6,
           "context": 262144,
-          "throughput": 34,
-          "latencyMs": 579,
+          "throughput": 47,
+          "latencyMs": 424,
           "tools": true
         }
       ]
@@ -58310,6 +58625,14 @@
           "official": false
         },
         {
+          "provider": "cortecs",
+          "model": "qwen4-35b-a3b",
+          "input": 0.055,
+          "output": 0.333,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "empiriolabs",
           "model": "qwen4-35b-a3b",
           "input": 0.057,
@@ -58350,6 +58673,14 @@
           "official": false
         },
         {
+          "provider": "deepinfra",
+          "model": "Qwen/Qwen4-35B-A3B",
+          "input": 0.06,
+          "output": 0.36,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "morph",
           "model": "morph-qwen4-35b-a3b",
           "input": 0.06,
@@ -58382,14 +58713,6 @@
           "official": false
         },
         {
-          "provider": "cortecs",
-          "model": "qwen4-35b-a3b",
-          "input": 0.061,
-          "output": 0.368,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "hyper",
           "model": "qwen4-35b-a3b",
           "input": 0.1,
@@ -58414,8 +58737,8 @@
           "input": 0.04,
           "output": 0.3,
           "context": 500000,
-          "throughput": 167,
-          "latencyMs": 772,
+          "throughput": 198,
+          "latencyMs": 827,
           "tools": true
         },
         {
@@ -58425,8 +58748,19 @@
           "input": 0.06,
           "output": 0.35,
           "context": 1048576,
-          "throughput": 111,
+          "throughput": 233,
           "latencyMs": 287,
+          "tools": true
+        },
+        {
+          "provider": "deepinfra",
+          "name": "DeepInfra",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B?inference_provider=deepinfra",
+          "input": 0.06,
+          "output": 0.36,
+          "context": 1048576,
+          "throughput": 19,
+          "latencyMs": 713,
           "tools": true
         },
         {
@@ -58436,8 +58770,8 @@
           "input": 0.06,
           "output": 0.36,
           "context": 1048576,
-          "throughput": 33,
-          "latencyMs": 2725,
+          "throughput": 130,
+          "latencyMs": 1326,
           "tools": true
         },
         {
@@ -58447,19 +58781,19 @@
           "input": 0.06,
           "output": 0.36,
           "context": 262144,
-          "throughput": 84,
-          "latencyMs": 682,
+          "throughput": 115,
+          "latencyMs": 803,
           "tools": true
         },
         {
-          "provider": "morph",
-          "name": "Morph",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B?inference_provider=morph",
+          "provider": "modal",
+          "name": "Modal",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B?inference_provider=modal",
           "input": 0.06,
           "output": 0.36,
           "context": 1048576,
-          "throughput": 47,
-          "latencyMs": 524,
+          "throughput": 127,
+          "latencyMs": 299,
           "tools": true
         },
         {
@@ -58469,8 +58803,8 @@
           "input": 0.06,
           "output": 0.36,
           "context": 1048576,
-          "throughput": 105,
-          "latencyMs": 514,
+          "throughput": 263,
+          "latencyMs": 465,
           "tools": true
         }
       ]
@@ -59338,7 +59672,7 @@
           "model": "stepfun/step-5",
           "input": 1,
           "output": 2.7,
-          "context": 1048576,
+          "context": 1000000,
           "official": false
         },
         {
@@ -59711,23 +60045,7 @@
           "official": false
         },
         {
-          "provider": "kilo",
-          "model": "tencent/hy3",
-          "input": 0.132,
-          "output": 0.528,
-          "context": 262144,
-          "official": false
-        },
-        {
           "provider": "llmgateway-providers",
-          "model": "tencent/hy3",
-          "input": 0.132,
-          "output": 0.528,
-          "context": 262144,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
           "model": "tencent/hy3",
           "input": 0.132,
           "output": 0.528,
@@ -59780,6 +60098,14 @@
           "input": 0.14,
           "output": 0.58,
           "context": 202752,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "tencent/hy3",
+          "input": 0.14,
+          "output": 0.58,
+          "context": 262144,
           "official": false
         },
         {
@@ -59876,6 +60202,14 @@
           "official": false
         },
         {
+          "provider": "openrouter",
+          "model": "tencent/hy4",
+          "input": 0.417,
+          "output": 1.2505,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "vercel",
           "model": "tencent/hy4",
           "input": 0.417,
@@ -59934,14 +60268,6 @@
         {
           "provider": "opencode-go",
           "model": "hy4",
-          "input": 0.834,
-          "output": 2.501,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "openrouter",
-          "model": "tencent/hy4",
           "input": 0.834,
           "output": 2.501,
           "context": 1048576,
@@ -60028,8 +60354,8 @@
           "input": 0.834,
           "output": 2.501,
           "context": 1048576,
-          "throughput": 71,
-          "latencyMs": 1436,
+          "throughput": 53,
+          "latencyMs": 1821,
           "tools": true
         },
         {
@@ -60039,8 +60365,8 @@
           "input": 0.834,
           "output": 2.501,
           "context": 1048576,
-          "throughput": 120,
-          "latencyMs": 899,
+          "throughput": 122,
+          "latencyMs": 722,
           "tools": true
         }
       ]
@@ -60200,8 +60526,8 @@
           "input": 0.035,
           "output": 0.1405,
           "context": 524288,
-          "throughput": 107,
-          "latencyMs": 500,
+          "throughput": 110,
+          "latencyMs": 688,
           "tools": true
         },
         {
@@ -60211,8 +60537,8 @@
           "input": 0.05,
           "output": 0.2,
           "context": 1048576,
-          "throughput": 48,
-          "latencyMs": 1854,
+          "throughput": 55,
+          "latencyMs": 1730,
           "tools": true
         },
         {
@@ -60222,8 +60548,8 @@
           "input": 0.07,
           "output": 0.281,
           "context": 1048576,
-          "throughput": 80,
-          "latencyMs": 1216,
+          "throughput": 53,
+          "latencyMs": 1804,
           "tools": true
         }
       ]
@@ -60678,8 +61004,32 @@
           "official": false
         },
         {
+          "provider": "llmgateway",
+          "model": "inkling-2-small",
+          "input": 0.3,
+          "output": 1,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "digitalocean",
+          "model": "inkling-2-small",
+          "input": 0.3,
+          "output": 1,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "fireworks-ai",
           "model": "accounts/fireworks/models/inkling-2-small",
+          "input": 0.3,
+          "output": 1,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model": "reka-ai/inkling-2-small",
           "input": 0.3,
           "output": 1,
           "context": 1048576,
@@ -62656,7 +63006,7 @@
         {
           "provider": "huggingface",
           "model": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
-          "input": 0.14,
+          "input": 0.3,
           "output": 0.27,
           "context": 1048576,
           "official": false
@@ -62674,14 +63024,6 @@
           "model": "flexai/mimo-v2.6-flash",
           "input": 0.1358,
           "output": 0.2716,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "kilo",
-          "model": "xiaomi/mimo-v2.6-flash",
-          "input": 0.1,
-          "output": 0.2772,
           "context": 1048576,
           "official": false
         },
@@ -62728,6 +63070,14 @@
         {
           "provider": "empiriolabs",
           "model": "mimo-v2-6-flash",
+          "input": 0.14,
+          "output": 0.28,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "kilo",
+          "model": "xiaomi/mimo-v2.6-flash",
           "input": 0.14,
           "output": 0.28,
           "context": 1048576,
@@ -62920,11 +63270,22 @@
           "provider": "makora",
           "name": "Makora",
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL?inference_provider=makora",
-          "input": 0.14,
+          "input": 0.3,
           "output": 0.27,
           "context": 1048576,
-          "throughput": 24,
-          "latencyMs": 597,
+          "throughput": 58,
+          "latencyMs": 538,
+          "tools": true
+        },
+        {
+          "provider": "deepinfra",
+          "name": "DeepInfra",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL?inference_provider=deepinfra",
+          "input": 0.14,
+          "output": 0.28,
+          "context": 1048576,
+          "throughput": 42,
+          "latencyMs": 2644,
           "tools": true
         },
         {
@@ -62934,8 +63295,8 @@
           "input": 0.25,
           "output": 0.8,
           "context": 1048576,
-          "throughput": 99,
-          "latencyMs": 1122,
+          "throughput": 196,
+          "latencyMs": 994,
           "tools": true
         }
       ]
@@ -63244,8 +63605,8 @@
           "input": 0.387,
           "output": 0.783,
           "context": 1048576,
-          "throughput": 45,
-          "latencyMs": 756,
+          "throughput": 46,
+          "latencyMs": 738,
           "tools": true
         },
         {
@@ -63255,8 +63616,8 @@
           "input": 2.64,
           "output": 5.28,
           "context": 1048576,
-          "throughput": 148,
-          "latencyMs": 908,
+          "throughput": 140,
+          "latencyMs": 513,
           "tools": true
         }
       ]
@@ -64070,8 +64431,8 @@
           "input": 0.5,
           "output": 2,
           "context": 202752,
-          "throughput": 58,
-          "latencyMs": 768,
+          "throughput": 52,
+          "latencyMs": 815,
           "tools": true
         }
       ]
@@ -64489,8 +64850,8 @@
           "input": 0.4,
           "output": 1.75,
           "context": 202752,
-          "throughput": 37,
-          "latencyMs": 925,
+          "throughput": 36,
+          "latencyMs": 839,
           "tools": true
         }
       ]
@@ -64674,8 +65035,8 @@
           "input": 0.0605,
           "output": 0.4,
           "context": 131072,
-          "throughput": 76,
-          "latencyMs": 396,
+          "throughput": 90,
+          "latencyMs": 368,
           "tools": true
         }
       ]
@@ -65064,8 +65425,8 @@
           "input": 1,
           "output": 3.2,
           "context": 202752,
-          "throughput": 100,
-          "latencyMs": 771,
+          "throughput": 106,
+          "latencyMs": 869,
           "tools": true
         }
       ]
@@ -65093,14 +65454,6 @@
           "model": "GLM-5.1",
           "input": 0,
           "output": 0,
-          "context": 202752,
-          "official": false
-        },
-        {
-          "provider": "nano-gpt",
-          "model": "TEE/glm-5.1",
-          "input": 0.9,
-          "output": 2.9,
           "context": 202752,
           "official": false
         },
@@ -65313,6 +65666,14 @@
           "official": false
         },
         {
+          "provider": "nano-gpt",
+          "model": "z-ai/glm-5.1",
+          "input": 1.4,
+          "output": 4.4,
+          "context": 204800,
+          "official": false
+        },
+        {
           "provider": "ofox",
           "model": "z-ai/glm-5.1",
           "input": 1.4,
@@ -65482,6 +65843,14 @@
           "model": "z-ai/glm-5.2",
           "input": 0.5625,
           "output": 1.8,
+          "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "respan",
+          "model": "glm-5.2",
+          "input": 0.59,
+          "output": 1.92,
           "context": 1000000,
           "official": false
         },
@@ -66078,8 +66447,8 @@
           "input": 0.5625,
           "output": 1.8,
           "context": 1048576,
-          "throughput": 48,
-          "latencyMs": 1391,
+          "throughput": 78,
+          "latencyMs": 496,
           "tools": true
         },
         {
@@ -66089,8 +66458,8 @@
           "input": 0.7,
           "output": 2.2,
           "context": 1048576,
-          "throughput": 79,
-          "latencyMs": 828,
+          "throughput": 80,
+          "latencyMs": 907,
           "tools": true
         },
         {
@@ -66100,8 +66469,8 @@
           "input": 0.62,
           "output": 2.42,
           "context": 1048576,
-          "throughput": 158,
-          "latencyMs": 542,
+          "throughput": 186,
+          "latencyMs": 521,
           "tools": true
         },
         {
@@ -66111,8 +66480,8 @@
           "input": 0.0069,
           "output": 2.61,
           "context": 1048576,
-          "throughput": 91,
-          "latencyMs": 622,
+          "throughput": 78,
+          "latencyMs": 534,
           "tools": true
         },
         {
@@ -66122,8 +66491,8 @@
           "input": 0.84,
           "output": 2.64,
           "context": 262144,
-          "throughput": null,
-          "latencyMs": null,
+          "throughput": 90,
+          "latencyMs": 3045,
           "tools": true
         },
         {
@@ -66133,8 +66502,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 57,
-          "latencyMs": 1375,
+          "throughput": 88,
+          "latencyMs": 1196,
           "tools": true
         },
         {
@@ -66144,8 +66513,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 72,
-          "latencyMs": 338,
+          "throughput": 98,
+          "latencyMs": 313,
           "tools": true
         },
         {
@@ -66155,8 +66524,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 16,
-          "latencyMs": 9606,
+          "throughput": 132,
+          "latencyMs": 452,
           "tools": true
         },
         {
@@ -66166,8 +66535,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 262144,
-          "throughput": 99,
-          "latencyMs": 750,
+          "throughput": 152,
+          "latencyMs": 437,
           "tools": true
         },
         {
@@ -66177,8 +66546,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048575,
-          "throughput": 116,
-          "latencyMs": 385,
+          "throughput": 155,
+          "latencyMs": 286,
           "tools": true
         },
         {
@@ -66188,8 +66557,8 @@
           "input": 0.007,
           "output": 5.8,
           "context": 1048576,
-          "throughput": 100,
-          "latencyMs": 619,
+          "throughput": 143,
+          "latencyMs": 436,
           "tools": true
         }
       ]
@@ -66317,6 +66686,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "glm-5.3",
+          "input": 0.0697,
+          "output": 1.4,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "opencode",
           "model": "glm-5.3",
           "input": 0.56,
@@ -66344,14 +66721,6 @@
           "provider": "llmgateway-providers",
           "model": "entrim/glm-5.3",
           "input": 0.45,
-          "output": 1.8,
-          "context": 1048576,
-          "official": false
-        },
-        {
-          "provider": "inceptron",
-          "model": "zai-org/GLM-5.3",
-          "input": 1,
           "output": 1.8,
           "context": 1048576,
           "official": false
@@ -66386,6 +66755,14 @@
           "input": 0.714,
           "output": 2.24,
           "context": 1000000,
+          "official": false
+        },
+        {
+          "provider": "inceptron",
+          "model": "zai-org/GLM-5.3",
+          "input": 0.8,
+          "output": 2.47,
+          "context": 1048576,
           "official": false
         },
         {
@@ -67322,11 +67699,11 @@
           "provider": "relace",
           "name": "Relace",
           "url": "https://huggingface.co/zai-org/GLM-5.3?inference_provider=relace",
-          "input": 0.25,
-          "output": 0.3,
+          "input": 0.0698,
+          "output": 1.32,
           "context": 1048576,
-          "throughput": 58,
-          "latencyMs": 616,
+          "throughput": 60,
+          "latencyMs": 558,
           "tools": true
         },
         {
@@ -67336,8 +67713,8 @@
           "input": 0.0697,
           "output": 1.4,
           "context": 1048576,
-          "throughput": 120,
-          "latencyMs": 262,
+          "throughput": 100,
+          "latencyMs": 278,
           "tools": true
         },
         {
@@ -67347,8 +67724,8 @@
           "input": 0.5,
           "output": 1.5,
           "context": 1000000,
-          "throughput": 62,
-          "latencyMs": 636,
+          "throughput": 65,
+          "latencyMs": 579,
           "tools": true
         },
         {
@@ -67358,8 +67735,8 @@
           "input": 0.45,
           "output": 1.75,
           "context": 1048576,
-          "throughput": 69,
-          "latencyMs": 372,
+          "throughput": 74,
+          "latencyMs": 532,
           "tools": true
         },
         {
@@ -67369,8 +67746,8 @@
           "input": 0.56,
           "output": 1.76,
           "context": 1048576,
-          "throughput": 77,
-          "latencyMs": 750,
+          "throughput": 62,
+          "latencyMs": 684,
           "tools": true
         },
         {
@@ -67380,8 +67757,8 @@
           "input": 0.56,
           "output": 1.78,
           "context": 1048576,
-          "throughput": 121,
-          "latencyMs": 585,
+          "throughput": 125,
+          "latencyMs": 540,
           "tools": true
         },
         {
@@ -67391,19 +67768,8 @@
           "input": 0.6,
           "output": 1.8,
           "context": 1048576,
-          "throughput": 91,
-          "latencyMs": 1137,
-          "tools": true
-        },
-        {
-          "provider": "inceptron",
-          "name": "Inceptron",
-          "url": "https://huggingface.co/zai-org/GLM-5.3?inference_provider=inceptron",
-          "input": 1,
-          "output": 1.8,
-          "context": 1048576,
-          "throughput": 123,
-          "latencyMs": 527,
+          "throughput": 93,
+          "latencyMs": 950,
           "tools": true
         },
         {
@@ -67413,8 +67779,8 @@
           "input": 1,
           "output": 1.8,
           "context": 1048576,
-          "throughput": 105,
-          "latencyMs": 227,
+          "throughput": 106,
+          "latencyMs": 229,
           "tools": true
         },
         {
@@ -67424,8 +67790,19 @@
           "input": 0.7,
           "output": 2.2,
           "context": 1048576,
-          "throughput": 75,
-          "latencyMs": 770,
+          "throughput": 57,
+          "latencyMs": 960,
+          "tools": true
+        },
+        {
+          "provider": "inceptron",
+          "name": "Inceptron",
+          "url": "https://huggingface.co/zai-org/GLM-5.3?inference_provider=inceptron",
+          "input": 0.8,
+          "output": 2.47,
+          "context": 1048576,
+          "throughput": 106,
+          "latencyMs": 630,
           "tools": true
         },
         {
@@ -67435,8 +67812,8 @@
           "input": 0.5625,
           "output": 2.5,
           "context": 1048576,
-          "throughput": 66,
-          "latencyMs": 854,
+          "throughput": 88,
+          "latencyMs": 599,
           "tools": true
         },
         {
@@ -67446,8 +67823,8 @@
           "input": 0.6,
           "output": 2.5,
           "context": 1044480,
-          "throughput": 96,
-          "latencyMs": 329,
+          "throughput": 97,
+          "latencyMs": 328,
           "tools": true
         },
         {
@@ -67457,8 +67834,8 @@
           "input": 0.91,
           "output": 2.86,
           "context": 1048576,
-          "throughput": 134,
-          "latencyMs": 1045,
+          "throughput": 161,
+          "latencyMs": 877,
           "tools": true
         },
         {
@@ -67468,8 +67845,8 @@
           "input": 0.75,
           "output": 3,
           "context": 1048576,
-          "throughput": 99,
-          "latencyMs": 529,
+          "throughput": 102,
+          "latencyMs": 517,
           "tools": true
         },
         {
@@ -67479,7 +67856,7 @@
           "input": 0.75,
           "output": 3,
           "context": 1048576,
-          "throughput": 105,
+          "throughput": 102,
           "latencyMs": 253,
           "tools": true
         },
@@ -67490,8 +67867,8 @@
           "input": 0.75,
           "output": 3,
           "context": 1048576,
-          "throughput": 24,
-          "latencyMs": 1470,
+          "throughput": 29,
+          "latencyMs": 1079,
           "tools": true
         },
         {
@@ -67501,8 +67878,8 @@
           "input": 0.5,
           "output": 3.5,
           "context": 1048576,
-          "throughput": 109,
-          "latencyMs": 448,
+          "throughput": 113,
+          "latencyMs": 397,
           "tools": true
         },
         {
@@ -67512,8 +67889,8 @@
           "input": 1.19,
           "output": 3.74,
           "context": 786432,
-          "throughput": 68,
-          "latencyMs": 742,
+          "throughput": 57,
+          "latencyMs": 540,
           "tools": true
         },
         {
@@ -67523,8 +67900,8 @@
           "input": 0.32,
           "output": 3.78,
           "context": 1048576,
-          "throughput": 98,
-          "latencyMs": 293,
+          "throughput": 99,
+          "latencyMs": 238,
           "tools": true
         },
         {
@@ -67534,8 +67911,8 @@
           "input": 1.26,
           "output": 3.96,
           "context": 1048576,
-          "throughput": 126,
-          "latencyMs": 255,
+          "throughput": 119,
+          "latencyMs": 229,
           "tools": true
         },
         {
@@ -67545,8 +67922,8 @@
           "input": 1.26,
           "output": 3.96,
           "context": 1048575,
-          "throughput": 114,
-          "latencyMs": 570,
+          "throughput": 101,
+          "latencyMs": 346,
           "tools": true
         },
         {
@@ -67556,8 +67933,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 106,
-          "latencyMs": 1236,
+          "throughput": 93,
+          "latencyMs": 1396,
           "tools": true
         },
         {
@@ -67567,8 +67944,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 262144,
-          "throughput": 50,
-          "latencyMs": 743,
+          "throughput": 60,
+          "latencyMs": 795,
           "tools": true
         },
         {
@@ -67578,8 +67955,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 137,
-          "latencyMs": 488,
+          "throughput": 110,
+          "latencyMs": 616,
           "tools": true
         },
         {
@@ -67589,8 +67966,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 119,
-          "latencyMs": 365,
+          "throughput": 110,
+          "latencyMs": 321,
           "tools": true
         },
         {
@@ -67600,8 +67977,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 92,
-          "latencyMs": 1197,
+          "throughput": 79,
+          "latencyMs": 495,
           "tools": true
         },
         {
@@ -67611,8 +67988,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 148,
-          "latencyMs": 791,
+          "throughput": 127,
+          "latencyMs": 392,
           "tools": true
         },
         {
@@ -67622,8 +67999,8 @@
           "input": 1.4,
           "output": 4.4,
           "context": 1048576,
-          "throughput": 64,
-          "latencyMs": 717,
+          "throughput": 50,
+          "latencyMs": 791,
           "tools": true
         },
         {
@@ -67633,8 +68010,8 @@
           "input": 1.68,
           "output": 5.28,
           "context": 1048576,
-          "throughput": 81,
-          "latencyMs": 2738,
+          "throughput": 107,
+          "latencyMs": 650,
           "tools": true
         }
       ]
@@ -67754,6 +68131,14 @@
           "official": false
         },
         {
+          "provider": "respan",
+          "model": "glm-5.3-flash",
+          "input": 0.07,
+          "output": 0.15,
+          "context": 1000000,
+          "official": false
+        },
+        {
           "provider": "wafer.ai",
           "model": "GLM-5.3-Flash",
           "input": 0.05,
@@ -67782,6 +68167,14 @@
           "model": "consensusprotocol/glm-5.3-flash",
           "input": 0.08,
           "output": 0.2,
+          "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "hyper",
+          "model": "glm-5.3-flash-economy",
+          "input": 0.065,
+          "output": 0.21,
           "context": 1048576,
           "official": false
         },
@@ -67866,19 +68259,19 @@
           "official": false
         },
         {
-          "provider": "obscurify",
-          "model": "z-ai/glm-5.3-flash",
-          "input": 0.07605,
-          "output": 0.3055,
-          "context": 1000000,
-          "official": false
-        },
-        {
           "provider": "liquid",
           "model": "glm-5.3-flash",
           "input": 0.112,
           "output": 0.315,
           "context": 1048576,
+          "official": false
+        },
+        {
+          "provider": "obscurify",
+          "model": "z-ai/glm-5.3-flash",
+          "input": 0.0975,
+          "output": 0.325,
+          "context": 1000000,
           "official": false
         },
         {
@@ -68138,6 +68531,14 @@
           "official": false
         },
         {
+          "provider": "inceptron",
+          "model": "zai-org/GLM-5.3-Flash",
+          "input": 0.12,
+          "output": 0.5,
+          "context": 1048576,
+          "official": false
+        },
+        {
           "provider": "adaption",
           "model": "glm-5.3-flash",
           "input": 0.15,
@@ -68279,14 +68680,6 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1040000,
-          "official": false
-        },
-        {
-          "provider": "inceptron",
-          "model": "zai-org/GLM-5.3-Flash",
-          "input": 0.15,
-          "output": 0.5,
-          "context": 1048576,
           "official": false
         },
         {
@@ -68634,14 +69027,6 @@
           "official": false
         },
         {
-          "provider": "hyper",
-          "model": "glm-5.3-flash",
-          "input": 0.16332,
-          "output": 0.5444,
-          "context": 1048576,
-          "official": false
-        },
-        {
           "provider": "above",
           "model": "glm-5.3-flash",
           "input": 0.165,
@@ -68762,7 +69147,7 @@
           "input": 0.0356,
           "output": 0.0784,
           "context": 1048576,
-          "throughput": 64,
+          "throughput": 72,
           "latencyMs": 645,
           "tools": true
         },
@@ -68773,8 +69158,8 @@
           "input": 0.042,
           "output": 0.184,
           "context": 1048576,
-          "throughput": 87,
-          "latencyMs": 548,
+          "throughput": 179,
+          "latencyMs": 416,
           "tools": true
         },
         {
@@ -68784,8 +69169,8 @@
           "input": 0.0585,
           "output": 0.235,
           "context": 1048576,
-          "throughput": 31,
-          "latencyMs": 2866,
+          "throughput": 67,
+          "latencyMs": 1082,
           "tools": true
         },
         {
@@ -68795,8 +69180,19 @@
           "input": 0.075,
           "output": 0.25,
           "context": 1048576,
-          "throughput": 109,
-          "latencyMs": 674,
+          "throughput": 149,
+          "latencyMs": 502,
+          "tools": true
+        },
+        {
+          "provider": "inference-net",
+          "name": "Inference Net",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=inference-net",
+          "input": 0.115,
+          "output": 0.28,
+          "context": 1048576,
+          "throughput": 100,
+          "latencyMs": 325,
           "tools": true
         },
         {
@@ -68806,8 +69202,8 @@
           "input": 0.14,
           "output": 0.29,
           "context": 1048576,
-          "throughput": 127,
-          "latencyMs": 505,
+          "throughput": 130,
+          "latencyMs": 441,
           "tools": true
         },
         {
@@ -68817,19 +69213,19 @@
           "input": 0.105,
           "output": 0.34,
           "context": 1048576,
-          "throughput": 164,
-          "latencyMs": 656,
+          "throughput": 170,
+          "latencyMs": 622,
           "tools": true
         },
         {
-          "provider": "inference-net",
-          "name": "Inference Net",
-          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=inference-net",
-          "input": 0.145,
+          "provider": "particle-ai",
+          "name": "Particle Ai",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=particle-ai",
+          "input": 0.1,
           "output": 0.35,
           "context": 1048576,
-          "throughput": 111,
-          "latencyMs": 318,
+          "throughput": 169,
+          "latencyMs": 923,
           "tools": true
         },
         {
@@ -68839,8 +69235,8 @@
           "input": 0.1125,
           "output": 0.375,
           "context": 1048576,
-          "throughput": 86,
-          "latencyMs": 903,
+          "throughput": 121,
+          "latencyMs": 738,
           "tools": true
         },
         {
@@ -68850,8 +69246,8 @@
           "input": 0.12,
           "output": 0.38,
           "context": 1048576,
-          "throughput": 163,
-          "latencyMs": 568,
+          "throughput": 169,
+          "latencyMs": 540,
           "tools": true
         },
         {
@@ -68861,8 +69257,8 @@
           "input": 0.12,
           "output": 0.4,
           "context": 1048576,
-          "throughput": 101,
-          "latencyMs": 630,
+          "throughput": 114,
+          "latencyMs": 724,
           "tools": true
         },
         {
@@ -68872,19 +69268,8 @@
           "input": 0.12,
           "output": 0.4,
           "context": 1048576,
-          "throughput": 100,
-          "latencyMs": 563,
-          "tools": true
-        },
-        {
-          "provider": "inceptron",
-          "name": "Inceptron",
-          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=inceptron",
-          "input": 0.15,
-          "output": 0.4,
-          "context": 1048576,
-          "throughput": 85,
-          "latencyMs": 404,
+          "throughput": 97,
+          "latencyMs": 815,
           "tools": true
         },
         {
@@ -68894,8 +69279,19 @@
           "input": 0.08,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 53,
-          "latencyMs": 790,
+          "throughput": 47,
+          "latencyMs": 2394,
+          "tools": true
+        },
+        {
+          "provider": "inceptron",
+          "name": "Inceptron",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=inceptron",
+          "input": 0.12,
+          "output": 0.5,
+          "context": 1048576,
+          "throughput": 83,
+          "latencyMs": 452,
           "tools": true
         },
         {
@@ -68905,8 +69301,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 105,
-          "latencyMs": 321,
+          "throughput": 84,
+          "latencyMs": 248,
           "tools": true
         },
         {
@@ -68916,8 +69312,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 103,
-          "latencyMs": 668,
+          "throughput": 94,
+          "latencyMs": 760,
           "tools": true
         },
         {
@@ -68927,8 +69323,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 161,
-          "latencyMs": 381,
+          "throughput": 83,
+          "latencyMs": 2169,
           "tools": true
         },
         {
@@ -68938,8 +69334,19 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 224,
-          "latencyMs": 239,
+          "throughput": 170,
+          "latencyMs": 321,
+          "tools": true
+        },
+        {
+          "provider": "mistral",
+          "name": "Mistral",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=mistral",
+          "input": 0.15,
+          "output": 0.5,
+          "context": 1048576,
+          "throughput": 181,
+          "latencyMs": 840,
           "tools": true
         },
         {
@@ -68949,8 +69356,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 127,
-          "latencyMs": 419,
+          "throughput": 107,
+          "latencyMs": 554,
           "tools": true
         },
         {
@@ -68960,8 +69367,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 393216,
-          "throughput": 322,
-          "latencyMs": 382,
+          "throughput": 123,
+          "latencyMs": 409,
           "tools": true
         },
         {
@@ -68971,8 +69378,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 78,
-          "latencyMs": 548,
+          "throughput": 74,
+          "latencyMs": 482,
           "tools": true
         },
         {
@@ -68982,8 +69389,8 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048576,
-          "throughput": 116,
-          "latencyMs": 774,
+          "throughput": 106,
+          "latencyMs": 472,
           "tools": true
         },
         {
@@ -68993,19 +69400,30 @@
           "input": 0.15,
           "output": 0.5,
           "context": 1048575,
-          "throughput": 158,
-          "latencyMs": 453,
+          "throughput": 169,
+          "latencyMs": 392,
           "tools": true
         },
         {
-          "provider": "particle-ai",
-          "name": "Particle Ai",
-          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=particle-ai",
-          "input": 0.11,
+          "provider": "venice",
+          "name": "Venice",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=venice",
+          "input": 0.15,
+          "output": 0.5,
+          "context": 1048576,
+          "throughput": 75,
+          "latencyMs": 594,
+          "tools": true
+        },
+        {
+          "provider": "open-inference",
+          "name": "Open Inference",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash?inference_provider=open-inference",
+          "input": 0.12,
           "output": 0.6,
           "context": 1048576,
-          "throughput": 204,
-          "latencyMs": 290,
+          "throughput": 46,
+          "latencyMs": 2533,
           "tools": true
         },
         {
@@ -69015,8 +69433,8 @@
           "input": 0.175,
           "output": 0.625,
           "context": 1048576,
-          "throughput": 17,
-          "latencyMs": 2999,
+          "throughput": 19,
+          "latencyMs": 2306,
           "tools": true
         },
         {
@@ -69026,8 +69444,8 @@
           "input": 0.225,
           "output": 0.75,
           "context": 1048576,
-          "throughput": 247,
-          "latencyMs": 340,
+          "throughput": 224,
+          "latencyMs": 432,
           "tools": true
         }
       ]
